@@ -48,3 +48,5 @@
 \contentsline {section}{Lose it all. Rebuild. Repeat.}{164}{}%
 \contentsline {section}{Na przypale albo wcale}{169}{}%
 \contentsline {section}{Piątek to zły początek}{174}{}%
+\contentsline {section}{Syzyfowe prace}{175}{}%
+\contentsline {section}{W~Piekle}{183}{}%
