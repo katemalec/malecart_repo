@@ -50,3 +50,4 @@
 \contentsline {section}{Piątek to zły początek}{174}{}%
 \contentsline {section}{Syzyfowe prace}{175}{}%
 \contentsline {section}{W~Piekle}{183}{}%
+\contentsline {section}{Pętle skończone}{196}{}%
