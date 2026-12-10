@@ -51,3 +51,4 @@
 \contentsline {section}{Syzyfowe prace}{175}{}%
 \contentsline {section}{W~Piekle}{183}{}%
 \contentsline {section}{Pętle skończone}{196}{}%
+\contentsline {section}{Latex i~kawa o~dwudziestej wieczorem}{211}{}%
