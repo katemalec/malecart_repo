@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796933756.2071 "gitignore.tex" "gitignore.pdf" "gitignore" 1796933758.88531 0
+["pdflatex"] 1797016308.5894 "gitignore.tex" "gitignore.pdf" "gitignore" 1797016311.03745 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx0900.tfm" 1136768653 3584 1a7de6c99457381c64abc1a7c545505f ""
@@ -111,9 +111,9 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1790144823 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1790144642 3636776 de057d633c8e40e6b18afe4715799b0c ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "gitignore.aux" 1796933758.57755 5232 d507b00a988b862b0d43e00d63de3ef1 "pdflatex"
-  "gitignore.tex" 1796933755.95154 324354 079ac35999eec4f859f13399f0ae8215 ""
-  "gitignore.toc" 1796933758.58156 2818 2be4f8f52592a67f0e8133a0658fe656 "pdflatex"
+  "gitignore.aux" 1797016310.76198 5319 bfba01365fa8d5756943563cf0aa64ae "pdflatex"
+  "gitignore.tex" 1797016308.35806 331945 46684366db9698f47e0569d3920dc99c ""
+  "gitignore.toc" 1797016310.76604 2864 fadb5adbcaee42609d4235f199f86647 "pdflatex"
   (generated)
   "gitignore.aux"
   "gitignore.log"
