@@ -24,6 +24,58 @@
 \linespread{1.3}
 \checkandfixthelayout
 
+\newcommand{\subtitle}[1]{%
+  \posttitle{\par\vskip 0.5em{\normalfont\large\itshape #1\par}\end{center}\vskip 0.5em}%
+}
+
+% Definicje
+\makeatletter
+\newenvironment{definicja}[1]{%
+  \def\FrameCommand{\vrule width 0.6pt \hspace{10pt}}%
+  \MakeFramed{\advance\hsize -\width \FrameRestore}%
+  \small
+  \setlength{\leftmargini}{1.2em}%
+  \noindent\textit{#1}\par\nobreak\vspace{0.3em}%
+  \@afterindentfalse\@afterheading
+}{%
+  \par\unskip
+  \endMakeFramed
+}
+\makeatother
+
+\aliaspagestyle{part}{empty}
+\aliaspagestyle{cleared}{empty}
+
+\newcounter{ilustracja}
+
+% Ilustracje centrowane
+\newcommand{\ilustracja}[3][0.45\textwidth]{%
+  \refstepcounter{ilustracja}%
+  \par\vspace{0.4\baselineskip}
+  {\centering
+    \begin{minipage}{#1}
+      \includegraphics[width=\linewidth]{#2}\par\vspace{0.25em}
+      {\small\linespread{1.05}\selectfont \textit{Ilustracja~\theilustracja.} #3\par}
+    \end{minipage}\par}%
+  \vspace{0.4\baselineskip}
+}
+
+% Ilustracje do lewej
+\newcommand{\ilustracjalewa}[3][0.35\textwidth]{%
+  \refstepcounter{ilustracja}%
+  \par\vspace{0.2\baselineskip}
+  \noindent
+  \begin{minipage}[t]{#1}%
+    \vspace{0pt}%
+    \includegraphics[width=\linewidth]{#2}%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{\dimexpr\textwidth - #1 - 1em\relax}%
+    \vspace{0pt}%
+    {\small\linespread{1.05}\selectfont \textit{Ilustracja~\theilustracja.} #3\par}%
+  \end{minipage}%
+  \par\vspace{0.2\baselineskip}
+}
+
 % Wiersze (natywne w memoir) i listy
 \setlength{\vleftmargin}{0pt}
 \indentpattern{0}
@@ -32,6 +84,7 @@
 \emergencystretch=1em
 
 \title{Notatki do wykładów}
+\subtitle{Malarstwo I rok}
 \author{Kate Malec}
 \date{\the\year}
 
@@ -45,13 +98,73 @@
 \vspace*{\fill}
 \begin{flushright}
     \itshape
-    ~ % lorem ipsum
+    z podziękowaniami dla wykładowców UMCS:\\
+    prof. Jerzego Żywickiego oraz dr Mikołaja Kowalskiego
 \end{flushright}
+
 
 \newpage
 \tableofcontents*
-\newpage
 
+\newpage
+\part{Wstęp do historii sztuki}
+\section{Gotyk}
+Myśląc o~gotyku, dobrze jest pamiętać o~dwóch faktach: po pierwsze, nic w~Europie nie trwało tyle, co gotyk. Po drugie: gotyk wypłynął na solidnym przypale. Zacznijmy od definicji.
+
+\begin{definicja}{Gotyk}
+II~styl średniowieczny --- trwał od 1144~r. do końca XV~w.
+
+Rozpoczął się tuż przed połową XII~w. we Francji (1144~r., Saint-Denis pod Paryżem), pod koniec XII~w. przyjęła go Anglia, a~w~początkach XIII~w. reszta katolickiej Europy. Do Polski dotarł ze standardowym dla nas solidnym opóźnieniem: w~roku 1244.
+\end{definicja}
+
+Rozmowę o~gotyku zaczynamy od narysowania Paryża, który wówczas nie był Paryżem, a~Lutecją (jak potwierdza wiarygodne źródło historyczne polecane przez profesora: francuska seria komiksowa \textit{Asterix}). Kluczowy będzie tu rok 250, kiedy to następuje męczeńska śmierć biskupa Dionizego. Ale najpierw szybki kurs rysowania Paryża, przeprowadzony przez prof.~Jerzego Żywickiego.
+
+\ilustracjalewa{ilustracje/rysunek-paryz-1.jpg}{Rysujemy owal. Ten owal to centrum Paryża. Obwódkę obecnie stanowi potężna trzypasmowa autostrada. Wewnątrz mieszka ok.~2,5~mln paryżan. Poza tym obszarem dodatkowe 8~mln.}
+
+\ilustracjalewa{ilustracje/rysunek-paryz-2.jpg}{Od dołu wpływa Sekwana, która po wypłynięciu otacza Paryż.}
+
+\ilustracjalewa{ilustracje/rysunek-paryz-3.jpg}{Na Sekwanie są dwie wyspy. To miejsce było kluczowe dla powstania miasta --- rzeka stanowiła naturalną ochronę osady przed napastnikami w~początkach jej istnienia. Na wyspie po lewej znajduje się katedra Notre-Dame.}
+
+\ilustracjalewa{ilustracje/rysunek-paryz-4.jpg}{Powyżej, nad wyspami, zaznaczamy kółkiem wzgórze Montmartre --- wzgórze, na którym odbyło się stracenie świętego Dionizego.}
+
+\ilustracjalewa{ilustracje/rysunek-paryz-5.jpg}{Krzyżykiem na północ od centrum Paryża zaznaczamy kaplicę Saint-Denis --- obecnie cała dzielnica nosi taką nazwę. To tu powstanie pierwsza gotycka bazylika.}
+
+Wspomnijmy teraz datę, o~którą pan profesor pyta co wykład. Tak, chodzi o~rok 313.
+
+\begin{definicja}{Rok 313}
+W~Mediolanie cesarz Konstantyn Wielki podpisuje edykt mediolański, który nadaje wolność wyznaniową w~Cesarstwie Rzymskim. W~skrócie oznacza to koniec prześladowania chrześcijan.
+\end{definicja}
+
+Niestety, zanim ta słodka data nastąpiła, wydarzyło się wiele nieprzyjemnych rzeczy, które miały jednak spory wpływ na rozwój kultury Europy.
+
+Mamy rok 250 naszej ery, co oznacza, że wiara chrześcijańska wciąż jest zakazana, a~jej wyznawców boleśnie się prześladuje. Być może ten fakt sam w~sobie wpłynął tak pozytywnie na szerzenie się wiary --- w~końcu owoc zakazany smakuje najlepiej. W~każdym razie tak się stało, że w~tym roku w~Lutecji dokonano ataku na tajne zgromadzenie chrześcijańskie. Finalnie wpadł tylko szef --- biskup Dionizy. Dionizy niestety musiał samodzielnie ponieść konsekwencje tego wydarzenia w~sposób najgorszy z~możliwych --- był torturowany. W~pierwszej kolejności kazano mu wyprzeć się Chrystusa, czego oczywiście nie zrobił. W~drugiej: wydać swoich współwyznawców, czego także nie zrobił. W~efekcie po długich torturach stracono go na górze Montmartre --- Górze Męczenników. Legenda głosi, że gdy kat ściął już jego głowę, ten podniósł ją i~przeszedł, dźwigając ją, jeszcze około siedmiu kilometrów na północ, gdzie w~końcu upadł. Tam też został pochowany. I~na tym ziarenku wykiełkował w~przyszłości gotyk. Ale nie był to jedyny przypał, jaki przyczynił się do wypłynięcia tego stylu.
+
+Po edykcie mediolańskim chrześcijanie paryscy postanowili wznieść ku pamięci Dionizego świątynię w~miejscu jego pochówku, jednocześnie obierając go na swojego patrona. Zadanie zlecono zakonowi benedyktynów. Benedyktyni byli dobrzy w~te klocki, jako że ich mottem przewodnim było \textit{ora et labora}, tzn. módl się i~pracuj. Oznaczało to tyle, że panowie nie marnowali życia na samą tylko modlitwę, a~praca była sama w~sobie formą chwalenia Stwórcy. Zasłynęli jako zakon wyjątkowo samodzielny, żeby nie powiedzieć --- zamożny. Rzetelna praca szybko generowała nadwyżki towarów. Zajmowali się wszystkim: od uprawy roli po hodowlę zwierząt i~rzemiosło. Dlatego wszelkie świątynie znajdujące się pod ich opieką zawsze obfitowały w~piękny wystrój --- pieniędzy im nie brakowało. Gdy pojawił się kościół ku czci Dionizego, którego ogłoszono świętym, postanowiono, że miejsce wszystkich królów jest u~boku patrona. Tak też kościół ten stał się jednocześnie miejscem pochówku panujących.
+
+Niestety, poza zamiłowaniem do pracy benedyktynów cechowała także słabość do rzeczy ludzkich, jak jedzenie, picie i~oczywiście --- kobiety (co złe, to nasze). Los chciał, że za panowania opata Adama, który był wybitnym miłośnikiem radości doczesnej, kościół popadł w~totalną ruinę. W~końcu jednak, po latach rządów, opat ten zrobił dla zakonu coś dobrego: zmarł.
+
+Po śmierci Adama na jego stanowisko przydzielono Sugera. Ten z~kolei, choć podobno niepozornego wzrostu, cechował się wybitnym charakterem. (Ciekawe, spod jakiego był znaku zodiaku? Przepraszam, musiałam.) Gdy Suger odkrył stan kościoła oraz samego zakonu, podwinął rękawy i~wziął sprawy w~swoje ręce. Niestety, kościół był w~takim stanie, że częściowo nadawał się tylko do zburzenia i~postawienia na nowo. Suger wykorzystał ten fakt do jego całkowitej przebudowy. Co więcej --- dotychczasowa konstrukcja nie pozwalała na wizyty zbyt wielu wiernych. Nowa bazylika miała być potężna i~przestronna. Tak też (niestety nie wiem skąd, a~boję się pytać, bo pan profesor chyba nie lubi moich pytań) znalazł architektów, którzy postawili konstrukcję zupełnie odbiegającą od dotychczasowego stylu romańskiego.
+
+I~tu dochodzimy do ciekawego miejsca. Jak zauważył pan profesor, gdyby sytuacja miała miejsce gdzieś na totalnym zadupiu (przepraszam za dosłowność), piękny kościół stałby sam sobie, a~poza okolicznymi wiernymi mało kto by o~nim słyszał. Tak się jednak stało, że było to bardzo ważne miejsce ze względu na groby władców. Po ukończeniu odbudowy odbyło się uroczyste poświęcenie bazyliki, na które zjechali się możni z~całego kraju. Gdy osoby żyjące na co dzień w~realiach stylu romańskiego weszły do świątyni wybudowanej w~stylu gotyckim --- uległy natychmiastowemu zachwytowi. Po imprezie, wracając do swoich miejsc zamieszkania, rozpoczęły stawianie nowych świątyń właśnie w~tym stylu. Tak też przypał przypałem, ale gotyk szerzył się owocnie. I~myślę, że jesteśmy wszyscy zgodni co do tego, że powinien obowiązywać do dziś.
+
+W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzroście świątynii do góry. Pięcie się w górę symbolizowało pięcie się ku Bogu. Tak na palcach, jak na piętach.
+
+
+
+\begin{definicja}{W gotyku ważne są:}
+    Konstrukcja szkieletowa:
+\begin{itemize}
+    \item sklepienie krzyżowo-żebrowo
+    \item łuki (łęki) przyporowe (odporowe)
+    \item przypory (skarpy, szkarpy)
+    \item wieże sił
+\end{itemize}
+    oraz łuk ostry w konstrukcji i dekoracji.
+\end{definicja}
+
+
+\newpage
+\part {Technologia malarstwa}
 \section{Rozdział pierwszy}
 
 \end{document}
