@@ -31,6 +31,26 @@
 \setlength{\leftmargini}{0pt}
 \emergencystretch=1em
 
+% Styl dat jako podnagłówków
+\setsubsecheadstyle{\normalfont\normalsize\itshape\raggedright}
+\setbeforesubsecskip{-2.2ex plus -0.8ex minus -0.2ex} 
+\setaftersubsecskip{0.8ex plus 0.2ex}
+
+% Polecenie do wstawiania dat w tekście
+\newcommand{\dzien}[1]{\subsection{#1}}
+
+\maxtocdepth{section}
+
+\newenvironment{przepis}[1]{%
+  \def\FrameCommand{\vrule width 0.6pt \hspace{10pt}}%
+  \MakeFramed{\advance\hsize -\width \FrameRestore}%
+  \small
+  \setlength{\leftmargini}{1.2em}% żeby wypunktowania nie wchodziły na kreskę
+  \noindent\textit{#1}\par\vspace{0.3em}\noindent\ignorespaces
+}{%
+  \endMakeFramed
+}
+
 \title{Dzienniki artystyczne}
 \author{Kate Malec}
 \date{\the\year}
@@ -50,8 +70,32 @@
 
 \newpage
 \tableofcontents*
-\newpage
 
-\section{Rozdział pierwszy}
+\newpage
+\section{Grudzień}
+\dzien{13 grudnia}
+Z~kleju, który pozostał po ostatnim przeklejaniu płócien, przygotowuję pobiałkę. Mam ochotę spróbować gruntów olejowych, ale jedno z~płócien o~boku około osiemdziesięciu centymetrów zagruntowałam tylko w~części --- pobiałka skończyła się w~trakcie malowania. Muszę więc przygotować ten sam grunt, by dokończyć bielenie. Krosno jest solidne, więc sam naciąg nie uległ zniszczeniu, czego się bardzo obawiałam.
+
+\begin{przepis}{Przepis na pobiałkę}
+Roztwór kleju króliczego 7\% podgrzany do temperatury $50\text{--}60^\circ\mathrm{C}$\\
+kreda i~biel tytanowa w~proporcjach $3:1$, aż przestanie się zatapiać po wsypaniu
+\end{przepis}
+
+Niestety, w~trakcie podgrzewania kleju wychodzę na spacer z~sukami. Po powrocie przygotowuję grunt z~wody klejowej. Maluję około pięciu płócien, większość po raz drugi. Po malowaniu, gdy grunt jest suchy, niezgrabnie chwytam palcami jedno z~mniejszych płócien od spodu. Pod naporem dłoni czuję delikatne pyknięcie. Struktura gruntu pęka, choć linii pęknięć właściwie nie widać. Już wiem, że podgrzałam roztwór do zdecydowanie wyższej temperatury niż to graniczne $65^\circ\mathrm{C}$. Bardzo mi przykro, ale te moje pierwsze płótna to nie będą mercedesy.
+
+Przystępuję do produkcji drugiego gruntu. Dziś będzie to grunt półtłusty.
+
+\begin{przepis}{Przepis na grunt półtłusty}
+1~część wody klejowej\\
+0,33~części oleju lnianego\\
+kreda + biel w~proporcjach $2:1$
+\end{przepis}
+
+Przygotowałam litr wody klejowej. Odmierzam z~tego litra nieco poniżej połowy. Przy zabawie z~olejami trzeba uważać, bo pomyłka może drogo kosztować. Na zajęciach, gdy półtłusty robiła druga grupa, całość trzeba było robić jeszcze raz, a~wszystko, co pomalowali tym swoim, musieli skrobać. Okazało się, że części z~przepisu pomylili z~gramami --- dali za dużo oleju. Z~duszą na ramieniu wlewam olej do odmierzonej wody klejowej. Gruntowanie idzie dobrze, a~w~domu roznosi się zapach ryby. Suki tańcują.
+
+Dziś maluję bardzo dużym pędzlem do ścian, który zupełnie inaczej pracuje z~profilem krosna. Prowadząc pędzel prostopadle do boku podobrazia, mogłabym uzyskać niemal doskonale równą krawędź gruntu, ale poniżej rantu. To oznacza, że surowe płótno będzie widoczne także od przodu. Kłóci się to z~moim postrzeganiem rzeczywistości, więc bokiem pędzla zamykam grunt na brzegu krosna. Coraz bardziej zaczynam doceniać profile fazowane, ścięte skośnie. Test na pękanie idzie lepiej niż w~przypadku pobiałki, ale nie jest doskonale. Prawdopodobnie zrezygnuję z~ponownego gruntowania, żeby nie nawarstwiać kruchej struktury.
+
+Po kilku godzinach przecieram wybrane podobrazia papierem ściernym o~gradacji 120. Uzyskuję przyjemną, lekko szklistą powłokę.
+
 
 \end{document}

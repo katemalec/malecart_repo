@@ -1,2 +1,3 @@
 \babel@toc {polish}{}\relax 
-\contentsline {section}{Rozdział pierwszy}{4}{}%
+\contentsline {section}{Grudzień}{4}{}%
+\contentsline {subsection}{13 grudnia}{4}{}%
