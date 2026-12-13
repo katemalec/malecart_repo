@@ -21,8 +21,19 @@
 \setheaderspaces{*}{8mm}{*}
 
 \pagestyle{plain}
-\linespread{1.3} % zostawiam Twoje 1.3 (gdyby było za luźno, zmień na 1.15)
+\linespread{1.15} 
 \checkandfixthelayout
+
+% Definicje
+\newenvironment{definicja}[1]{%
+  \def\FrameCommand{\vrule width 0.6pt \hspace{10pt}}%
+  \MakeFramed{\advance\hsize -\width \FrameRestore}%
+  \small
+  \setlength{\leftmargini}{1em}% żeby wypunktowania nie wchodziły na kreskę
+  \noindent\textit{#1}\par\vspace{0.2em}\noindent\ignorespaces
+}{%
+  \endMakeFramed
+}
 
 % Wiersze (natywne w memoir) i listy
 \setlength{\vleftmargin}{0pt}
@@ -50,8 +61,38 @@
 
 \newpage
 \tableofcontents*
+
+\newpage
+\section{Intro}
+\begin{definicja}{Iloczyn kartezjański}
+Działanie na zbiorach opisujące zbiór par uporządkowanych utworzonych w~taki sposób, że pierwszy element pary należy do zbioru pierwszego, a~drugi do drugiego, zapisujemy:
+\[
+A \times B := \{(a, b) : a \in A \text{ i } b \in B\}
+\]
+\end{definicja}
+
+Kiedy myślę o~moich dzieciach i~o~moich psach, widzę dwa zbiory rozłączne. Zbiór~$A$ to dzieci, zbiór~$B$ to psy. Myślę wówczas o~iloczynie kartezjańskim. To znaczy, ile par uporządkowanych dziecko--pies mogę utworzyć? Jaka będzie moc ich iloczynu? Przy dwóch zbiorach trzyelementowych rachunek jest prosty:
+\[
+3^2 = 9
+\]
+Przy zadanych zbiorach:
+\[
+A = \{\text{Julia}, \text{Krzyś}, \text{Sebastian}\}, \qquad B = \{\text{Omega}, \text{Lucyna}, \text{Maks}\}
+\]
+otrzymujemy:
+\begin{align*}
+A \times B = \{
+&(\text{Julia}, \text{Omega}), (\text{Krzyś}, \text{Omega}), (\text{Sebastian}, \text{Omega}), \\
+&(\text{Julia}, \text{Lucyna}), (\text{Krzyś}, \text{Lucyna}), (\text{Sebastian}, \text{Lucyna}), \\
+&(\text{Julia}, \text{Maks}), (\text{Krzyś}, \text{Maks}), (\text{Sebastian}, \text{Maks})\}
+\end{align*}
+Tyle różnych par istnieje. Kiedy kładę wszystkich spać, muszę jednak sięgnąć do kombinatoryki, szukając odpowiedzi na pytanie: na ile sposobów mogę przydzielić psy dzieciom danego wieczora? Korzystam z silni:
+\[
+3! = 3 \cdot 2 \cdot 1 = 6
+\]
+Czyli mam aż sześć możliwości, a~i~tak będzie o~to awantura.
 \newpage
 
-\section{Rozdział pierwszy}
+\section{Lipiec}
 
 \end{document}

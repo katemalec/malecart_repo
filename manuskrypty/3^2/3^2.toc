@@ -1,2 +1,3 @@
 \babel@toc {polish}{}\relax 
-\contentsline {section}{Rozdział pierwszy}{4}{}%
+\contentsline {section}{Intro}{4}{}%
+\contentsline {section}{Lipiec}{5}{}%
