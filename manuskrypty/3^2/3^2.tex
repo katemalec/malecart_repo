@@ -1,0 +1,57 @@
+\documentclass[11pt,twoside]{memoir}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{microtype}
+\usepackage{graphicx}
+
+% Format 180 x 210 mm
+\setstocksize{210mm}{180mm}
+\settrimmedsize{\stockheight}{\stockwidth}{*}
+
+% {wewnętrzny (grzbiet)}{zewnętrzny}{*}
+\setlrmarginsandblock{24mm}{36mm}{*}
+% {górny}{dolny}{*}
+\setulmarginsandblock{24mm}{30mm}{*}
+\setheaderspaces{*}{8mm}{*}
+
+\pagestyle{plain}
+\linespread{1.3} % zostawiam Twoje 1.3 (gdyby było za luźno, zmień na 1.15)
+\checkandfixthelayout
+
+% Wiersze (natywne w memoir) i listy
+\setlength{\vleftmargin}{0pt}
+\indentpattern{0}
+\setsecnumdepth{none}
+\setlength{\leftmargini}{0pt}
+\emergencystretch=1em
+
+\title{$3^2$}
+\author{Kate Malec}
+\date{\the\year}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+\newpage
+
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{flushright}
+    \itshape
+    z~pozdrowieniami dla pomysłodawcy tytułu
+\end{flushright}
+
+\newpage
+\tableofcontents*
+\newpage
+
+\section{Rozdział pierwszy}
+
+\end{document}

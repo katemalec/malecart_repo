@@ -1,0 +1,51 @@
+\documentclass[12pt,twoside]{memoir}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{microtype}
+\usepackage{graphicx}
+
+\setstocksize{210mm}{210mm}
+\settrimmedsize{\stockheight}{\stockwidth}{*}
+\setlrmarginsandblock{40mm}{40mm}{*}
+\setulmarginsandblock{40mm}{40mm}{*}
+\setheaderspaces{*}{10mm}{*}
+
+\pagestyle{plain}
+\checkandfixthelayout
+
+\setlength{\vleftmargin}{0pt}
+\indentpattern{0}
+\setsecnumdepth{none}
+\setlength{\leftmargini}{0pt}
+\emergencystretch=1em
+
+\title{Album roboczy}
+\author{Kate Malec}
+\date{\the\year}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+\newpage
+
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{flushright}
+    \itshape
+    ~ % lorem ipsum
+\end{flushright}
+
+\newpage
+\tableofcontents*
+\newpage
+
+\section{Rozdział pierwszy}
+
+\end{document}
