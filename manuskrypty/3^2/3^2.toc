@@ -1,3 +1,2 @@
 \babel@toc {polish}{}\relax 
 \contentsline {section}{Intro}{4}{}%
-\contentsline {section}{Lipiec}{5}{}%

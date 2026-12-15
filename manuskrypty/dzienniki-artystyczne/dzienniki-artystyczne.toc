@@ -1,3 +1,5 @@
 \babel@toc {polish}{}\relax 
 \contentsline {section}{Grudzień}{4}{}%
 \contentsline {subsection}{12 grudnia}{4}{}%
+\contentsline {subsection}{13 grudnia}{6}{}%
+\contentsline {subsection}{14 grudnia}{7}{}%

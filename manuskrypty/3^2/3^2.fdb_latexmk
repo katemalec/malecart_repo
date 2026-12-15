@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1797193144.21595 "3^2.tex" "3^2.pdf" "3^2" 1797193145.48373 0
+["pdflatex"] 1797304975.95523 "3^2.tex" "3^2.pdf" "3^2" 1797304977.25423 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1440.tfm" 1136768653 3584 13049b61b922a28b158a38aeff75ee9b ""
@@ -109,9 +109,9 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1790144823 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1790144642 3636776 de057d633c8e40e6b18afe4715799b0c ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "3^2.aux" 1797193145.27999 421 4e848c76755ee8468855e318c4076340 "pdflatex"
-  "3^2.tex" 1797193144.01507 2830 6062221887f96cfd42e0a0e55d45caaa ""
-  "3^2.toc" 1797193145.28291 104 8da0d14f70fec56126ff61702a79fb12 "pdflatex"
+  "3^2.aux" 1797304977.04559 342 645b9a1d6fcf1141a463554b6cbdd326 "pdflatex"
+  "3^2.tex" 1797304974.25198 2811 cd469cdcc80ce824d3a6eee81ce015bf ""
+  "3^2.toc" 1797304977.04667 66 3abcd48046079e6e716ce38f28e10c69 "pdflatex"
   (generated)
   "3^2.aux"
   "3^2.log"
