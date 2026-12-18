@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  18 DEC 2026 21:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  18 DEC 2026 21:59
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -668,13 +668,13 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 10924 strings out of 467525
- 173688 string characters out of 5418982
+ 10922 strings out of 467525
+ 173668 string characters out of 5418982
  650611 words of memory out of 5000000
  39560 multiletter control sequences out of 15000+600000
- 649159 words of font info for 156 fonts, out of 8000000 for 9000
+ 649101 words of font info for 155 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 85i,11n,93p,1159b,355s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 85i,11n,93p,1156b,355s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb>
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></u
 sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr
@@ -687,7 +687,7 @@ live/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texli
 ve/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive
 /2026/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb></usr/local/texlive/2
 026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on dzienniki-artystyczne.pdf (12 pages, 4200536 bytes).
+Output written on dzienniki-artystyczne.pdf (12 pages, 4200600 bytes).
 PDF statistics:
  107 PDF objects out of 1000 (max. 8388607)
  65 compressed objects within 1 object stream
