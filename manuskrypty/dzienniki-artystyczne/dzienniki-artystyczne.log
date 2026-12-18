@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  15 DEC 2026 05:07
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  18 DEC 2026 21:39
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -33,8 +33,8 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 )
 \trimtop=\skip52
 \trimedge=\skip53
-(/usr/local/texlive/2026/texmf-dist/tex/latex/memoir/mem11.clo
-File: mem11.clo 2022/07/29 v0.5 memoir class 11pt size option
+(/usr/local/texlive/2026/texmf-dist/tex/latex/memoir/mem10.clo
+File: mem10.clo 2022/07/29 v0.5 memoir class 10pt size option
 )
 \binding=\skip54
 \spinemargin=\skip55
@@ -528,48 +528,49 @@ File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 Stock height and width: 597.50787pt by 512.1496pt
 Top and edge trims: 0pt and 0pt
 Page height and width: 597.50787pt by 512.1496pt
-Text height and width: 446.2002pt by 341pt
+Text height and width: 442pt by 341pt
 Spine and edge margins: 68.2866pt and 102.42992pt
-Upper and lower margins: 68.2866pt and 83.02107pt
-Headheight and headsep: 13.6pt and 22.76219pt
-Footskip: 27.46295pt
+Upper and lower margins: 68.2866pt and 87.22127pt
+Headheight and headsep: 12pt and 22.76219pt
+Footskip: 25.29494pt
 Columnsep and columnseprule: 10pt and 0pt
 Marginparsep and marginparwidth: 7pt and 88.42992pt
-Sidecapsep and sidecapwidth: 7pt and 111pt
-Sidebarhsep and sidebarwidth: 7pt and 111pt
-Sidebarvsep and sidebartopsep: 13.6pt and 0pt
-Sidebarheight: 539.9202pt
-Sidefoothsep and sidefootwidth: 7pt and 111pt
-Sidefootvsep and sidefootheight: 13.6pt and 539.9202pt
+Sidecapsep and sidecapwidth: 7pt and 128pt
+Sidebarhsep and sidebarwidth: 7pt and 128pt
+Sidebarvsep and sidebartopsep: 12pt and 0pt
+Sidebarheight: 548.39996pt
+Sidefoothsep and sidefootwidth: 7pt and 128pt
+Sidefootvsep and sidefootheight: 12pt and 548.39996pt
 ******************************************************
 
+\c@ilustracja=\count351
 (./dzienniki-artystyczne.aux
 Package babel Info: 'polish' activates 'polish' shorthands.
 (babel)             Reported on input line 6.
 )
 \openout1 = `dzienniki-artystyczne.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 58.
-LaTeX Font Info:    ... okay on input line 58.
-LaTeX Info: Redefining \microtypecontext on input line 58.
-Package microtype Info: Applying patch `item' on input line 58.
-Package microtype Info: Applying patch `toc' on input line 58.
-Package microtype Info: Applying patch `eqnum' on input line 58.
-Package microtype Info: Applying patch `footnote' on input line 58.
-Package microtype Info: Applying patch `verbatim' on input line 58.
-LaTeX Info: Redefining \microtypesetup on input line 58.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 78.
+LaTeX Font Info:    ... okay on input line 78.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 78.
+LaTeX Font Info:    ... okay on input line 78.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 78.
+LaTeX Font Info:    ... okay on input line 78.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 78.
+LaTeX Font Info:    ... okay on input line 78.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 78.
+LaTeX Font Info:    ... okay on input line 78.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 78.
+LaTeX Font Info:    ... okay on input line 78.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 78.
+LaTeX Font Info:    ... okay on input line 78.
+LaTeX Info: Redefining \microtypecontext on input line 78.
+Package microtype Info: Applying patch `item' on input line 78.
+Package microtype Info: Applying patch `toc' on input line 78.
+Package microtype Info: Applying patch `eqnum' on input line 78.
+Package microtype Info: Applying patch `footnote' on input line 78.
+Package microtype Info: Applying patch `verbatim' on input line 78.
+LaTeX Info: Redefining \microtypesetup on input line 78.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -585,16 +586,16 @@ File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman
 (RS)
 ) (/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count351
+\scratchcounter=\count352
 \scratchdimen=\dimen262
 \scratchbox=\box61
-\nofMPsegments=\count352
-\nofMParguments=\count353
+\nofMPsegments=\count353
+\nofMParguments=\count354
 \everyMPshowfont=\toks40
-\MPscratchCnt=\count354
+\MPscratchCnt=\count355
 \MPscratchDim=\dimen263
-\MPnumerator=\count355
-\makeMPintoPDFobject=\count356
+\MPnumerator=\count356
+\makeMPintoPDFobject=\count357
 \everyMPtoPDFconversion=\toks41
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
@@ -604,14 +605,14 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-LaTeX Font Info:    Trying to load font information for U+msa on input line 60.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 80.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 60.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 80.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
@@ -621,10 +622,42 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 
 {/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/loc
 al/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] [2] (./dz
-ienniki-artystyczne.toc) [3]
-Underfull \vbox (badness 1448) has occurred while \output is active []
+ienniki-artystyczne.toc) [3] [4] [5] [6] [7]
+<img/rozwazania-nad-forma-istnienia-szkice.jpg, id=37, 240.9pt x 321.3606pt>
+File: img/rozwazania-nad-forma-istnienia-szkice.jpg Graphic file (type jpg)
+<use img/rozwazania-nad-forma-istnienia-szkice.jpg>
+Package pdftex.def Info: img/rozwazania-nad-forma-istnienia-szkice.jpg  used on
+ input line 144.
+(pdftex.def)             Requested size: 153.44896pt x 204.70407pt.
 
-[4] [5] [6] [7] [8]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[8]
+<img/rozwazania-nad-forma-istnienia-1.jpg, id=41, 240.9pt x 321.3606pt>
+File: img/rozwazania-nad-forma-istnienia-1.jpg Graphic file (type jpg)
+<use img/rozwazania-nad-forma-istnienia-1.jpg>
+Package pdftex.def Info: img/rozwazania-nad-forma-istnienia-1.jpg  used on inpu
+t line 145.
+(pdftex.def)             Requested size: 153.44896pt x 204.70407pt.
+[9 <./img/rozwazania-nad-forma-istnienia-szkice.jpg> <./img/rozwazania-nad-form
+a-istnienia-1.jpg>]
+<img/rozwazania-nad-forma-istnienia.jpg, id=45, 240.9pt x 321.3606pt>
+File: img/rozwazania-nad-forma-istnienia.jpg Graphic file (type jpg)
+<use img/rozwazania-nad-forma-istnienia.jpg>
+Package pdftex.def Info: img/rozwazania-nad-forma-istnienia.jpg  used on input 
+line 151.
+(pdftex.def)             Requested size: 238.69896pt x 318.43237pt.
+
+Underfull \hbox (badness 2376) in paragraph at lines 151--151
+\T1/cmr/m/n/9 (+20) nik¦, w któ-rej wraz
+ []
+
+
+Underfull \hbox (badness 1735) in paragraph at lines 151--151
+\T1/cmr/m/n/9 (+20) zgª¦-biam zbyt-nio de-
+ []
+
+[10 <./img/rozwazania-nad-forma-istnienia.jpg>] [11] [12]
 \tf@toc=\write4
 \openout4 = `dzienniki-artystyczne.toc'.
 
@@ -635,28 +668,29 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 10864 strings out of 467525
- 172284 string characters out of 5418982
- 649409 words of memory out of 5000000
- 39529 multiletter control sequences out of 15000+600000
- 648688 words of font info for 143 fonts, out of 8000000 for 9000
+ 10924 strings out of 467525
+ 173688 string characters out of 5418982
+ 650611 words of memory out of 5000000
+ 39560 multiletter control sequences out of 15000+600000
+ 649159 words of font info for 156 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 85i,11n,93p,1018b,355s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 85i,11n,93p,1159b,355s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb>
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></
-usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></us
-r/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb></usr/
-local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb></usr/lo
-cal/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/loca
-l/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/
-texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb></usr/local/te
-xlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1728.pfb></usr/local/texl
-ive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb></usr/local/texliv
-e/2026/texmf-dist/fonts/type1/public/cm-super/sfti1095.pfb>
-Output written on dzienniki-artystyczne.pdf (8 pages, 173816 bytes).
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></u
+sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr
+/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/l
+ocal/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/loc
+al/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb></usr/local
+/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb></usr/local/t
+exlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/tex
+live/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texli
+ve/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive
+/2026/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb></usr/local/texlive/2
+026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
+Output written on dzienniki-artystyczne.pdf (12 pages, 4200536 bytes).
 PDF statistics:
- 87 PDF objects out of 1000 (max. 8388607)
- 54 compressed objects within 1 object stream
+ 107 PDF objects out of 1000 (max. 8388607)
+ 65 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
- 38913 words of extra memory for PDF output out of 42996 (max. 10000000)
+ 38928 words of extra memory for PDF output out of 42996 (max. 10000000)
 

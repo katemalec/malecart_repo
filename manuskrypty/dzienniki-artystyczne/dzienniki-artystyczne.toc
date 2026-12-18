@@ -3,3 +3,5 @@
 \contentsline {subsection}{12 grudnia}{4}{}%
 \contentsline {subsection}{13 grudnia}{6}{}%
 \contentsline {subsection}{14 grudnia}{7}{}%
+\contentsline {subsection}{16 grudnia}{10}{}%
+\contentsline {subsection}{18 grudnia\textnormal {\enspace ---\enspace \small \itshape Na każdego jest sposób. Nie toporem, to uśmiechem.}}{11}{}%

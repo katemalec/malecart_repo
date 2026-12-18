@@ -1,4 +1,4 @@
-\documentclass[11pt,twoside]{memoir}
+\documentclass[10pt,twoside]{memoir}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -37,7 +37,9 @@
 \setaftersubsecskip{0.8ex plus 0.2ex}
 
 % Polecenie do wstawiania dat w tekście
-\newcommand{\dzien}[1]{\subsection{#1}}
+\newcommand{\dzien}[2][]{%
+  \subsection{#2\if\relax\detokenize{#1}\relax\else\textnormal{\enspace---\enspace\small\itshape #1}\fi}%
+}
 
 \maxtocdepth{section}
 
@@ -49,6 +51,24 @@
   \noindent\textit{#1}\par\vspace{0.3em}\noindent\ignorespaces
 }{%
   \endMakeFramed
+}
+
+\newcounter{ilustracja}
+
+% Ilustracje do lewej
+\newcommand{\ilustracja}[3][0.3\textwidth]{%
+  \refstepcounter{ilustracja}%
+  \par\vspace{0.2\baselineskip}
+  \noindent
+  \begin{minipage}[t]{#1}%
+    \vspace{0pt}%
+    \includegraphics[width=\linewidth]{#2}%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{\dimexpr\textwidth - #1 - 1em\relax}%
+    \vspace{0pt}%
+    {\small\linespread{1.05}\selectfont \textit{Fot~\theilustracja.} #3\par}%
+  \end{minipage}%
+  \par\vspace{0.2\baselineskip}
 }
 
 \title{Dzienniki artystyczne}
@@ -114,5 +134,34 @@ Później wyszło na jaw parę innych spraw, jak zgrzyty z~tym studentem, co ju�
 Po miesiącach, gdy w~domu nie brałam pędzla do rąk, spędziłam przy sztalugach dobrych parę godzin. Przyniosłam jedno z~tych swoich pierwszych gruntowanych płócien. Trwały w~tym czasie zajęcia z~rysunku, a~los chciał, że akurat tego dnia prowadził je nasz profesor od malarstwa. Nie miałam z~nim dużego doświadczenia, ale okazało się, że takiej korekty jak jego właśnie mi brakowało. Ma wyjątkowy dar wyłapywania rzeczy istotnych bez tłamszenia wizji artystycznej jednostki. W~trakcie zajęć jeden ze studentów powiedział mi, że już czeka na efekt końcowy mojego obrazu. Ja jemu wcześniej dałam znać, że podoba mi się jego szkic. Oboje mamy słabość do pracy walorem, a~nie rysunkiem.
 
 Wracając do domu o~dwudziestej, wyraziłam w~myśli swój głęboki żal, że w~zasadzie wcale nie chce mi się jeszcze wracać, a~najchętniej poszłabym do kawiarni pisać. Obawiałam się jednak o~zaniedbane obowiązki, no i~co ludzie powiedzą, że dzieci nie widziały dziś matki. Poza tym nie wzięłam ze sobą laptopa. Postanowiłam, że na przyszłość spróbuję załatwić wszystkie obowiązki rano.
+
+\fancybreak{* \quad * \quad *}
+
+Opowiedziałam mojemu profesorowi od malarstwa o~teorii dusz, której chwyciłam się, malując. Z~duszą na ramieniu i~niemal na jednym wydechu wyrecytowałam, jak to wszyscy jesteśmy elementami tego samego źródła, do którego wracamy co noc. Zwierzęta, ludzie, rośliny --- wszystko to jest ta sama energia. Gdy skończyłam, wstrzymałam oddech i~zamknęłam oczy w~oczekiwaniu na kubeł zimnej wody. Po chwili milczenia uchyliłam oko. Profesor patrzył na obraz, po czym powiedział:\\
+--- Proszę pani, nawet kamienie mają energię. Bardzo ciekawa teoria i~to się dobrze broni.\\
+Mogę spokojnie powiedzieć, że jeszcze nikt nigdy mnie tak nie zaskoczył.
+
+\ilustracja[0.45\textwidth]{img/rozwazania-nad-forma-istnienia-szkice.jpg}{\textit{Rozważania nad formą istnienia} --- szkice.}
+\ilustracja[0.45\textwidth]{img/rozwazania-nad-forma-istnienia-1.jpg}{\textit{Rozważania nad formą istnienia} --- podmalówka.}
+
+\newpage
+\dzien{16 grudnia}
+Niestety, choćbym nie wiem jak próbowała, nie jestem w~stanie wydłużyć doby. Budzę się wciąż o~drugiej nad ranem, ale mówię duchom, żeby mi odpuściły, po~czym wracam do~spania. Odkąd zaczęłam malować na wydziale, nie opuszczam tego miejsca przed godziną dwudziestą. Obiecuję sobie pisać po powrocie do domu, niestety, z~marnym skutkiem. Wdychanie terpentyny i~żywic bynajmniej nie pomaga.
+
+\ilustracja[0.7\textwidth]{img/rozwazania-nad-forma-istnienia.jpg}{\textit{Rozważania nad formą istnienia} --- kolejne warstwy. Będę musiała opracować technikę, w~której wraz z~ich narastaniem nie zgłębiam zbytnio detalu, bo obraz traci na przesadnym tłumaczeniu.}
+
+\newpage
+\dzien[Na każdego jest sposób. Nie toporem, to uśmiechem.]{18 grudnia}
+Nie liczę już nawet, ile bitew stoczyłam w~tym tygodniu. Ze zdziwieniem dostrzegam jednak, że ludzie tu (zarówno studenci, jak i~nauczyciele) za wszelką cenę dążą do porozumienia. Nawet jeśli ktoś się gdzieś czasem nadąsa, wszyscy koniec końców są mili i~rozmowni. Każdy unika jawnych konfrontacji. No, może poza jedną osobą. I~prodziekanem.
+
+Ostatnio jeden z~pracowników uczelni mnie przeprosił. Kilka osób mija mnie troszeczkę szerszym łukiem. Pani doktor, która lubuje się w~czepianiu się nas, jest wyjątkowo miła na zajęciach. Gasi pragnienie poza salą. Jeden pan doktor ukłonił mi się z~drugiego końca korytarza, choć przedtem ledwo burczał pod nosem ,,dzień dobry''. Z~kolei jedna ze studentek w~wieku emerytalnym nie mówi mi ,,cześć''. Może mieć to związek z~tym, jak publicznie i~dosadnie zwróciłam jej uwagę na wykładzie. Tuż po rozpoczęciu ma dziwny zwyczaj wyciągania kanapki w~folii aluminiowej i~zajadania jej na wprost wykładowcy. Najlepsze jest to, że tego dnia to ona się do mnie dosiadła. Myślę, że teraz już zawsze będę siadać koło niej.
+
+Studenci rozmawiają ze mną ostrożnie. Niektórzy nie rozmawiają wcale, ale są pozytywnie nastawieni. Podchodzą, gdy jestem w~towarzystwie osoby bardziej ,,bezpiecznej''. W~grupie jest studentka, którą inni odrzucają. Czasem mają trochę racji. Załatwiłam z~grubsza i~ten temat. Zmęczona jadę do kawiarni. Posiedzę trochę między ludźmi, uchwycę fragment strumienia.
+
+W~autobusie wybieram siedzenie. Jak bardzo niefortunne, zdaję sobie sprawę dopiero po fakcie. Pan na fotelu obok zajmuje bardzo dużo miejsca. Mimo wyraźnie słusznego wzrostu dostrzegam w~tym odrobinę uporu, żeby nie powiedzieć --- złośliwości. Gdy siadłam, nie cofnął ramienia, które boleśnie sterczy daleko w~głąb obszaru mojego siedziska. Siedząc wężykiem, wystaję poza własny fotel. Delikatnie kombinuję z~rękami. Wszelkie próby odzyskania należnej mi powierzchni spełzają na niczym.
+
+Zastanawiam się, jakie mam opcje. Jeśli zwrócę mu uwagę, może trafnie zauważyć, że jest jeszcze kilka innych pustych foteli i~przecież mogę się przesiąść --- przegrałam. Jeśli po prostu się przesiądę --- także przegrałam. Ostrożnie badam, czy mogę wsunąć ramię pod jego łokieć i~minąć się z~nim przestrzennie --- niestety, nie. Sprawdzam, czy na pewno nie wyprostuje rąk. Gdyby przeniósł dłonie w~stronę kolan, oboje moglibyśmy siedzieć w~miarę wygodnie. Niestety, nie. Czy naprawdę chce mi się tym zajmować? Nie, ale zostawienie sprawy bez reakcji to także podjęcie decyzji. Decyzji o~oddaniu ziemi bez walki. Siedząc wężykiem z~nienaturalnie spiętymi rękami i~wystając poza fotel, ważę, ile będzie mnie ta jazda kosztować emocjonalnie. Dlaczego usiadłam akurat tu? Było tyle możliwości, a~ja wybrałam miejsce tyłem do kierunku jazdy. Mogłam usiąść obok starszej pani miejsce wcześniej. Czuję, że nie obędzie się bez emocjonalnego kredytu i~negatywnych skutków ubocznych. Wzdycham. Jestem taka zmęczona. W~tym momencie doznaję olśnienia.
+
+Uśmiecham się błogo i~rozluźniam. Pozwalam ręce swobodnie oprzeć się o~ramię pana obok. Czuję, jak moje mięśnie rozprostowują się, a~przy tym prostuje się pole morficzne. Pogłaśniam muzykę w~słuchawkach i~wyobrażam sobie, że jedziemy z~panem razem. Rozluźniam się energetycznie. Czuję miłe ciepełko. Mam ochotę mu powiedzieć, że dawno z~nikim tak miło nie jechałam i~cieszę się, że postanowił mi towarzyszyć. Moje ramię wsiąka w~jego, a~jego w~moje. Bezsprzecznie jedziemy razem. Odrobinę żałuję, że wpadłam na to tak późno --- mogliśmy się cieszyć wzajemnym towarzystwem nieco dłużej. W~pewnym momencie pan pod pretekstem założenia słuchawek ustępuje powierzchni. Skurczył swoje pole. Chwilę później z~uśmiechem na twarzy opuszczam autobus. Zerkam do tyłu. Pan brutalnie unika kontaktu wzrokowego, ale jego wyraz twarzy będę długo nosić w~serduszku.
 
 \end{document}
