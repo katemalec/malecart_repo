@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1797627545.02712 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1797627546.57053 0
+["pdflatex"] 1797802105.63912 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1797802107.50932 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1200.tfm" 1136768653 3584 402da0b29eafbad07963b1224b222f18 ""
@@ -106,9 +106,12 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1790144823 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1790144642 3636776 de057d633c8e40e6b18afe4715799b0c ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "dzienniki-artystyczne.aux" 1797627546.34145 889 5a55c14d922e8404facf1fad104f40d0 "pdflatex"
-  "dzienniki-artystyczne.tex" 1797627544.7974 15341 2dfa530f17bd6eade8eb85f34fe1cf7b ""
-  "dzienniki-artystyczne.toc" 1797627546.34441 401 5709610d6f2902c5edf87a3c1ffaf21b "pdflatex"
+  "dzienniki-artystyczne.aux" 1797802107.28808 1043 4fa336fb407f2d47be54c52ef40478a5 "pdflatex"
+  "dzienniki-artystyczne.tex" 1797802105.42119 19199 ddfaf04e0ad57ad7e7a4771da2c847b2 ""
+  "dzienniki-artystyczne.toc" 1797802107.28928 510 d2919d9f9b2eeac257dae2859495a381 "pdflatex"
+  "img/irys-obraz.jpg" 1797796851 3578564 d43a0afd0b97473030a9564c24c21e7c ""
+  "img/irys.jpg" 1797762317.97595 2544661 f61ec4377e4ca0ea5d4e9d698ace78b3 ""
+  "img/przeksztalcenia-3.jpg" 1797800152.76248 1872380 9c603c18e6cc3af4ffd47a273b86d44a ""
   "img/rozwazania-nad-forma-istnienia-1.jpg" 1797620784.31509 1452719 c5a022dadcc6eb52ffd0639323c53934 ""
   "img/rozwazania-nad-forma-istnienia-szkice.jpg" 1797620815.44359 1143459 06b020113fbfc9f22290a78b0035e47e ""
   "img/rozwazania-nad-forma-istnienia.jpg" 1797620679.08845 1404822 bbaba344b8815b93a9c79b1878848cb6 ""
