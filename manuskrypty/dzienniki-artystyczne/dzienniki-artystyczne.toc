@@ -7,3 +7,4 @@
 \contentsline {subsection}{18 grudnia\textnormal {\enspace ---\enspace \small \itshape Na każdego jest sposób. Nie toporem, to uśmiechem.}}{11}{}%
 \contentsline {subsection}{20 grudnia\textnormal {\enspace ---\enspace \small \itshape Kiełkowanie}}{13}{}%
 \contentsline {subsection}{22 grudnia\textnormal {\enspace ---\enspace \small \itshape Wytwory własnych wyobrażeń}}{16}{}%
+\contentsline {subsection}{23 grudnia}{18}{}%

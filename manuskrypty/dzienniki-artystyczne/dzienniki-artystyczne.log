@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  22 DEC 2026 21:52
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  23 DEC 2026 21:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -699,6 +699,31 @@ Underfull \vbox (badness 5036) has occurred while \output is active []
 [15
 
  <./img/przeksztalcenia-3.jpg>] [16] [17]
+<img/z-omega.jpg, id=74, 2717.15125pt x 2717.15125pt>
+File: img/z-omega.jpg Graphic file (type jpg)
+<use img/z-omega.jpg>
+Package pdftex.def Info: img/z-omega.jpg  used on input line 207.
+(pdftex.def)             Requested size: 204.60208pt x 204.56529pt.
+[18 <./img/z-omega.jpg>]
+<img/podmalowka.jpg, id=78, 971.3088pt x 728.4816pt>
+File: img/podmalowka.jpg Graphic file (type jpg)
+<use img/podmalowka.jpg>
+Package pdftex.def Info: img/podmalowka.jpg  used on input line 212.
+(pdftex.def)             Requested size: 204.60208pt x 153.45251pt.
+<img/rajski-ptak.jpg, id=79, 728.4816pt x 971.3088pt>
+File: img/rajski-ptak.jpg Graphic file (type jpg)
+<use img/rajski-ptak.jpg>
+Package pdftex.def Info: img/rajski-ptak.jpg  used on input line 216.
+(pdftex.def)             Requested size: 238.69896pt x 318.26529pt.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[19
+
+ <./img/podmalowka.jpg>]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[20 <./img/rajski-ptak.jpg>] [21]
 \tf@toc=\write4
 \openout4 = `dzienniki-artystyczne.toc'.
 
@@ -709,11 +734,11 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 10957 strings out of 467525
- 174343 string characters out of 5418982
+ 10988 strings out of 467525
+ 174959 string characters out of 5418982
  650611 words of memory out of 5000000
- 39581 multiletter control sequences out of 15000+600000
- 649692 words of font info for 162 fonts, out of 8000000 for 9000
+ 39602 multiletter control sequences out of 15000+600000
+ 650045 words of font info for 167 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  85i,11n,93p,1279b,355s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb>
@@ -728,10 +753,10 @@ live/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texli
 ve/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive
 /2026/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb></usr/local/texlive/2
 026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on dzienniki-artystyczne.pdf (17 pages, 12217325 bytes).
+Output written on dzienniki-artystyczne.pdf (21 pages, 19317168 bytes).
 PDF statistics:
- 126 PDF objects out of 1000 (max. 8388607)
- 76 compressed objects within 1 object stream
+ 142 PDF objects out of 1000 (max. 8388607)
+ 85 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
- 38943 words of extra memory for PDF output out of 42996 (max. 10000000)
+ 38958 words of extra memory for PDF output out of 42996 (max. 10000000)
 
