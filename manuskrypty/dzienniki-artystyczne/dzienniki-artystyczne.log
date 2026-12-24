@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  23 DEC 2026 21:18
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  24 DEC 2026 23:11
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -702,18 +702,18 @@ Underfull \vbox (badness 5036) has occurred while \output is active []
 <img/z-omega.jpg, id=74, 2717.15125pt x 2717.15125pt>
 File: img/z-omega.jpg Graphic file (type jpg)
 <use img/z-omega.jpg>
-Package pdftex.def Info: img/z-omega.jpg  used on input line 207.
+Package pdftex.def Info: img/z-omega.jpg  used on input line 206.
 (pdftex.def)             Requested size: 204.60208pt x 204.56529pt.
 [18 <./img/z-omega.jpg>]
 <img/podmalowka.jpg, id=78, 971.3088pt x 728.4816pt>
 File: img/podmalowka.jpg Graphic file (type jpg)
 <use img/podmalowka.jpg>
-Package pdftex.def Info: img/podmalowka.jpg  used on input line 212.
+Package pdftex.def Info: img/podmalowka.jpg  used on input line 211.
 (pdftex.def)             Requested size: 204.60208pt x 153.45251pt.
 <img/rajski-ptak.jpg, id=79, 728.4816pt x 971.3088pt>
 File: img/rajski-ptak.jpg Graphic file (type jpg)
 <use img/rajski-ptak.jpg>
-Package pdftex.def Info: img/rajski-ptak.jpg  used on input line 216.
+Package pdftex.def Info: img/rajski-ptak.jpg  used on input line 215.
 (pdftex.def)             Requested size: 238.69896pt x 318.26529pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -723,7 +723,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  <./img/podmalowka.jpg>]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[20 <./img/rajski-ptak.jpg>] [21]
+[20 <./img/rajski-ptak.jpg>] [21] [22]
 \tf@toc=\write4
 \openout4 = `dzienniki-artystyczne.toc'.
 
@@ -753,10 +753,10 @@ live/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texli
 ve/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive
 /2026/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb></usr/local/texlive/2
 026/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on dzienniki-artystyczne.pdf (21 pages, 19317168 bytes).
+Output written on dzienniki-artystyczne.pdf (22 pages, 19318754 bytes).
 PDF statistics:
- 142 PDF objects out of 1000 (max. 8388607)
- 85 compressed objects within 1 object stream
+ 145 PDF objects out of 1000 (max. 8388607)
+ 87 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  38958 words of extra memory for PDF output out of 42996 (max. 10000000)
 

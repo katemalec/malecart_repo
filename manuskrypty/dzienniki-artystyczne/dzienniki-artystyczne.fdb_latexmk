@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798057105.87524 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1798057108.29232 0
+["pdflatex"] 1798150289.89261 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1798150292.18946 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1200.tfm" 1136768653 3584 402da0b29eafbad07963b1224b222f18 ""
@@ -106,9 +106,9 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1790144823 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1790144642 3636776 de057d633c8e40e6b18afe4715799b0c ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "dzienniki-artystyczne.aux" 1798057108.03672 1301 6383732624a85805596b706c4b09709f "pdflatex"
-  "dzienniki-artystyczne.tex" 1798057105.64959 26036 db00c903e28182a869fbe8067232d691 ""
-  "dzienniki-artystyczne.toc" 1798057108.03784 682 4e1444818488b9cd4c8bbe5f5f26044a "pdflatex"
+  "dzienniki-artystyczne.aux" 1798150291.95981 1388 252ae91ae62b5af27e317790174509e9 "pdflatex"
+  "dzienniki-artystyczne.tex" 1798150289.66212 27319 e5a6bfff3408adcd32e763a39ee67a8b ""
+  "dzienniki-artystyczne.toc" 1798150291.96113 728 2fd131311db0dec44c36c3621889c222 "pdflatex"
   "img/irys-obraz.jpg" 1797796851 3578564 d43a0afd0b97473030a9564c24c21e7c ""
   "img/irys.jpg" 1797762317.97595 2544661 f61ec4377e4ca0ea5d4e9d698ace78b3 ""
   "img/podmalowka.jpg" 1797857663 3274875 0ecb139380a8cf8bfae32d315789b2a4 ""
