@@ -1,11 +1,13 @@
 \babel@toc {polish}{}\relax 
-\contentsline {section}{Grudzień}{4}{}%
-\contentsline {subsection}{12 grudnia}{4}{}%
-\contentsline {subsection}{13 grudnia}{6}{}%
-\contentsline {subsection}{14 grudnia}{7}{}%
-\contentsline {subsection}{16 grudnia}{10}{}%
-\contentsline {subsection}{18 grudnia\textnormal {\enspace ---\enspace \small \itshape Na każdego jest sposób. Nie toporem, to uśmiechem.}}{11}{}%
-\contentsline {subsection}{20 grudnia\textnormal {\enspace ---\enspace \small \itshape Kiełkowanie}}{13}{}%
-\contentsline {subsection}{22 grudnia\textnormal {\enspace ---\enspace \small \itshape Wytwory własnych wyobrażeń}}{16}{}%
-\contentsline {subsection}{23 grudnia}{18}{}%
-\contentsline {subsection}{24 grudnia}{22}{}%
+\contentsline {part}{2026}{5}{}%
+\contentsline {section}{Grudzień}{7}{}%
+\contentsline {subsection}{12 grudnia}{7}{}%
+\contentsline {subsection}{13 grudnia}{9}{}%
+\contentsline {subsection}{14 grudnia}{10}{}%
+\contentsline {subsection}{16 grudnia}{13}{}%
+\contentsline {subsection}{18 grudnia\textnormal {\enspace ---\enspace \small \itshape Na każdego jest sposób. Nie toporem, to uśmiechem.}}{14}{}%
+\contentsline {subsection}{20 grudnia\textnormal {\enspace ---\enspace \small \itshape Kiełkowanie}}{16}{}%
+\contentsline {subsection}{22 grudnia\textnormal {\enspace ---\enspace \small \itshape Wytwory własnych wyobrażeń}}{19}{}%
+\contentsline {subsection}{23 grudnia}{21}{}%
+\contentsline {subsection}{24 grudnia}{25}{}%
+\contentsline {subsection}{25 grudnia\textnormal {\enspace ---\enspace \small \itshape Odzyskiwanie własnego osądu}}{26}{}%

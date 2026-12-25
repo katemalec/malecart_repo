@@ -1,7 +1,8 @@
 # Fdb version 4
-["pdflatex"] 1798150289.89261 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1798150292.18946 0
+["pdflatex"] 1798236394.05694 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1798236396.56071 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1095.tfm" 1136768653 3584 21b378cca2e40816b0e6d74a4dc98f04 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1200.tfm" 1136768653 3584 402da0b29eafbad07963b1224b222f18 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx2074.tfm" 1136768653 3584 7666d038713b9e38abb5c2e0f6972188 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecrm0500.tfm" 1136768653 3584 178baad7ffca7f5d3428a83bd7cc64c3 ""
@@ -40,6 +41,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb" 1248133631 33993 9b89b85fd2d9df0482bd47194d1d3bf3 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb" 1248133631 32587 1788b0c1c5b39540c96f5e42ccd6dae8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb" 1248133631 32716 08e384dc442464e7285e891af9f45947 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1095.pfb" 1215737283 154600 ea54091d31de803b613ba9e80ca51709 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb" 1215737283 140176 d4962f948b4cc0adf4d3dde77a128c95 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb" 1215737283 140194 627cc7f36c05b80e25d178974ccb3442 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb" 1215737283 149037 995a6f1e12c1d647b99b1cf55db78699 ""
@@ -106,11 +108,12 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1790144823 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1790144642 3636776 de057d633c8e40e6b18afe4715799b0c ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "dzienniki-artystyczne.aux" 1798150291.95981 1388 252ae91ae62b5af27e317790174509e9 "pdflatex"
-  "dzienniki-artystyczne.tex" 1798150289.66212 27319 e5a6bfff3408adcd32e763a39ee67a8b ""
-  "dzienniki-artystyczne.toc" 1798150291.96113 728 2fd131311db0dec44c36c3621889c222 "pdflatex"
+  "dzienniki-artystyczne.aux" 1798236396.30858 1634 e0d943a6f0b2fc8dd0fe5740a2edd8e4 "pdflatex"
+  "dzienniki-artystyczne.tex" 1798236393.81379 33357 1b61e5c039255720b4ea10a41d6c6f09 ""
+  "dzienniki-artystyczne.toc" 1798236396.31272 888 dc08762cc67d38e1088cc1ee8bde34ed "pdflatex"
   "img/irys-obraz.jpg" 1797796851 3578564 d43a0afd0b97473030a9564c24c21e7c ""
   "img/irys.jpg" 1797762317.97595 2544661 f61ec4377e4ca0ea5d4e9d698ace78b3 ""
+  "img/paczkowanie-meskiej-energii.jpg" 1798229166.21361 1714537 0c624faf8413c3b427bd5504f869f98d ""
   "img/podmalowka.jpg" 1797857663 3274875 0ecb139380a8cf8bfae32d315789b2a4 ""
   "img/przeksztalcenia-3.jpg" 1797800152.76248 1872380 9c603c18e6cc3af4ffd47a273b86d44a ""
   "img/rajski-ptak.jpg" 1798052503 2066188 6d957195b48e8fca42bedf8bd091ffcd ""
