@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798236394.05694 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1798236396.56071 0
+["pdflatex"] 1798391558.39353 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1798391560.87947 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1095.tfm" 1136768653 3584 21b378cca2e40816b0e6d74a4dc98f04 ""
@@ -108,9 +108,9 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1790144823 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1790144642 3636776 de057d633c8e40e6b18afe4715799b0c ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "dzienniki-artystyczne.aux" 1798236396.30858 1634 e0d943a6f0b2fc8dd0fe5740a2edd8e4 "pdflatex"
-  "dzienniki-artystyczne.tex" 1798236393.81379 33357 1b61e5c039255720b4ea10a41d6c6f09 ""
-  "dzienniki-artystyczne.toc" 1798236396.31272 888 dc08762cc67d38e1088cc1ee8bde34ed "pdflatex"
+  "dzienniki-artystyczne.aux" 1798391560.63094 1721 dc5dc3e2a17ebc923398f36b5ddbf4ea "pdflatex"
+  "dzienniki-artystyczne.tex" 1798391558.16098 38152 41d3d22f699122a894c092cf847bb7b1 ""
+  "dzienniki-artystyczne.toc" 1798391560.63411 934 60876aa9a23b6725dcb34e40087ba941 "pdflatex"
   "img/irys-obraz.jpg" 1797796851 3578564 d43a0afd0b97473030a9564c24c21e7c ""
   "img/irys.jpg" 1797762317.97595 2544661 f61ec4377e4ca0ea5d4e9d698ace78b3 ""
   "img/paczkowanie-meskiej-energii.jpg" 1798229166.21361 1714537 0c624faf8413c3b427bd5504f869f98d ""

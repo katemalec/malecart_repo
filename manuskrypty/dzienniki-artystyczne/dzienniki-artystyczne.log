@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  25 DEC 2026 23:06
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  27 DEC 2026 18:12
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -736,6 +736,12 @@ Package pdftex.def Info: img/paczkowanie-meskiej-energii.jpg  used on input lin
 e 248.
 (pdftex.def)             Requested size: 136.39792pt x 136.39893pt.
 [28 <./img/paczkowanie-meskiej-energii.jpg>]
+Underfull \vbox (badness 6157) has occurred while \output is active []
+
+[29]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[30] [31]
 \tf@toc=\write4
 \openout4 = `dzienniki-artystyczne.toc'.
 
@@ -748,11 +754,11 @@ L3 programming layer <2020/03/25>
 Here is how much of TeX's memory you used:
  11009 strings out of 467525
  175440 string characters out of 5418982
- 651611 words of memory out of 5000000
+ 652611 words of memory out of 5000000
  39612 multiletter control sequences out of 15000+600000
  651339 words of font info for 173 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 85i,11n,93p,1442b,355s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 85i,11n,93p,2497b,355s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb>
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></u
 sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr
@@ -766,10 +772,10 @@ ve/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texlive
 /2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive/2
 026/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb></usr/local/texlive/202
 6/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on dzienniki-artystyczne.pdf (28 pages, 21068927 bytes).
+Output written on dzienniki-artystyczne.pdf (31 pages, 21075651 bytes).
 PDF statistics:
- 171 PDF objects out of 1000 (max. 8388607)
- 103 compressed objects within 2 object streams
+ 181 PDF objects out of 1000 (max. 8388607)
+ 110 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
  41011 words of extra memory for PDF output out of 42996 (max. 10000000)
 
