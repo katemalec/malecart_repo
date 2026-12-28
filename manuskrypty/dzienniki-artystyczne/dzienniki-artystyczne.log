@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  28 DEC 2026 15:14
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  28 DEC 2026 15:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -804,7 +804,7 @@ L3 programming layer <2020/03/25>
  ) 
 Here is how much of TeX's memory you used:
  11063 strings out of 467525
- 176564 string characters out of 5418982
+ 176566 string characters out of 5418982
  652611 words of memory out of 5000000
  39654 multiletter control sequences out of 15000+600000
  651817 words of font info for 179 fonts, out of 8000000 for 9000
@@ -824,7 +824,7 @@ ve/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive
 026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive/202
 6/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb></usr/local/texlive/2026/
 texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on dzienniki-artystyczne.pdf (36 pages, 27280547 bytes).
+Output written on dzienniki-artystyczne.pdf (36 pages, 27280557 bytes).
 PDF statistics:
  207 PDF objects out of 1000 (max. 8388607)
  123 compressed objects within 2 object streams
