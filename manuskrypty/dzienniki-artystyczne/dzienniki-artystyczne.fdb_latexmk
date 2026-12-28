@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798403025.18417 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1798403028.17289 0
+["pdflatex"] 1798467293.75439 "dzienniki-artystyczne.tex" "dzienniki-artystyczne.pdf" "dzienniki-artystyczne" 1798467296.51414 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ecbx1095.tfm" 1136768653 3584 21b378cca2e40816b0e6d74a4dc98f04 ""
@@ -109,11 +109,12 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1790144823 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1790144642 3636776 de057d633c8e40e6b18afe4715799b0c ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "dzienniki-artystyczne.aux" 1798403027.86726 1721 dc752f78de09c0fc731477300a91a87a "pdflatex"
-  "dzienniki-artystyczne.tex" 1798403024.94723 40332 cbe79d6b0e5965c6740a7fab058a9d77 ""
-  "dzienniki-artystyczne.toc" 1798403027.86915 934 60876aa9a23b6725dcb34e40087ba941 "pdflatex"
+  "dzienniki-artystyczne.aux" 1798467296.23739 1808 5bef2a4c0e67165e61929ff9fac76027 "pdflatex"
+  "dzienniki-artystyczne.tex" 1798467293.52794 42465 ae8dcc456167fba0db9c2c1bf30c752f ""
+  "dzienniki-artystyczne.toc" 1798467296.24077 980 1091e08f4d4d53317660273231e40b6d "pdflatex"
   "img/irys-obraz.jpg" 1797796851 3578564 d43a0afd0b97473030a9564c24c21e7c ""
   "img/irys.jpg" 1797762317.97595 2544661 f61ec4377e4ca0ea5d4e9d698ace78b3 ""
+  "img/kosaciec-brodkowy.jpg" 1798464161.39552 2561344 0de4b1d5a867f90bdb505cced0d7f34f ""
   "img/paczkowanie-meskiej-energii.jpg" 1798229166.21361 1714537 0c624faf8413c3b427bd5504f869f98d ""
   "img/paczkowanie.jpg" 1798402784.51277 1593548 8e6718a7d194be9e27763e82ae778d79 ""
   "img/podmalowka.jpg" 1797857663 3274875 0ecb139380a8cf8bfae32d315789b2a4 ""
@@ -122,7 +123,11 @@
   "img/rozwazania-nad-forma-istnienia-1.jpg" 1797620784.31509 1452719 c5a022dadcc6eb52ffd0639323c53934 ""
   "img/rozwazania-nad-forma-istnienia-szkice.jpg" 1797620815.44359 1143459 06b020113fbfc9f22290a78b0035e47e ""
   "img/rozwazania-nad-forma-istnienia.jpg" 1797620679.08845 1404822 bbaba344b8815b93a9c79b1878848cb6 ""
+  "img/sowa-2.jpeg" 1798465153.99496 208561 f0bdd503c605ae4cda677d0297616472 ""
+  "img/sowa.jpg" 1798465138.96595 492857 3920d9985e2d02ceec90d0c2efedbe03 ""
+  "img/trickster.jpg" 1798465744.97889 697001 18ebf6784e9826d711b3ca509f80bd1d ""
   "img/z-omega.jpg" 1797630783 1749841 027269320554a2512065298e4c9a291e ""
+  "img/z-sowa.jpg" 1798464856.9317 634495 04d9a3435e949e8db39eef60178d8a62 ""
   (generated)
   "dzienniki-artystyczne.aux"
   "dzienniki-artystyczne.log"
