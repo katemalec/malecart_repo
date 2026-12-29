@@ -2,4 +2,16 @@
 \contentsline {part}{Wstęp do historii sztuki}{5}{}%
 \contentsline {section}{Gotyk}{7}{}%
 \contentsline {part}{Technologia malarstwa}{13}{}%
-\contentsline {section}{Rozdział pierwszy}{15}{}%
+\contentsline {paragraph}{Rodzaje włókien:}{15}{}%
+\contentsline {paragraph}{Idealne płótno:}{16}{}%
+\contentsline {paragraph}{Bogumiła Rouba --- fazy naprężenia płótna:}{17}{}%
+\contentsline {paragraph}{Funkcje kleju:}{18}{}%
+\contentsline {paragraph}{Klejenie deski \textit {(,,Traktat o~malarstwie Cenniniego'')}:}{21}{}%
+\contentsline {paragraph}{Grunt chudy --- glutynowy (z~kleju króliczego / pergaminowego):}{23}{}%
+\contentsline {paragraph}{Grunt składa się ze spoiwa:}{23}{}%
+\contentsline {paragraph}{Pozostałe składniki:}{24}{}%
+\contentsline {paragraph}{Biele:}{24}{}%
+\contentsline {paragraph}{Spoiwa (ciąg dalszy):}{24}{}%
+\contentsline {paragraph}{Dodatki (konserwanty, sykatywy, plastyfikatory, emulgatory):}{25}{}%
+\contentsline {paragraph}{Grunty glutynowe:}{25}{}%
+\contentsline {paragraph}{Grunty półtłuste i~tłuste:}{26}{}%
