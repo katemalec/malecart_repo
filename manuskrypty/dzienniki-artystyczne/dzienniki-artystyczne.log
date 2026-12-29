@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  28 DEC 2026 15:27
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  29 DEC 2026 13:38
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -550,27 +550,27 @@ Package babel Info: 'polish' activates 'polish' shorthands.
 )
 \openout1 = `dzienniki-artystyczne.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 79.
-LaTeX Font Info:    ... okay on input line 79.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 79.
-LaTeX Font Info:    ... okay on input line 79.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 79.
-LaTeX Font Info:    ... okay on input line 79.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 79.
-LaTeX Font Info:    ... okay on input line 79.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 79.
-LaTeX Font Info:    ... okay on input line 79.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 79.
-LaTeX Font Info:    ... okay on input line 79.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 79.
-LaTeX Font Info:    ... okay on input line 79.
-LaTeX Info: Redefining \microtypecontext on input line 79.
-Package microtype Info: Applying patch `item' on input line 79.
-Package microtype Info: Applying patch `toc' on input line 79.
-Package microtype Info: Applying patch `eqnum' on input line 79.
-Package microtype Info: Applying patch `footnote' on input line 79.
-Package microtype Info: Applying patch `verbatim' on input line 79.
-LaTeX Info: Redefining \microtypesetup on input line 79.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 80.
+LaTeX Font Info:    ... okay on input line 80.
+LaTeX Info: Redefining \microtypecontext on input line 80.
+Package microtype Info: Applying patch `item' on input line 80.
+Package microtype Info: Applying patch `toc' on input line 80.
+Package microtype Info: Applying patch `eqnum' on input line 80.
+Package microtype Info: Applying patch `footnote' on input line 80.
+Package microtype Info: Applying patch `verbatim' on input line 80.
+LaTeX Info: Redefining \microtypesetup on input line 80.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -605,14 +605,14 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-LaTeX Font Info:    Trying to load font information for U+msa on input line 81.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 82.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 81.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 82.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
@@ -629,13 +629,13 @@ ienniki-artystyczne.toc) [3] [4
 File: img/rozwazania-nad-forma-istnienia-szkice.jpg Graphic file (type jpg)
 <use img/rozwazania-nad-forma-istnienia-szkice.jpg>
 Package pdftex.def Info: img/rozwazania-nad-forma-istnienia-szkice.jpg  used on
- input line 148.
+ input line 149.
 (pdftex.def)             Requested size: 153.44896pt x 204.70407pt.
 <img/rozwazania-nad-forma-istnienia-1.jpg, id=51, 240.9pt x 321.3606pt>
 File: img/rozwazania-nad-forma-istnienia-1.jpg Graphic file (type jpg)
 <use img/rozwazania-nad-forma-istnienia-1.jpg>
 Package pdftex.def Info: img/rozwazania-nad-forma-istnienia-1.jpg  used on inpu
-t line 149.
+t line 150.
 (pdftex.def)             Requested size: 153.44896pt x 204.70407pt.
 [12
 
@@ -645,15 +645,15 @@ istnienia-1.jpg>]
 File: img/rozwazania-nad-forma-istnienia.jpg Graphic file (type jpg)
 <use img/rozwazania-nad-forma-istnienia.jpg>
 Package pdftex.def Info: img/rozwazania-nad-forma-istnienia.jpg  used on input 
-line 155.
+line 156.
 (pdftex.def)             Requested size: 238.69896pt x 318.43237pt.
 
-Underfull \hbox (badness 2376) in paragraph at lines 155--155
+Underfull \hbox (badness 2376) in paragraph at lines 156--156
 \T1/cmr/m/n/9 (+20) nik¦, w któ-rej wraz
  []
 
 
-Underfull \hbox (badness 1735) in paragraph at lines 155--155
+Underfull \hbox (badness 1735) in paragraph at lines 156--156
 \T1/cmr/m/n/9 (+20) zgª¦-biam zbyt-nio de-
  []
 
@@ -661,37 +661,37 @@ Underfull \hbox (badness 1735) in paragraph at lines 155--155
 <img/irys.jpg, id=66, 845.0772pt x 1195.1049pt>
 File: img/irys.jpg Graphic file (type jpg)
 <use img/irys.jpg>
-Package pdftex.def Info: img/irys.jpg  used on input line 181.
+Package pdftex.def Info: img/irys.jpg  used on input line 182.
 (pdftex.def)             Requested size: 136.39792pt x 192.88014pt.
 [16]
 <img/irys-obraz.jpg, id=70, 728.4816pt x 971.3088pt>
 File: img/irys-obraz.jpg Graphic file (type jpg)
 <use img/irys-obraz.jpg>
-Package pdftex.def Info: img/irys-obraz.jpg  used on input line 182.
+Package pdftex.def Info: img/irys-obraz.jpg  used on input line 183.
 (pdftex.def)             Requested size: 136.39792pt x 181.85318pt.
 [17 <./img/irys.jpg> <./img/irys-obraz.jpg>]
 <img/przeksztalcenia-3.jpg, id=74, 3082.7973pt x 1680.2775pt>
 File: img/przeksztalcenia-3.jpg Graphic file (type jpg)
 <use img/przeksztalcenia-3.jpg>
-Package pdftex.def Info: img/przeksztalcenia-3.jpg  used on input line 189.
+Package pdftex.def Info: img/przeksztalcenia-3.jpg  used on input line 190.
 (pdftex.def)             Requested size: 238.69896pt x 130.09196pt.
 
-Underfull \hbox (badness 1383) in paragraph at lines 189--189
+Underfull \hbox (badness 1383) in paragraph at lines 190--190
 []\T1/cmr/m/it/9 (+20) Fot 6. \T1/cmr/m/n/9 (+20) Struk-tury wi-
  []
 
 
-Underfull \hbox (badness 2343) in paragraph at lines 189--189
+Underfull \hbox (badness 2343) in paragraph at lines 190--190
 \T1/cmr/m/n/9 (+20) prze-ksztaª-ce« pod-sta-
  []
 
 
-Underfull \hbox (badness 1960) in paragraph at lines 189--189
+Underfull \hbox (badness 1960) in paragraph at lines 190--190
 \T1/cmr/m/n/9 (+20) wo-wych fi-gur geo-me-
  []
 
 
-Underfull \hbox (badness 1400) in paragraph at lines 189--189
+Underfull \hbox (badness 1400) in paragraph at lines 190--190
 \T1/cmr/m/n/9 (+20) ki-wa-nie or-ga-nicz-no-±ci
  []
 
@@ -704,18 +704,18 @@ Underfull \vbox (badness 5036) has occurred while \output is active []
 <img/z-omega.jpg, id=85, 2717.15125pt x 2717.15125pt>
 File: img/z-omega.jpg Graphic file (type jpg)
 <use img/z-omega.jpg>
-Package pdftex.def Info: img/z-omega.jpg  used on input line 209.
+Package pdftex.def Info: img/z-omega.jpg  used on input line 210.
 (pdftex.def)             Requested size: 204.60208pt x 204.56529pt.
 [21 <./img/z-omega.jpg>]
 <img/podmalowka.jpg, id=89, 971.3088pt x 728.4816pt>
 File: img/podmalowka.jpg Graphic file (type jpg)
 <use img/podmalowka.jpg>
-Package pdftex.def Info: img/podmalowka.jpg  used on input line 214.
+Package pdftex.def Info: img/podmalowka.jpg  used on input line 215.
 (pdftex.def)             Requested size: 204.60208pt x 153.45251pt.
 <img/rajski-ptak.jpg, id=90, 728.4816pt x 971.3088pt>
 File: img/rajski-ptak.jpg Graphic file (type jpg)
 <use img/rajski-ptak.jpg>
-Package pdftex.def Info: img/rajski-ptak.jpg  used on input line 218.
+Package pdftex.def Info: img/rajski-ptak.jpg  used on input line 219.
 (pdftex.def)             Requested size: 238.69896pt x 318.26529pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -733,7 +733,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 File: img/paczkowanie-meskiej-energii.jpg Graphic file (type jpg)
 <use img/paczkowanie-meskiej-energii.jpg>
 Package pdftex.def Info: img/paczkowanie-meskiej-energii.jpg  used on input lin
-e 248.
+e 249.
 (pdftex.def)             Requested size: 136.39792pt x 136.39893pt.
 [28 <./img/paczkowanie-meskiej-energii.jpg>]
 Underfull \vbox (badness 6157) has occurred while \output is active []
@@ -745,10 +745,10 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 <img/paczkowanie.jpg, id=124, 621.7629pt x 621.7629pt>
 File: img/paczkowanie.jpg Graphic file (type jpg)
 <use img/paczkowanie.jpg>
-Package pdftex.def Info: img/paczkowanie.jpg  used on input line 274.
+Package pdftex.def Info: img/paczkowanie.jpg  used on input line 275.
 (pdftex.def)             Requested size: 238.69896pt x 238.70111pt.
 
-Underfull \hbox (badness 2556) in paragraph at lines 274--274
+Underfull \hbox (badness 2556) in paragraph at lines 275--275
 []\T1/cmr/m/it/9 (+20) Fot 11. \T1/cmr/m/n/9 (+20) P¡cz-ko-wa-nie
  []
 
@@ -756,10 +756,10 @@ Underfull \hbox (badness 2556) in paragraph at lines 274--274
 <img/kosaciec-brodkowy.jpg, id=129, 2672.98625pt x 3740.97626pt>
 File: img/kosaciec-brodkowy.jpg Graphic file (type jpg)
 <use img/kosaciec-brodkowy.jpg>
-Package pdftex.def Info: img/kosaciec-brodkowy.jpg  used on input line 279.
+Package pdftex.def Info: img/kosaciec-brodkowy.jpg  used on input line 280.
 (pdftex.def)             Requested size: 204.60208pt x 286.32646pt.
 
-Underfull \hbox (badness 4739) in paragraph at lines 279--279
+Underfull \hbox (badness 4739) in paragraph at lines 280--280
 []\T1/cmr/m/it/9 (+20) Fot 12. \T1/cmr/m/n/9 (+20) Ko-sa-ciec bród-kowy
  []
 
@@ -767,7 +767,7 @@ Underfull \hbox (badness 4739) in paragraph at lines 279--279
 <img/z-sowa.jpg, id=133, 1541.76pt x 2055.68pt>
 File: img/z-sowa.jpg Graphic file (type jpg)
 <use img/z-sowa.jpg>
-Package pdftex.def Info: img/z-sowa.jpg  used on input line 284.
+Package pdftex.def Info: img/z-sowa.jpg  used on input line 285.
 (pdftex.def)             Requested size: 204.60208pt x 272.79976pt.
 [34
 
@@ -775,17 +775,17 @@ Package pdftex.def Info: img/z-sowa.jpg  used on input line 284.
 <img/sowa.jpg, id=137, 1541.76pt x 2055.68pt>
 File: img/sowa.jpg Graphic file (type jpg)
 <use img/sowa.jpg>
-Package pdftex.def Info: img/sowa.jpg  used on input line 286.
+Package pdftex.def Info: img/sowa.jpg  used on input line 287.
 (pdftex.def)             Requested size: 136.39792pt x 181.83513pt.
 <img/sowa-2.jpeg, id=138, 1047.915pt x 772.8875pt>
 File: img/sowa-2.jpeg Graphic file (type jpg)
 <use img/sowa-2.jpeg>
-Package pdftex.def Info: img/sowa-2.jpeg  used on input line 287.
+Package pdftex.def Info: img/sowa-2.jpeg  used on input line 288.
 (pdftex.def)             Requested size: 136.39792pt x 100.59683pt.
 <img/trickster.jpg, id=139, 208.1376pt x 277.5168pt>
 File: img/trickster.jpg Graphic file (type jpg)
 <use img/trickster.jpg>
-Package pdftex.def Info: img/trickster.jpg  used on input line 290.
+Package pdftex.def Info: img/trickster.jpg  used on input line 291.
 (pdftex.def)             Requested size: 238.69896pt x 318.28221pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -793,6 +793,15 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 [35
 
  <./img/sowa.jpg> <./img/sowa-2.jpeg>] [36 <./img/trickster.jpg>]
+<img/ilustracja-kwadrat.jpg, id=146, 426.8748pt x 426.8748pt>
+File: img/ilustracja-kwadrat.jpg Graphic file (type jpg)
+<use img/ilustracja-kwadrat.jpg>
+Package pdftex.def Info: img/ilustracja-kwadrat.jpg  used on input line 301.
+(pdftex.def)             Requested size: 204.60208pt x 204.60446pt.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[37] [38 <./img/ilustracja-kwadrat.jpg>] [39]
 \tf@toc=\write4
 \openout4 = `dzienniki-artystyczne.toc'.
 
@@ -803,31 +812,38 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 11063 strings out of 467525
- 176566 string characters out of 5418982
+ 11075 strings out of 467525
+ 176851 string characters out of 5418982
  652611 words of memory out of 5000000
- 39654 multiletter control sequences out of 15000+600000
- 651817 words of font info for 179 fonts, out of 8000000 for 9000
+ 39662 multiletter control sequences out of 15000+600000
+ 651935 words of font info for 181 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  85i,11n,93p,2497b,355s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb>
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></u
-sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr
-/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/l
-ocal/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/loc
-al/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1095.pfb></usr/local
-/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/local/t
-exlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb></usr/local/tex
-live/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb></usr/local/texli
-ve/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive
-/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texlive/2
-026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive/202
-6/texmf-dist/fonts/type1/public/cm-super/sfti0900.pfb></usr/local/texlive/2026/
-texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on dzienniki-artystyczne.pdf (36 pages, 27280557 bytes).
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb
+></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb>
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></
+usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></us
+r/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/
+local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/loc
+al/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/
+texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/tex
+live/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texli
+ve/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive
+/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2
+026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/202
+6/texmf-dist/fonts/type1/public/cm-super/sfbx1095.pfb></usr/local/texlive/2026/
+texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/local/texlive/2026/te
+xmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb></usr/local/texlive/2026/texm
+f-dist/fonts/type1/public/cm-super/sfrm0900.pfb></usr/local/texlive/2026/texmf-
+dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/local/texlive/2026/texmf-di
+st/fonts/type1/public/cm-super/sfrm1095.pfb></usr/local/texlive/2026/texmf-dist
+/fonts/type1/public/cm-super/sfrm1440.pfb></usr/local/texlive/2026/texmf-dist/f
+onts/type1/public/cm-super/sfti0900.pfb></usr/local/texlive/2026/texmf-dist/fon
+ts/type1/public/cm-super/sfti1000.pfb>
+Output written on dzienniki-artystyczne.pdf (39 pages, 27449338 bytes).
 PDF statistics:
- 207 PDF objects out of 1000 (max. 8388607)
- 123 compressed objects within 2 object streams
+ 255 PDF objects out of 1000 (max. 8388607)
+ 153 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
- 41041 words of extra memory for PDF output out of 42996 (max. 10000000)
+ 41046 words of extra memory for PDF output out of 42996 (max. 10000000)
 

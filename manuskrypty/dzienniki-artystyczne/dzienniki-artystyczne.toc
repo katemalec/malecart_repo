@@ -13,3 +13,4 @@
 \contentsline {subsection}{25 grudnia\textnormal {\enspace ---\enspace \small \itshape Odzyskiwanie własnego osądu}}{26}{}%
 \contentsline {subsection}{27 grudnia}{29}{}%
 \contentsline {subsection}{28 grudnia}{33}{}%
+\contentsline {subsection}{29 grudnia}{37}{}%
