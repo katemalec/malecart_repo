@@ -15,3 +15,5 @@
 \contentsline {paragraph}{Dodatki (konserwanty, sykatywy, plastyfikatory, emulgatory):}{25}{}%
 \contentsline {paragraph}{Grunty glutynowe:}{25}{}%
 \contentsline {paragraph}{Grunty półtłuste i~tłuste:}{26}{}%
+\contentsline {part}{Podstawy percepcji wizualnej}{29}{}%
+\contentsline {paragraph}{Światło --- fale elektromagnetyczne:}{31}{}%
