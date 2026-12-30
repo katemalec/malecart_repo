@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798656603.15596 "notatki-do-wykladow.tex" "notatki-do-wykladow.pdf" "notatki-do-wykladow" 1798656605.99781 0
+["pdflatex"] 1798658258.25015 "notatki-do-wykladow.tex" "notatki-do-wykladow.pdf" "notatki-do-wykladow" 1798658261.23196 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -211,9 +211,11 @@
   "ilustracje/krenelaz-2.png" 1798651041.98491 65635 4b8e96a8a6a0257f64c1cb7ba353b115 ""
   "ilustracje/krenelaz.jpg" 1798651031.42145 76177 2431d7132fedcacbeac745d4c16198b1 ""
   "ilustracje/leki.jpg" 1798654037.67871 53369 3495def23aba0e26b81b52f091cf7517 ""
+  "ilustracje/pinakle.jpg" 1798656785.59585 101191 426d259a222e50d9c5076864de2873b1 ""
   "ilustracje/przypory.jpg" 1798654639.08539 236546 5a2a56f9deb9b472b5c0552439c0ded4 ""
   "ilustracje/ratusz_w_gdansku.jpg" 1798653186.44682 547428 d51213deccc50a1be276237567a852f2 ""
   "ilustracje/ratusz_we_wroclawiu.jpg" 1798653233.47429 429317 a8c60292ab95643fc030bfe711f05a59 ""
+  "ilustracje/rodzaje_pinakli.jpg" 1798657140.25835 88039 246b8c093c751c1485164ae40388cc58 ""
   "ilustracje/rysunek-paryz-1.jpg" 1797164069.30836 73401 0566aad2547b142c68262dca06100e05 ""
   "ilustracje/rysunek-paryz-2.jpg" 1797164089.73369 106765 cfc778ea7b2006f97b2b5b7c0f999602 ""
   "ilustracje/rysunek-paryz-3.jpg" 1797164101.27937 111413 87007e3114cf1127c6ab8d4c66e49705 ""
@@ -222,11 +224,12 @@
   "ilustracje/sklepienie-krzyzowo-zebrowe.jpg" 1798653773.27694 497225 606fdca51bcd8bbe02f74a10b7362e25 ""
   "ilustracje/sklepienie_krzyzowo_zebrowe-3.jpg" 1798656219.6366 158029 e39a66d59b5f17b83f5040d912f2c8b1 ""
   "ilustracje/sufit_gotycki.jpg" 1798654242.25882 119755 f2b189551aa9d764dc3bfc80d10205fd ""
+  "ilustracje/system_lukow.png" 1798656871.38836 414156 559e71c6dbe217fb0490ad04a0ea3e86 ""
   "ilustracje/wieze-sil.jpg" 1798656489.15267 254605 578e52382c186bc725cba98e45d6120a ""
   "ilustracje/zamek_w_malborku.jpg" 1798651497.57221 375439 1660904035d61f1adcf283ca807b45ee ""
-  "notatki-do-wykladow.aux" 1798656605.57514 4463 78c3d373106c5316b4159d58de535abe "pdflatex"
-  "notatki-do-wykladow.tex" 1798656602.92545 65775 139b4d9c31f7042411f681ea317e2c35 ""
-  "notatki-do-wykladow.toc" 1798656605.57895 2542 344dd13c733fd476a58d4631150c3233 "pdflatex"
+  "notatki-do-wykladow.aux" 1798658260.78579 4463 dea2837b678d9c2b4ce7e646295a1c4e "pdflatex"
+  "notatki-do-wykladow.tex" 1798658258.01685 67741 ae47c47ea2ce47bc5cbe2904b329d0be ""
+  "notatki-do-wykladow.toc" 1798658260.78973 2542 2400e9306424ea62606822a50ae28399 "pdflatex"
   (generated)
   "notatki-do-wykladow.aux"
   "notatki-do-wykladow.log"

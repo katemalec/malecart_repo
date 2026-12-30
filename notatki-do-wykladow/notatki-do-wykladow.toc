@@ -19,24 +19,24 @@
 \contentsline {paragraph}{Dodatkowe pojęcia graficzne:}{13}{}%
 \contentsline {section}{Romanizm}{16}{}%
 \contentsline {section}{Gotyk}{19}{}%
-\contentsline {section}{Renesans --- Odrodzenie}{29}{}%
-\contentsline {part}{Technologia malarstwa}{33}{}%
-\contentsline {paragraph}{Rodzaje włókien:}{35}{}%
-\contentsline {paragraph}{Idealne płótno:}{35}{}%
-\contentsline {paragraph}{Bogumiła Rouba --- fazy naprężenia płótna:}{36}{}%
-\contentsline {paragraph}{Funkcje kleju:}{36}{}%
-\contentsline {paragraph}{Klejenie deski \textit {(,,Traktat o~malarstwie Cenniniego'')}:}{39}{}%
-\contentsline {paragraph}{Grunt chudy --- glutynowy (z~kleju króliczego / pergaminowego):}{40}{}%
-\contentsline {paragraph}{Grunt składa się ze spoiwa:}{40}{}%
-\contentsline {paragraph}{Pozostałe składniki:}{40}{}%
-\contentsline {paragraph}{Biele:}{40}{}%
-\contentsline {paragraph}{Spoiwa (ciąg dalszy):}{41}{}%
-\contentsline {paragraph}{Dodatki (konserwanty, sykatywy, plastyfikatory, emulgatory):}{41}{}%
-\contentsline {paragraph}{Grunty glutynowe:}{41}{}%
-\contentsline {paragraph}{Grunty półtłuste i~tłuste:}{42}{}%
-\contentsline {part}{Podstawy percepcji wizualnej}{45}{}%
-\contentsline {paragraph}{Światło --- fale elektromagnetyczne:}{47}{}%
-\contentsline {paragraph}{Fotografia niszowa:}{49}{}%
-\contentsline {part}{Fotografia}{51}{}%
-\contentsline {paragraph}{Parametry ekspozycji:}{53}{}%
-\contentsline {paragraph}{Głębia ostrości zależy od odległości:}{53}{}%
+\contentsline {section}{Renesans --- Odrodzenie}{31}{}%
+\contentsline {part}{Technologia malarstwa}{35}{}%
+\contentsline {paragraph}{Rodzaje włókien:}{37}{}%
+\contentsline {paragraph}{Idealne płótno:}{37}{}%
+\contentsline {paragraph}{Bogumiła Rouba --- fazy naprężenia płótna:}{38}{}%
+\contentsline {paragraph}{Funkcje kleju:}{38}{}%
+\contentsline {paragraph}{Klejenie deski \textit {(,,Traktat o~malarstwie Cenniniego'')}:}{41}{}%
+\contentsline {paragraph}{Grunt chudy --- glutynowy (z~kleju króliczego / pergaminowego):}{42}{}%
+\contentsline {paragraph}{Grunt składa się ze spoiwa:}{42}{}%
+\contentsline {paragraph}{Pozostałe składniki:}{42}{}%
+\contentsline {paragraph}{Biele:}{42}{}%
+\contentsline {paragraph}{Spoiwa (ciąg dalszy):}{43}{}%
+\contentsline {paragraph}{Dodatki (konserwanty, sykatywy, plastyfikatory, emulgatory):}{43}{}%
+\contentsline {paragraph}{Grunty glutynowe:}{43}{}%
+\contentsline {paragraph}{Grunty półtłuste i~tłuste:}{44}{}%
+\contentsline {part}{Podstawy percepcji wizualnej}{47}{}%
+\contentsline {paragraph}{Światło --- fale elektromagnetyczne:}{49}{}%
+\contentsline {paragraph}{Fotografia niszowa:}{51}{}%
+\contentsline {part}{Fotografia}{53}{}%
+\contentsline {paragraph}{Parametry ekspozycji:}{55}{}%
+\contentsline {paragraph}{Głębia ostrości zależy od odległości:}{55}{}%
