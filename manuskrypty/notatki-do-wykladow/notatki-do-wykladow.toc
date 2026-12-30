@@ -17,3 +17,6 @@
 \contentsline {paragraph}{Grunty półtłuste i~tłuste:}{26}{}%
 \contentsline {part}{Podstawy percepcji wizualnej}{29}{}%
 \contentsline {paragraph}{Światło --- fale elektromagnetyczne:}{31}{}%
+\contentsline {part}{Fotografia}{35}{}%
+\contentsline {paragraph}{Parametry ekspozycji:}{37}{}%
+\contentsline {paragraph}{Głębia ostrości zależy od odległości:}{38}{}%
