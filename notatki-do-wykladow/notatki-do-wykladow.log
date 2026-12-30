@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  30 DEC 2026 14:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.23)  30 DEC 2026 19:50
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -941,24 +941,23 @@ tatki-do-wykladow.toc) [3] [4
 
 ] [5] [6] [7{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-sup
 er-ts1.enc}] [8] [9] [10] [11] [12] [13] [14] [15] [16]
-<ilustracje/kosciol_sw_andrzeja_w_krakowie.jpg, id=73, 780.2751pt x 836.4048pt>
-
+<ilustracje/kosciol_sw_andrzeja_w_krakowie.jpg, id=73, 1284.8pt x 1377.145pt>
 File: ilustracje/kosciol_sw_andrzeja_w_krakowie.jpg Graphic file (type jpg)
 <use ilustracje/kosciol_sw_andrzeja_w_krakowie.jpg>
 Package pdftex.def Info: ilustracje/kosciol_sw_andrzeja_w_krakowie.jpg  used on
  input line 467.
-(pdftex.def)             Requested size: 149.1026pt x 159.82469pt.
+(pdftex.def)             Requested size: 149.1026pt x 159.80777pt.
 <ilustracje/Kosciol_sw_Idziego_w_Inowlodzu.jpg, id=74, 1766.6pt x 2308.625pt>
 File: ilustracje/Kosciol_sw_Idziego_w_Inowlodzu.jpg Graphic file (type jpg)
 <use ilustracje/Kosciol_sw_Idziego_w_Inowlodzu.jpg>
 Package pdftex.def Info: ilustracje/Kosciol_sw_Idziego_w_Inowlodzu.jpg  used on
  input line 468.
 (pdftex.def)             Requested size: 149.1026pt x 194.83907pt.
-<ilustracje/apsyda.jpg, id=75, 687.0468pt x 892.7754pt>
+<ilustracje/apsyda.jpg, id=75, 1284.8pt x 1669.23625pt>
 File: ilustracje/apsyda.jpg Graphic file (type jpg)
 <use ilustracje/apsyda.jpg>
 Package pdftex.def Info: ilustracje/apsyda.jpg  used on input line 473.
-(pdftex.def)             Requested size: 149.1026pt x 193.74117pt.
+(pdftex.def)             Requested size: 149.1026pt x 193.70285pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
@@ -997,24 +996,164 @@ Package pdftex.def Info: ilustracje/rysunek-paryz-5.jpg  used on input line 520
 .
 (pdftex.def)             Requested size: 149.1026pt x 149.10226pt.
 [20 <./ilustracje/rysunek-paryz-4.jpg> <./ilustracje/rysunek-paryz-5.jpg>] [21]
-[22
+<ilustracje/sklepienie_krzyzowo_zebrowe-3.jpg, id=99, 1927.2pt x 1204.5pt>
+File: ilustracje/sklepienie_krzyzowo_zebrowe-3.jpg Graphic file (type jpg)
+<use ilustracje/sklepienie_krzyzowo_zebrowe-3.jpg>
+Package pdftex.def Info: ilustracje/sklepienie_krzyzowo_zebrowe-3.jpg  used on 
+input line 549.
+(pdftex.def)             Requested size: 340.8013pt x 212.99615pt.
+<ilustracje/sklepienie-krzyzowo-zebrowe.jpg, id=100, 1284.8pt x 961.5925pt>
+File: ilustracje/sklepienie-krzyzowo-zebrowe.jpg Graphic file (type jpg)
+<use ilustracje/sklepienie-krzyzowo-zebrowe.jpg>
+Package pdftex.def Info: ilustracje/sklepienie-krzyzowo-zebrowe.jpg  used on in
+put line 550.
+(pdftex.def)             Requested size: 149.1026pt x 111.58589pt.
+<ilustracje/leki.jpg, id=101, 501.875pt x 345.29pt>
+File: ilustracje/leki.jpg Graphic file (type jpg)
+<use ilustracje/leki.jpg>
+Package pdftex.def Info: ilustracje/leki.jpg  used on input line 552.
+(pdftex.def)             Requested size: 149.1026pt x 102.58147pt.
+<ilustracje/przypory.jpg, id=102, 836.12375pt x 1115.16624pt>
+File: ilustracje/przypory.jpg Graphic file (type jpg)
+<use ilustracje/przypory.jpg>
+Package pdftex.def Info: ilustracje/przypory.jpg  used on input line 554.
+(pdftex.def)             Requested size: 149.1026pt x 198.84949pt.
 
-] [23] [24] [25] [26] [27] [28] [29]
-Underfull \hbox (badness 10000) in paragraph at lines 777--778
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[22 <./ilustracje/sklepienie_krzyzowo_zebrowe-3.jpg> <./ilustracje/sklepienie-k
+rzyzowo-zebrowe.jpg> <./ilustracje/leki.jpg>]
+<ilustracje/wieze-sil.jpg, id=106, 770.88pt x 563.10374pt>
+File: ilustracje/wieze-sil.jpg Graphic file (type jpg)
+<use ilustracje/wieze-sil.jpg>
+Package pdftex.def Info: ilustracje/wieze-sil.jpg  used on input line 556.
+(pdftex.def)             Requested size: 213.0pt x 155.58864pt.
+<ilustracje/sufit_gotycki.jpg, id=107, 770.88pt x 514.17094pt>
+File: ilustracje/sufit_gotycki.jpg Graphic file (type jpg)
+<use ilustracje/sufit_gotycki.jpg>
+Package pdftex.def Info: ilustracje/sufit_gotycki.jpg  used on input line 559.
+(pdftex.def)             Requested size: 340.8013pt x 227.31076pt.
+[23 <./ilustracje/przypory.jpg> <./ilustracje/wieze-sil.jpg> <./ilustracje/sufi
+t_gotycki.jpg>]
+<ilustracje/konstrukcja-katedry.jpg, id=111, 570.13pt x 582.175pt>
+File: ilustracje/konstrukcja-katedry.jpg Graphic file (type jpg)
+<use ilustracje/konstrukcja-katedry.jpg>
+Package pdftex.def Info: ilustracje/konstrukcja-katedry.jpg  used on input line
+ 561.
+(pdftex.def)             Requested size: 298.1987pt x 304.50052pt.
+<ilustracje/gotyk-anglia.jpg, id=113, 1606.0pt x 1204.5pt>
+File: ilustracje/gotyk-anglia.jpg Graphic file (type jpg)
+<use ilustracje/gotyk-anglia.jpg>
+Package pdftex.def Info: ilustracje/gotyk-anglia.jpg  used on input line 562.
+(pdftex.def)             Requested size: 340.8013pt x 255.59906pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 562--562
+[]\T1/cmr/m/it/10 (+20) Ilustracja 16.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 562--562
+\T1/cmr/m/n/10 (+20) Mi-strzami
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 562--562
+\T1/cmr/m/n/10 (+20) skle-pie-nia wa-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 562--562
+\T1/cmr/m/n/10 (+20) pa-ra-fialny w
+ []
+
+[24
+
+ <./ilustracje/konstrukcja-katedry.jpg> <./ilustracje/gotyk-anglia.jpg>]
+<ilustracje/katedra_gloucester.jpg, id=118, 1284.8pt x 763.85374pt>
+File: ilustracje/katedra_gloucester.jpg Graphic file (type jpg)
+<use ilustracje/katedra_gloucester.jpg>
+Package pdftex.def Info: ilustracje/katedra_gloucester.jpg  used on input line 
+564.
+(pdftex.def)             Requested size: 298.1987pt x 177.27945pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 592--593
 
  []
 
-[30] [31] [32] [33] [34
+<ilustracje/zamek_w_malborku.jpg, id=119, 1284.8pt x 840.13875pt>
+File: ilustracje/zamek_w_malborku.jpg Graphic file (type jpg)
+<use ilustracje/zamek_w_malborku.jpg>
+Package pdftex.def Info: ilustracje/zamek_w_malborku.jpg  used on input line 59
+3.
+(pdftex.def)             Requested size: 149.1026pt x 97.49205pt.
+<ilustracje/krenelaz.jpg, id=120, 591.20876pt x 401.5pt>
+File: ilustracje/krenelaz.jpg Graphic file (type jpg)
+<use ilustracje/krenelaz.jpg>
+Package pdftex.def Info: ilustracje/krenelaz.jpg  used on input line 594.
+(pdftex.def)             Requested size: 149.1026pt x 101.25694pt.
+[25
 
-] [35] [36]
-Underfull \hbox (badness 7433) in paragraph at lines 936--936
+ <./ilustracje/katedra_gloucester.jpg> <./ilustracje/zamek_w_malborku.jpg>]
+<ilustracje/krenelaz-2.png, id=125, 632.3625pt x 379.4175pt>
+File: ilustracje/krenelaz-2.png Graphic file (type png)
+<use ilustracje/krenelaz-2.png>
+Package pdftex.def Info: ilustracje/krenelaz-2.png  used on input line 595.
+(pdftex.def)             Requested size: 149.1026pt x 89.45837pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 603--604
+
+ []
+
+<ilustracje/brama_krakowska.jpeg, id=126, 1284.8pt x 1919.17pt>
+File: ilustracje/brama_krakowska.jpeg Graphic file (type jpg)
+<use ilustracje/brama_krakowska.jpeg>
+Package pdftex.def Info: ilustracje/brama_krakowska.jpeg  used on input line 60
+5.
+(pdftex.def)             Requested size: 149.1026pt x 222.70587pt.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[26 <./ilustracje/krenelaz.jpg> <./ilustracje/krenelaz-2.png>]
+<ilustracje/brama_grodzka.jpg, id=131, 1284.8pt x 1927.2pt>
+File: ilustracje/brama_grodzka.jpg Graphic file (type jpg)
+<use ilustracje/brama_grodzka.jpg>
+Package pdftex.def Info: ilustracje/brama_grodzka.jpg  used on input line 606.
+(pdftex.def)             Requested size: 149.1026pt x 223.6377pt.
+<ilustracje/ratusz_w_gdansku.jpg, id=132, 1284.8pt x 1341.01pt>
+File: ilustracje/ratusz_w_gdansku.jpg Graphic file (type jpg)
+<use ilustracje/ratusz_w_gdansku.jpg>
+Package pdftex.def Info: ilustracje/ratusz_w_gdansku.jpg  used on input line 61
+4.
+(pdftex.def)             Requested size: 149.1026pt x 155.61456pt.
+
+Underfull \vbox (badness 3884) has occurred while \output is active []
+
+[27 <./ilustracje/brama_krakowska.jpeg> <./ilustracje/brama_grodzka.jpg>]
+<ilustracje/ratusz_we_wroclawiu.jpg, id=136, 1284.8pt x 963.6pt>
+File: ilustracje/ratusz_we_wroclawiu.jpg Graphic file (type jpg)
+<use ilustracje/ratusz_we_wroclawiu.jpg>
+Package pdftex.def Info: ilustracje/ratusz_we_wroclawiu.jpg  used on input line
+ 615.
+(pdftex.def)             Requested size: 149.1026pt x 111.81885pt.
+[28 <./ilustracje/ratusz_w_gdansku.jpg> <./ilustracje/ratusz_we_wroclawiu.jpg>]
+[29] [30] [31] [32
+
+] [33] [34] [35] [36] [37] [38] [39]
+Underfull \hbox (badness 10000) in paragraph at lines 984--985
+
+ []
+
+[40] [41] [42] [43] [44
+
+] [45] [46]
+Underfull \hbox (badness 7433) in paragraph at lines 1143--1143
 []|\T1/cmr/bx/n/10.95 (+20) Zmysªy Ary-sto-te-lesa \T1/cmr/m/it/10.95 (+20) (pr
 o-centy
  []
 
-[37] [38] [39] [40
+[47] [48] [49] [50
 
-] [41] [42] [43]
+] [51] [52] [53]
 \tf@toc=\write5
 \openout5 = `notatki-do-wykladow.toc'.
 
@@ -1025,11 +1164,11 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 21928 strings out of 467525
- 410689 string characters out of 5418982
+ 22060 strings out of 467525
+ 415057 string characters out of 5418982
  870213 words of memory out of 5000000
- 50244 multiletter control sequences out of 15000+600000
- 659729 words of font info for 207 fonts, out of 8000000 for 9000
+ 50369 multiletter control sequences out of 15000+600000
+ 659906 words of font info for 210 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  85i,12n,104p,1193b,683s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb
@@ -1056,10 +1195,10 @@ nts/type1/public/cm-super/sfrm1728.pfb></usr/local/texlive/2026/texmf-dist/font
 s/type1/public/cm-super/sfti1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/
 type1/public/cm-super/sfti1095.pfb></usr/local/texlive/2026/texmf-dist/fonts/ty
 pe1/public/cm-super/sfti1200.pfb>
-Output written on notatki-do-wykladow.pdf (43 pages, 21330137 bytes).
+Output written on notatki-do-wykladow.pdf (53 pages, 9458226 bytes).
 PDF statistics:
- 284 PDF objects out of 1000 (max. 8388607)
- 179 compressed objects within 2 object streams
+ 331 PDF objects out of 1000 (max. 8388607)
+ 199 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
- 57397 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 55429 words of extra memory for PDF output out of 61914 (max. 10000000)
 
