@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798635907.77487 "notatki-do-wykladow.tex" "notatki-do-wykladow.pdf" "notatki-do-wykladow" 1798635909.99172 0
+["pdflatex"] 1798636713.83282 "notatki-do-wykladow.tex" "notatki-do-wykladow.pdf" "notatki-do-wykladow" 1798636716.01713 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -206,9 +206,9 @@
   "ilustracje/rysunek-paryz-3.jpg" 1797164101.27937 111413 87007e3114cf1127c6ab8d4c66e49705 ""
   "ilustracje/rysunek-paryz-4.jpg" 1797164115.89812 117429 03d65c95f74ed930f33b711c7283b89d ""
   "ilustracje/rysunek-paryz-5.jpg" 1797164138.53966 120302 76d36458721ceb3235cf2601f70ccb82 ""
-  "notatki-do-wykladow.aux" 1798635909.5282 3717 f0c7e88d6672f219e8623c3c00228947 "pdflatex"
-  "notatki-do-wykladow.tex" 1798635907.56365 47255 358f6e23db8924c7da39a69f9740545c ""
-  "notatki-do-wykladow.toc" 1798635909.53149 2124 6b3aad2b4fc56d128fbce6d3b1c10202 "pdflatex"
+  "notatki-do-wykladow.aux" 1798636715.58992 4284 db07c1ba62962a824bae6717c631dac8 "pdflatex"
+  "notatki-do-wykladow.tex" 1798636713.62395 50787 f75474c4a7e67a0fbc411bbea2c785ed ""
+  "notatki-do-wykladow.toc" 1798636715.59434 2445 05b363a7cd6d77be2d4741e2ca637eed "pdflatex"
   (generated)
   "notatki-do-wykladow.aux"
   "notatki-do-wykladow.log"
