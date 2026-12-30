@@ -1,23 +1,34 @@
 \babel@toc {polish}{}\relax 
 \contentsline {part}{Wstęp do historii sztuki}{5}{}%
-\contentsline {section}{Gotyk}{7}{}%
-\contentsline {part}{Technologia malarstwa}{11}{}%
-\contentsline {paragraph}{Rodzaje włókien:}{13}{}%
-\contentsline {paragraph}{Idealne płótno:}{13}{}%
-\contentsline {paragraph}{Bogumiła Rouba --- fazy naprężenia płótna:}{14}{}%
-\contentsline {paragraph}{Funkcje kleju:}{14}{}%
-\contentsline {paragraph}{Klejenie deski \textit {(,,Traktat o~malarstwie Cenniniego'')}:}{17}{}%
-\contentsline {paragraph}{Grunt chudy --- glutynowy (z~kleju króliczego / pergaminowego):}{18}{}%
-\contentsline {paragraph}{Grunt składa się ze spoiwa:}{18}{}%
-\contentsline {paragraph}{Pozostałe składniki:}{18}{}%
-\contentsline {paragraph}{Biele:}{18}{}%
-\contentsline {paragraph}{Spoiwa (ciąg dalszy):}{19}{}%
-\contentsline {paragraph}{Dodatki (konserwanty, sykatywy, plastyfikatory, emulgatory):}{19}{}%
-\contentsline {paragraph}{Grunty glutynowe:}{19}{}%
-\contentsline {paragraph}{Grunty półtłuste i~tłuste:}{20}{}%
-\contentsline {part}{Podstawy percepcji wizualnej}{23}{}%
-\contentsline {paragraph}{Światło --- fale elektromagnetyczne:}{25}{}%
-\contentsline {paragraph}{Fotografia niszowa:}{27}{}%
-\contentsline {part}{Fotografia}{29}{}%
-\contentsline {paragraph}{Parametry ekspozycji:}{31}{}%
-\contentsline {paragraph}{Głębia ostrości zależy od odległości:}{31}{}%
+\contentsline {section}{Definicja sztuki i~narodziny historii sztuki}{7}{}%
+\contentsline {paragraph}{Władysław Tatarkiewicz (\textit {Historia filozofii}) --- definicja alternatywna:}{7}{}%
+\contentsline {paragraph}{Giorgio Vasari (XVI~wiek):}{7}{}%
+\contentsline {paragraph}{Sztuki piękne --- dwie warstwy sztuki:}{7}{}%
+\contentsline {section}{Starożytność}{8}{}%
+\contentsline {paragraph}{Ważne daty:}{8}{}%
+\contentsline {paragraph}{Nowożytność a~nowoczesność:}{8}{}%
+\contentsline {paragraph}{Podział ze względu na przeznaczenie i~skalę:}{9}{}%
+\contentsline {section}{Malarstwo}{10}{}%
+\contentsline {paragraph}{Malarstwo przedstawiające:}{10}{}%
+\contentsline {paragraph}{Hasła do zapamiętania:}{10}{}%
+\contentsline {section}{Gotyk}{12}{}%
+\contentsline {part}{Technologia malarstwa}{15}{}%
+\contentsline {paragraph}{Rodzaje włókien:}{17}{}%
+\contentsline {paragraph}{Idealne płótno:}{17}{}%
+\contentsline {paragraph}{Bogumiła Rouba --- fazy naprężenia płótna:}{18}{}%
+\contentsline {paragraph}{Funkcje kleju:}{18}{}%
+\contentsline {paragraph}{Klejenie deski \textit {(,,Traktat o~malarstwie Cenniniego'')}:}{21}{}%
+\contentsline {paragraph}{Grunt chudy --- glutynowy (z~kleju króliczego / pergaminowego):}{22}{}%
+\contentsline {paragraph}{Grunt składa się ze spoiwa:}{22}{}%
+\contentsline {paragraph}{Pozostałe składniki:}{22}{}%
+\contentsline {paragraph}{Biele:}{22}{}%
+\contentsline {paragraph}{Spoiwa (ciąg dalszy):}{23}{}%
+\contentsline {paragraph}{Dodatki (konserwanty, sykatywy, plastyfikatory, emulgatory):}{23}{}%
+\contentsline {paragraph}{Grunty glutynowe:}{23}{}%
+\contentsline {paragraph}{Grunty półtłuste i~tłuste:}{24}{}%
+\contentsline {part}{Podstawy percepcji wizualnej}{27}{}%
+\contentsline {paragraph}{Światło --- fale elektromagnetyczne:}{29}{}%
+\contentsline {paragraph}{Fotografia niszowa:}{31}{}%
+\contentsline {part}{Fotografia}{33}{}%
+\contentsline {paragraph}{Parametry ekspozycji:}{35}{}%
+\contentsline {paragraph}{Głębia ostrości zależy od odległości:}{35}{}%

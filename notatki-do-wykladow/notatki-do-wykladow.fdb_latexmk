@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798632639.36049 "notatki-do-wykladow.tex" "notatki-do-wykladow.pdf" "notatki-do-wykladow" 1798632641.42824 0
+["pdflatex"] 1798635907.77487 "notatki-do-wykladow.tex" "notatki-do-wykladow.pdf" "notatki-do-wykladow" 1798635909.99172 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -63,6 +63,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb" 1215737283 140176 d4962f948b4cc0adf4d3dde77a128c95 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb" 1215737283 135942 859a90cad7494a1e79c94baf546d7de5 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb" 1215737283 135938 299ac3a69892db3b7674a8b2543b0a77 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0600.pfb" 1215737283 162624 9dcc92cd3b1dfe2ecc80e6da7f2eb6bd ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0700.pfb" 1215737283 154599 ded6d7c21788a8930eadc7fef7518942 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb" 1215737283 164227 3df942b4ff2124425d8fb1b6d3e01c7a ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0900.pfb" 1215737283 149037 995a6f1e12c1d647b99b1cf55db78699 ""
@@ -205,9 +206,9 @@
   "ilustracje/rysunek-paryz-3.jpg" 1797164101.27937 111413 87007e3114cf1127c6ab8d4c66e49705 ""
   "ilustracje/rysunek-paryz-4.jpg" 1797164115.89812 117429 03d65c95f74ed930f33b711c7283b89d ""
   "ilustracje/rysunek-paryz-5.jpg" 1797164138.53966 120302 76d36458721ceb3235cf2601f70ccb82 ""
-  "notatki-do-wykladow.aux" 1798632641.01584 2535 f16323effddfd43f1ab1f9fb6eb935ff "pdflatex"
-  "notatki-do-wykladow.tex" 1798632639.14705 40334 1fbb6f58a9d8d2154f4862d7520f015f ""
-  "notatki-do-wykladow.toc" 1798632641.01927 1394 4e9717f73988e9198a11dedb6b89632f "pdflatex"
+  "notatki-do-wykladow.aux" 1798635909.5282 3717 f0c7e88d6672f219e8623c3c00228947 "pdflatex"
+  "notatki-do-wykladow.tex" 1798635907.56365 47255 358f6e23db8924c7da39a69f9740545c ""
+  "notatki-do-wykladow.toc" 1798635909.53149 2124 6b3aad2b4fc56d128fbce6d3b1c10202 "pdflatex"
   (generated)
   "notatki-do-wykladow.aux"
   "notatki-do-wykladow.log"
