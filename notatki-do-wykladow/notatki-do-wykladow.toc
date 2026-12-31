@@ -17,26 +17,26 @@
 \contentsline {paragraph}{Techniki wklęsłe:}{13}{}%
 \contentsline {paragraph}{Techniki płaskie:}{13}{}%
 \contentsline {paragraph}{Dodatkowe pojęcia graficzne:}{13}{}%
-\contentsline {section}{Romanizm}{16}{}%
-\contentsline {section}{Gotyk}{19}{}%
-\contentsline {section}{Renesans --- Odrodzenie}{31}{}%
-\contentsline {part}{Technologia malarstwa}{35}{}%
-\contentsline {paragraph}{Rodzaje włókien:}{37}{}%
-\contentsline {paragraph}{Idealne płótno:}{37}{}%
-\contentsline {paragraph}{Bogumiła Rouba --- fazy naprężenia płótna:}{38}{}%
-\contentsline {paragraph}{Funkcje kleju:}{38}{}%
-\contentsline {paragraph}{Klejenie deski \textit {(,,Traktat o~malarstwie Cenniniego'')}:}{41}{}%
-\contentsline {paragraph}{Grunt chudy --- glutynowy (z~kleju króliczego / pergaminowego):}{42}{}%
-\contentsline {paragraph}{Grunt składa się ze spoiwa:}{42}{}%
-\contentsline {paragraph}{Pozostałe składniki:}{42}{}%
-\contentsline {paragraph}{Biele:}{42}{}%
-\contentsline {paragraph}{Spoiwa (ciąg dalszy):}{43}{}%
-\contentsline {paragraph}{Dodatki (konserwanty, sykatywy, plastyfikatory, emulgatory):}{43}{}%
-\contentsline {paragraph}{Grunty glutynowe:}{43}{}%
-\contentsline {paragraph}{Grunty półtłuste i~tłuste:}{44}{}%
-\contentsline {part}{Podstawy percepcji wizualnej}{47}{}%
-\contentsline {paragraph}{Światło --- fale elektromagnetyczne:}{49}{}%
-\contentsline {paragraph}{Fotografia niszowa:}{51}{}%
-\contentsline {part}{Fotografia}{53}{}%
-\contentsline {paragraph}{Parametry ekspozycji:}{55}{}%
-\contentsline {paragraph}{Głębia ostrości zależy od odległości:}{55}{}%
+\contentsline {section}{Romanizm}{20}{}%
+\contentsline {section}{Gotyk}{23}{}%
+\contentsline {section}{Renesans --- Odrodzenie}{35}{}%
+\contentsline {part}{Technologia malarstwa}{39}{}%
+\contentsline {paragraph}{Rodzaje włókien:}{41}{}%
+\contentsline {paragraph}{Idealne płótno:}{41}{}%
+\contentsline {paragraph}{Bogumiła Rouba --- fazy naprężenia płótna:}{42}{}%
+\contentsline {paragraph}{Funkcje kleju:}{42}{}%
+\contentsline {paragraph}{Klejenie deski \textit {(,,Traktat o~malarstwie Cenniniego'')}:}{45}{}%
+\contentsline {paragraph}{Grunt chudy --- glutynowy (z~kleju króliczego / pergaminowego):}{46}{}%
+\contentsline {paragraph}{Grunt składa się ze spoiwa:}{46}{}%
+\contentsline {paragraph}{Pozostałe składniki:}{46}{}%
+\contentsline {paragraph}{Biele:}{46}{}%
+\contentsline {paragraph}{Spoiwa (ciąg dalszy):}{47}{}%
+\contentsline {paragraph}{Dodatki (konserwanty, sykatywy, plastyfikatory, emulgatory):}{47}{}%
+\contentsline {paragraph}{Grunty glutynowe:}{47}{}%
+\contentsline {paragraph}{Grunty półtłuste i~tłuste:}{48}{}%
+\contentsline {part}{Podstawy percepcji wizualnej}{51}{}%
+\contentsline {paragraph}{Światło --- fale elektromagnetyczne:}{53}{}%
+\contentsline {paragraph}{Fotografia niszowa:}{55}{}%
+\contentsline {part}{Fotografia}{57}{}%
+\contentsline {paragraph}{Parametry ekspozycji:}{59}{}%
+\contentsline {paragraph}{Głębia ostrości zależy od odległości:}{59}{}%

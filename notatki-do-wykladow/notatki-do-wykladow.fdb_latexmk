@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798658258.25015 "notatki-do-wykladow.tex" "notatki-do-wykladow.pdf" "notatki-do-wykladow" 1798658261.23196 0
+["pdflatex"] 1798715846.60659 "notatki-do-wykladow.tex" "notatki-do-wykladow.pdf" "notatki-do-wykladow" 1798715849.92425 0
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -202,6 +202,7 @@
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "ilustracje/Kosciol_sw_Idziego_w_Inowlodzu.jpg" 1798637900.38722 2230857 ba3bae0533beda62c03f1638c659757f ""
   "ilustracje/apsyda.jpg" 1798651583.13755 656719 323aae936cfd65d8fa90b8403481b23b ""
+  "ilustracje/bazylika_mariacka_w_gdansku.jpg" 1798711802.102 240133 2c802e428ae20069622153cab544ff82 ""
   "ilustracje/brama_grodzka.jpg" 1798653002.07725 533051 7b0c9ed7ac0471e66eebb4288437c276 ""
   "ilustracje/brama_krakowska.jpeg" 1798652941.72012 594982 8e28b490b672090cc91ad3d44f94b017 ""
   "ilustracje/gotyk-anglia.jpg" 1798655756.27461 257693 ef47663cc4a69e98a22d17a48f078c7a ""
@@ -227,9 +228,9 @@
   "ilustracje/system_lukow.png" 1798656871.38836 414156 559e71c6dbe217fb0490ad04a0ea3e86 ""
   "ilustracje/wieze-sil.jpg" 1798656489.15267 254605 578e52382c186bc725cba98e45d6120a ""
   "ilustracje/zamek_w_malborku.jpg" 1798651497.57221 375439 1660904035d61f1adcf283ca807b45ee ""
-  "notatki-do-wykladow.aux" 1798658260.78579 4463 dea2837b678d9c2b4ce7e646295a1c4e "pdflatex"
-  "notatki-do-wykladow.tex" 1798658258.01685 67741 ae47c47ea2ce47bc5cbe2904b329d0be ""
-  "notatki-do-wykladow.toc" 1798658260.78973 2542 2400e9306424ea62606822a50ae28399 "pdflatex"
+  "notatki-do-wykladow.aux" 1798715849.47199 4463 cf277d8259539a4dd25a5561e7de1c0b "pdflatex"
+  "notatki-do-wykladow.tex" 1798715846.36834 80305 cf3da55cb8bcbaf6ed6a22ac38a1d79f ""
+  "notatki-do-wykladow.toc" 1798715849.47578 2542 d173628b428ee504987a86627c908922 "pdflatex"
   (generated)
   "notatki-do-wykladow.aux"
   "notatki-do-wykladow.log"

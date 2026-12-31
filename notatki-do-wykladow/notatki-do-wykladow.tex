@@ -411,6 +411,386 @@ ceratoryt & \\
   \item \textbf{Łuk triumfalny} --- na cześć cesarzy
 \end{itemize}
 
+\section*{Kościoły i~porządki architektoniczne}
+
+\begin{itemize}
+  \item Bazyliki --- rodzaj konstrukcji kościoła
+  \item Transept --- nawa poprzeczna
+  \item Kościoły kierowane / orientowane
+  \item Kościół na planie krzyża
+  \item Okna --- bazylika czy hala?
+  \item Budowa kościoła typu hala
+\end{itemize}
+
+\subsection*{Hala}
+
+\noindent \textbf{HALA} --- budowla na planie podłużnym, 2, 3--5-nawowa. Taka, w~której wszystkie nawy mają taką samą wysokość. \\
+
+\noindent 
+Schemat kościoła dwunawowego z absydą:
+\begin{center}
+\begin{tikzpicture}[scale=0.75]
+  \draw[thick] (0,0) -- (0,2.8) -- (2.2,2.8) -- (2.2,0) -- (1.5,0)
+    arc[start angle=0, end angle=-180, radius=0.4] -- cycle;
+  \draw[thick] (1.1,2.2) circle (0.1);
+  \draw[thick] (1.1,1.5) circle (0.1);
+  \draw[thick] (1.1,0.9) circle (0.1);
+  \draw[thick] (1.1,0.3) circle (0.06);
+  \node[right, align=left] at (2.5,1.5) {II\\nawowa};
+\end{tikzpicture}
+\end{center}
+
+\begin{itemize}
+  \item Gotyk --- kościoły typu hala
+  \item Przykład: Kościół Mariacki w~Gdańsku
+  \ilustracjalewa[0.7\textwidth]{ilustracje/bazylika_mariacka_w_gdansku.jpg}{Bazylika Mariacka w Gdańsku}
+  \item Korpus nawowy --- kościół halowy
+  \item Kazimierz Wielki, XIV~w.
+\end{itemize}
+
+\subsection*{Różne znaczenia słowa Bazylika}
+
+\begin{enumerate}
+  \item Typ architektoniczny
+  \item Tytuł kościoła = godność kościoła:
+    \begin{enumerate}
+      \item \textbf{Bazylika większa = \textit{bazylika major}} --- kościoły podporządkowane papieżowi. Te bazyliki:
+        \begin{itemize}
+          \item św.~Piotra na Watykanie
+          \item św.~Jana na Lateranie
+          \item św.~Pawła za Murami
+          \item \textbf{Santa Maria Maggiore (,,Matki Boskiej Większej'')} ---> UWAGA to jedna z nazw, którą podajemy w nazwie oryginalnej, bez tłumaczenia na polski
+          \item św.~Franciszka w~Asyżu
+        \end{itemize}
+      \item kościół podniesiony do rangi bazyliki przez papieża, może być dowolnego typu i wielkości
+    \end{enumerate}
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.7]
+  % Kościół halowy (przekrój)
+  \draw[thick] (0,0) -- (0,1.4) -- (0.9,2.3) -- (1.8,1.4) -- (1.8,0) -- cycle;
+  \draw[thick] (0.5,0) -- (0.5,1.1);
+  \draw[thick] (1.3,0) -- (1.3,1.1);
+  \draw[thick] (0,1.1) arc[start angle=180, end angle=0, x radius=0.25, y radius=0.3];
+  \draw[thick] (0.5,1.1) arc[start angle=180, end angle=0, x radius=0.4, y radius=0.3];
+  \draw[thick] (1.3,1.1) arc[start angle=180, end angle=0, x radius=0.25, y radius=0.3];
+  \node[below, font=\small] at (0.9,-0.1) {Kościół halowy};
+
+  % Bazylika (przekrój)
+  \begin{scope}[xshift=4.6cm]
+    \draw[thick] (0,0) -- (0,1.2) -- (0.8,1.7) -- (0.8,2.2) -- (1.4,2.8) -- (2.0,2.2) -- (2.0,1.7) -- (2.8,1.2) -- (2.8,0) -- cycle;
+    \draw[thick] (0.8,0) -- (0.8,1.7);
+    \draw[thick] (2.0,0) -- (2.0,1.7);
+    \node[below, font=\small] at (1.4,-0.1) {Bazylika};
+  \end{scope}
+
+  % Pseudobazylika (przekrój)
+  \begin{scope}[xshift=9.8cm]
+    \draw[thick] (0,0) -- (0,1.8) -- (1.3,3.0) -- (2.6,1.8) -- (2.6,0) -- cycle;
+    \draw[thick] (0,1.8) -- (2.6,1.8);
+    \draw[thick] (0.7,0) -- (0.7,1.2);
+    \draw[thick] (1.9,0) -- (1.9,1.2);
+    \draw[thick] (0,1.1) arc[start angle=180, end angle=0, radius=0.35];
+    \draw[thick] (0.7,1.2) arc[start angle=180, end angle=0, radius=0.6];
+    \draw[thick] (1.9,1.1) arc[start angle=180, end angle=0, radius=0.35];
+    \node[below, font=\small] at (1.3,-0.1) {Pseudobazylika};
+  \end{scope}
+
+  % Kościół salowy (przekrój)
+  \begin{scope}[xshift=15.8cm]
+    \draw[thick] (0,0) -- (0,1.2) -- (0.8,2.0) -- (1.6,1.2) -- (1.6,0) -- cycle;
+    \node[below, font=\small] at (0.8,-0.1) {Kościół salowy};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\section*{Porządek architektoniczny}
+
+\noindent Konstrukcja architektoniczna złożona z~kolumny oraz leżącego na niej belkowania.
+
+\begin{itemize}
+  \item \textbf{Kolumna} składa się z~trzech części:
+    \begin{itemize}
+      \item[a)] baza
+      \item[b)] trzon
+      \item[c)] kapitel = głowica
+    \end{itemize}
+  \item \textbf{Belkowanie} składa się z~części:
+    \begin{itemize}
+      \item[d)] architraw
+      \item[e)] fryz
+      \item[f)] gzyms
+    \end{itemize}
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+  % Belkowanie
+  \draw[thick] (0,2.2) -- (4.2,2.2);
+  \draw[thick] (0,2.5) -- (4.2,2.5);
+  \draw[thick] (0,2.8) -- (4.2,2.8);
+  \draw[thick] (0,3.1) -- (4.2,3.1);
+  \node[right] at (4.3,2.35) {d};
+  \node[right] at (4.3,2.65) {e};
+  \node[right] at (4.3,2.95) {f};
+  \node[right] at (5.4,2.65) {belkowanie};
+
+  % Trzy kolumny
+  \foreach \x in {0.4, 1.9, 3.4} {
+    \draw[thick] (\x-0.2,0.15) -- (\x+0.2,0.15);
+    \draw[thick] (\x-0.25,0) -- (\x+0.25,0);
+    \draw[thick] (\x-0.1,0.15) -- (\x-0.1,1.95);
+    \draw[thick] (\x+0.1,0.15) -- (\x+0.1,1.95);
+    \draw[thick] (\x-0.2,1.95) -- (\x+0.2,1.95);
+    \draw[thick] (\x-0.25,2.1) -- (\x+0.25,2.1);
+  }
+  \node[right] at (2.2,0.08) {a};
+  \node[right] at (2.2,1.05) {b};
+  \node[right] at (2.2,2.03) {c};
+  \node[right] at (5.4,1.05) {kolumna};
+\end{tikzpicture}
+\end{center}
+
+\noindent Do podstawowych należą:
+\begin{itemize}
+  \item \textbf{3~porządki greckie:}
+    \begin{enumerate}
+      \item Dorycki
+      \item Joński
+      \item Koryncki
+    \end{enumerate}
+  \item \textbf{oraz 2~rzymskie:}
+    \begin{enumerate}
+      \item Etruski = Toskański
+      \item Kompozytowy
+    \end{enumerate}
+\end{itemize}
+
+\medskip
+\hrule
+\medskip
+
+\subsection*{DORYCKI}
+
+\begin{enumerate}
+  \item Brak bazy
+  \item (Trzon żłobkowany) kanelowany
+  \item Kapitel (głowica) złożony z~\textbf{ABAKUSA} i~\textbf{ECHINUSA}
+  \item tryglify i~metopy na fryzie
+\end{enumerate}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+  % Kapitel dorycki: abakus i echinus
+  \draw[thick] (0,1.6) rectangle (2.2,2.2);
+  \node at (1.1,1.9) {\small abakus};
+  \draw[thick] (0.1,1.6) -- (0.4,1.0) -- (1.8,1.0) -- (2.1,1.6);
+  \node at (1.1,1.3) {\small echinus};
+  \draw[thick] (0.4,0.4) -- (0.4,1.0);
+  \draw[thick] (1.8,0.4) -- (1.8,1.0);
+
+  % Fryz dorycki: tryglify i metopy
+  \begin{scope}[xshift=4.2cm, yshift=-0.2cm]
+    \draw[thick] (0,2.2) -- (3.8,2.2);
+    \draw[thick] (0,1.6) -- (3.8,1.6);
+    % Tryglif 1
+    \foreach \t in {0.65,0.8,0.95,1.1} {
+      \draw[thick] (\t,1.6) -- (\t,2.2);
+    }
+    % Tryglif 2
+    \foreach \t in {2.5,2.65,2.8,2.95} {
+      \draw[thick] (\t,1.6) -- (\t,2.2);
+    }
+    \node[above] at (0.88,2.2) {\small tryglif};
+    % Dwie kolumny pod spodem
+    \draw[thick] (0.4,1.6) -- (0.65,1.1) -- (1.1,1.1) -- (1.35,1.6);
+    \draw[thick] (0.65,0.2) -- (0.65,1.1);
+    \draw[thick] (1.1,0.2) -- (1.1,1.1);
+    \draw[thick] (2.25,1.6) -- (2.5,1.1) -- (2.95,1.1) -- (3.2,1.6);
+    \draw[thick] (2.5,0.2) -- (2.5,1.1);
+    \draw[thick] (2.95,0.2) -- (2.95,1.1);
+    \node[right, align=left] at (4.1,1.85) {\small METOPA\\\small TRYGLIF};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\subsection*{JOŃSKI}
+
+\noindent Kapitel z~wolutami (ślimacznicami).
+
+\begin{center}
+\begin{tikzpicture}[scale=0.75]
+  \draw[thick] (0.6,1.1) -- (0.6,1.4) -- (2.0,1.4) -- (2.0,1.1);
+  \draw[thick] (0.3,1.1) -- (2.3,1.1);
+  \draw[thick] (0.3,0.4) -- (2.3,0.4);
+  \draw[thick] (0.3,0.75) circle (0.35);
+  \draw[thick] (0.3,0.75) circle (0.14);
+  \draw[thick] (2.3,0.75) circle (0.35);
+  \draw[thick] (2.3,0.75) circle (0.14);
+  \foreach \x in {0.8,1.0,1.2,1.4,1.6,1.8} {
+    \draw (\x,0.55) -- (\x,0.95);
+  }
+  \draw[thick] (0.75,0) -- (0.75,0.4);
+  \draw[thick] (1.85,0) -- (1.85,0.4);
+\end{tikzpicture}
+\end{center}
+
+\subsection*{KORYNCKI}
+
+\noindent Kapitel z~liśćmi akantu.
+
+\noindent \textbf{AKANT} --- stepowa roślina.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.75]
+  \draw[thick] (0,1.2) -- (1.8,1.2) -- (1.45,0) -- (0.35,0) -- cycle;
+  \draw (0.55,0.15) -- (0.15,0.95);
+  \draw (0.75,0.15) -- (0.5,0.85);
+  \draw (0.9,0.15) -- (0.9,0.9);
+  \draw (1.05,0.15) -- (1.3,0.85);
+  \draw (1.25,0.15) -- (1.65,0.95);
+\end{tikzpicture}
+\end{center}
+
+\noindent \textit{Trzon złożony z~bębnów.}
+
+\medskip
+\hrule
+\medskip
+
+\subsection*{TOSKAŃSKI (ETRUSKI)}
+
+\noindent Jak dorycki, ale:
+\begin{itemize}
+  \item ma bazę
+  \item nie ma żłobień na trzonie
+\end{itemize}
+
+\medskip
+\hrule
+\medskip
+
+\subsection*{KOMPOZYTOWY}
+
+\noindent Połączenie porządku jońskiego i~korynckiego.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.75]
+  \draw[thick] (0.2,1.1) -- (1.6,1.1) -- (1.4,0) -- (0.4,0) -- cycle;
+  \draw (0.55,0.15) -- (0.35,0.75);
+  \draw (0.9,0.15) -- (0.9,0.8);
+  \draw (1.25,0.15) -- (1.45,0.75);
+  \draw[thick] (0.2,1.1) circle (0.22);
+  \draw[thick] (0.2,1.1) circle (0.09);
+  \draw[thick] (1.6,1.1) circle (0.22);
+  \draw[thick] (1.6,1.1) circle (0.09);
+  \node[right, align=left] at (2.1,0.65) {\small joński\\\small koryncki};
+\end{tikzpicture}
+\end{center}
+
+\medskip
+\hrule
+\medskip
+
+\section*{Typy porządków architektonicznych}
+
+\begin{itemize}
+  \item Mały --- gdy mieści się w~ramach jednej kondygnacji budowli.
+  \item Wielki --- gdy kolumna przekracza 1~kondygnację budowli.
+  \item Spiętrzony --- w~każdej kondygnacji występuje osobny porządek.
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.75]
+  % MAŁY (1 kondygnacja)
+  \draw[thick] (0,1.5) -- (1.2,2.4) -- (2.4,1.5) -- cycle;
+  \draw[thick] (0.2,0) -- (0.2,1.5);
+  \draw[thick] (0.4,0) -- (0.4,1.5);
+  \draw[thick] (2.0,0) -- (2.0,1.5);
+  \draw[thick] (2.2,0) -- (2.2,1.5);
+  \draw[thick] (-0.2,0) -- (2.6,0);
+  \draw[thick] (1.2,0) rectangle (1.7,0.7);
+  \draw[thick] (0.8,0.9) circle (0.15);
+  \node[below, font=\small] at (1.2,-0.15) {Mały};
+
+  % WIELKI (kolumna przekracza 1 kondygnację)
+  \begin{scope}[xshift=4.6cm]
+    \draw[thick] (0,3.0) -- (1.2,3.9) -- (2.4,3.0) -- cycle;
+    % Linia między kondygnacjami biegnąca za kolumnami
+    \draw[thin] (0,1.5) -- (0.2,1.5);
+    \draw[thin] (0.4,1.5) -- (2.0,1.5);
+    \draw[thin] (2.2,1.5) -- (2.4,1.5);
+    % Kolumny wielkiego porządku (przez oba piętra)
+    \draw[thick] (0.2,0) -- (0.2,3.0);
+    \draw[thick] (0.4,0) -- (0.4,3.0);
+    \draw[thick] (2.0,0) -- (2.0,3.0);
+    \draw[thick] (2.2,0) -- (2.2,3.0);
+    % Ściany boczne i podstawa
+    \draw (0,0) -- (0,3.0);
+    \draw (2.4,0) -- (2.4,3.0);
+    \draw[thick] (-0.2,0) -- (2.6,0);
+    % Drzwi (parter) i okna (piętro)
+    \draw[thick] (0.95,0) rectangle (1.45,0.85);
+    \draw[thick] (0.7,1.9) rectangle (1.05,2.5);
+    \draw[thick] (1.35,1.9) rectangle (1.7,2.5);
+    \node[below, font=\small] at (1.2,-0.15) {Wielki};
+  \end{scope}
+
+  % SPIĘTRZONY (w każdej kondygnacji osobny porządek)
+  \begin{scope}[xshift=9.2cm]
+    \draw[thick] (0,3.0) -- (1.2,3.9) -- (2.4,3.0) -- cycle;
+    % Pas belkowania dzielący kondygnacje
+    \draw[thick] (-0.1,1.45) rectangle (2.5,1.6);
+    % Parter: masywniejsze kolumny (np. doryckie)
+    \draw[thick] (0.15,0) -- (0.15,1.45);
+    \draw[thick] (0.42,0) -- (0.42,1.45);
+    \draw[thick] (0.1,1.38) -- (0.47,1.38);
+    \draw[thick] (1.98,0) -- (1.98,1.45);
+    \draw[thick] (2.25,0) -- (2.25,1.45);
+    \draw[thick] (1.93,1.38) -- (2.3,1.38);
+    % Piętro: smuklejsze kolumny z wolutami (np. jońskie)
+    \draw[thick] (0.23,1.6) -- (0.23,2.86);
+    \draw[thick] (0.37,1.6) -- (0.37,2.86);
+    \draw[thick] (0.18,1.68) -- (0.42,1.68);
+    \draw[thick] (0.21,2.9) circle (0.06);
+    \draw[thick] (0.39,2.9) circle (0.06);
+    \draw[thick] (2.03,1.6) -- (2.03,2.86);
+    \draw[thick] (2.17,1.6) -- (2.17,2.86);
+    \draw[thick] (1.98,1.68) -- (2.22,1.68);
+    \draw[thick] (2.01,2.9) circle (0.06);
+    \draw[thick] (2.19,2.9) circle (0.06);
+    % Ściany boczne i podstawa
+    \draw (0,0) -- (0,1.45);
+    \draw (2.4,0) -- (2.4,1.45);
+    \draw (0,1.6) -- (0,3.0);
+    \draw (2.4,1.6) -- (2.4,3.0);
+    \draw[thick] (-0.2,0) -- (2.6,0);
+    % Drzwi (parter) i okna (piętro)
+    \draw[thick] (0.95,0) rectangle (1.45,0.85);
+    \draw[thick] (0.7,2.0) rectangle (1.05,2.55);
+    \draw[thick] (1.35,2.0) rectangle (1.7,2.55);
+    \node[below, font=\small] at (1.2,-0.15) {Spiętrzony};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\noindent Kolumna może występować jako:
+\begin{itemize}
+  \item pełna
+  \item półkolumna
+  \item ćwierćkolumna
+\end{itemize}
+
+\subsection*{Inne formy podpór}
+
+\begin{itemize}
+  \item \textbf{pilaster} --- spłaszczona półkolumna
+  \item \textbf{lizena} --- pionowy występ w~murze (jak pilaster, ale bez ,,dekoracji'' kolumnowej)
+  \item \textbf{KARIATYDA} --- podpora architektoniczna --- wyobrażenie kobiety
+  \item \textbf{ATLANT} --- podpora --- mężczyzna
+\end{itemize}
+
 \newpage 
 \section{Romanizm}
 Ideał architektoniczny to łuk pełny. Umożliwia on tworzenie silnych konstrukcji przy minimalnym zużyciu materiałów. 
@@ -493,7 +873,7 @@ Rzymianie doprowadzili jego wykorzystanie do perfekcji i spopularyzowali go na n
 \end{center}
 
 \begin{itemize}
-  \item \textbf{Santiago de Compostela} --- św.~Jakub z~Komposteli; żółta muszla na niebieskim prostokącie --- symbol pielgrzymów, oznaczenia trasy.
+  \item \textbf{Santiago de Compostela} --- Katedra św.~Jakub z~Komposteli; żółta muszla na niebieskim prostokącie --- symbol pielgrzymów, oznaczenia trasy, trasy biegną przez całą Europę.
   \item Kościół św.~Jakuba w~Sandomierzu (1236, z~cegły)
 \end{itemize}
 
@@ -556,7 +936,6 @@ W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzro
     \item wieże sił \textit{(masywny i wysoki filar wbudowany w zewnętrzną ścianę nawy bocznej)}
     \ilustracjalewa[0.5\textwidth]{ilustracje/wieze-sil.jpg}{Wieże sił}
     \end{itemize}
-  \textbf{Dodatkowe ilustracje:}
     \ilustracjalewa[0.8\textwidth]{ilustracje/sufit_gotycki.jpg}{Elementy sklepienia}
     \ilustracjalewa[0.7\textwidth]{ilustracje/konstrukcja-katedry.jpg}{Główne elementy konstrukcyjne katedry}
     \clearpage
