@@ -1,0 +1,117 @@
+\documentclass[a4paper,11pt,twoside]{memoir}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage[normalem]{ulem}
+
+% {wewnętrzny (grzbiet)}{zewnętrzny}{*}
+\setlrmarginsandblock{24mm}{36mm}{*}
+% {górny}{dolny}{*}
+\setulmarginsandblock{24mm}{30mm}{*}
+\setheaderspaces{*}{8mm}{*}
+
+\pagestyle{plain}
+\linespread{1}
+\checkandfixthelayout
+
+\newcommand{\subtitle}[1]{%
+  \posttitle{\par\vskip 0.5em{\normalfont\large\itshape #1\par}\end{center}\vskip 0.5em}%
+}
+
+% Definicje
+\makeatletter
+\newenvironment{definicja}[1]{%
+  \def\FrameCommand{\vrule width 0.6pt \hspace{10pt}}%
+  \MakeFramed{\advance\hsize -\width \FrameRestore}%
+  \small
+  \setlength{\leftmargini}{1.2em}%
+  \noindent\textit{#1}\par\nobreak\vspace{0.3em}%
+  \@afterindentfalse\@afterheading
+}{%
+  \par\unskip
+  \endMakeFramed
+}
+\makeatother
+
+\aliaspagestyle{part}{empty}
+\aliaspagestyle{cleared}{empty}
+
+\newcounter{ilustracja}
+
+% Ilustracje centrowane
+\newcommand{\ilustracja}[3][0.45\textwidth]{%
+  \refstepcounter{ilustracja}%
+  \par\vspace{0.4\baselineskip}
+  {\centering
+    \begin{minipage}{#1}
+      \includegraphics[width=\linewidth]{#2}\par\vspace{0.25em}
+      {\small\linespread{1.05}\selectfont \textit{Ilustracja~\theilustracja.} #3\par}
+    \end{minipage}\par}%
+  \vspace{0.4\baselineskip}
+}
+
+% Ilustracje do lewej
+\newcommand{\ilustracjalewa}[3][0.35\textwidth]{%
+  \refstepcounter{ilustracja}%
+  \par\vspace{0.2\baselineskip}
+  \noindent
+  \begin{minipage}[t]{#1}%
+    \vspace{0pt}%
+    \includegraphics[width=\linewidth]{#2}%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{\dimexpr\textwidth - #1 - 1em\relax}%
+    \vspace{0pt}%
+    {\small\linespread{1.05}\selectfont \textit{Ilustracja~\theilustracja.} #3\par}%
+  \end{minipage}%
+  \par\vspace{0.2\baselineskip}
+}
+
+% Wiersze (natywne w memoir) i listy
+\setlength{\vleftmargin}{0pt}
+\indentpattern{0}
+\setsecnumdepth{none}
+\setlength{\leftmargini}{0pt}
+\emergencystretch=1em
+
+\title{Notatki do wykładów}
+\subtitle{UMCS, Malarstwo I rok}
+\author{Praca zbiorowa za****stego rocznika 2026/27}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+\newpage
+
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{flushright}
+    \itshape
+    z podziękowaniami dla nauczycieli UMCS
+\end{flushright}
+
+
+\newpage
+\tableofcontents*
+
+\newpage
+\input{historia-sztuki}
+
+\newpage
+\input{technologia-malarstwa}
+
+\newpage
+\input{percepcja-wizualna}
+
+\newpage
+\input{fotografia}
+
+\end{document}

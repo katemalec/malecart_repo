@@ -1,109 +1,4 @@
-\documentclass[a4paper,11pt,twoside]{memoir}
-
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage[polish]{babel}
-
-\usepackage{amsmath}
-\usepackage{amssymb}
-\usepackage{amsthm}
-\usepackage{microtype}
-\usepackage{graphicx}
-\usepackage{tikz}
-\usepackage[normalem]{ulem}
-
-% {wewnętrzny (grzbiet)}{zewnętrzny}{*}
-\setlrmarginsandblock{24mm}{36mm}{*}
-% {górny}{dolny}{*}
-\setulmarginsandblock{24mm}{30mm}{*}
-\setheaderspaces{*}{8mm}{*}
-
-\pagestyle{plain}
-\linespread{1}
-\checkandfixthelayout
-
-\newcommand{\subtitle}[1]{%
-  \posttitle{\par\vskip 0.5em{\normalfont\large\itshape #1\par}\end{center}\vskip 0.5em}%
-}
-
-% Definicje
-\makeatletter
-\newenvironment{definicja}[1]{%
-  \def\FrameCommand{\vrule width 0.6pt \hspace{10pt}}%
-  \MakeFramed{\advance\hsize -\width \FrameRestore}%
-  \small
-  \setlength{\leftmargini}{1.2em}%
-  \noindent\textit{#1}\par\nobreak\vspace{0.3em}%
-  \@afterindentfalse\@afterheading
-}{%
-  \par\unskip
-  \endMakeFramed
-}
-\makeatother
-
-\aliaspagestyle{part}{empty}
-\aliaspagestyle{cleared}{empty}
-
-\newcounter{ilustracja}
-
-% Ilustracje centrowane
-\newcommand{\ilustracja}[3][0.45\textwidth]{%
-  \refstepcounter{ilustracja}%
-  \par\vspace{0.4\baselineskip}
-  {\centering
-    \begin{minipage}{#1}
-      \includegraphics[width=\linewidth]{#2}\par\vspace{0.25em}
-      {\small\linespread{1.05}\selectfont \textit{Ilustracja~\theilustracja.} #3\par}
-    \end{minipage}\par}%
-  \vspace{0.4\baselineskip}
-}
-
-% Ilustracje do lewej
-\newcommand{\ilustracjalewa}[3][0.35\textwidth]{%
-  \refstepcounter{ilustracja}%
-  \par\vspace{0.2\baselineskip}
-  \noindent
-  \begin{minipage}[t]{#1}%
-    \vspace{0pt}%
-    \includegraphics[width=\linewidth]{#2}%
-  \end{minipage}\hfill
-  \begin{minipage}[t]{\dimexpr\textwidth - #1 - 1em\relax}%
-    \vspace{0pt}%
-    {\small\linespread{1.05}\selectfont \textit{Ilustracja~\theilustracja.} #3\par}%
-  \end{minipage}%
-  \par\vspace{0.2\baselineskip}
-}
-
-% Wiersze (natywne w memoir) i listy
-\setlength{\vleftmargin}{0pt}
-\indentpattern{0}
-\setsecnumdepth{none}
-\setlength{\leftmargini}{0pt}
-\emergencystretch=1em
-
-\title{Notatki do wykładów}
-\subtitle{UMCS, Malarstwo I rok}
-\author{Praca zbiorowa za****stego rocznika 2026/27}
-
-\begin{document}
-
-\maketitle
-\thispagestyle{empty}
-\newpage
-
-\thispagestyle{empty}
-\vspace*{\fill}
-\begin{flushright}
-    \itshape
-    z podziękowaniami dla nauczycieli UMCS
-\end{flushright}
-
-
-\newpage
-\tableofcontents*
-
-\newpage
-\part[Wstęp do historii sztuki]{Wstęp do historii sztuki \\ \large \textit{na podstawie wykładu prof. Jerzego Żywickiego }}
+\part[Historia sztuki]{Historia sztuki \\ \large \textit{na podstawie wykładu prof. Jerzego Żywickiego}}
 \section{Definicja sztuki i~narodziny historii sztuki}
 
 \noindent\textbf{Jak definiować sztukę?}
@@ -189,6 +84,9 @@
   \item \textbf{sztuka współczesna / ponowoczesność (postmodernizm):} od ok.~1960 do dziś
 \end{itemize}
 
+\newpage
+\section{Malarstwo}
+
 \subsection*{Sztuki plastyczne --- malarstwo}
 \begin{itemize}
   \item malarstwo --- określona dziedzina sztuki plastycznej, kształtowanie kolorem wyodrębnionej płaszczyzny --- barwne plamy i~linie
@@ -220,8 +118,7 @@
   \item \textbf{Inne:} malarstwo-\textit{?}
 \end{itemize}
 
-\newpage
-\section{Malarstwo}
+
 
 \subsection*{Podział malarstwa ze względu na temat i~treść}
 \noindent Ze względu na temat i~treść obrazu malarstwo dzieli się na:
@@ -318,7 +215,7 @@
   \item snycerstwo, ceroplastyka
   \item \textbf{chryzelefantyna}
   \item \textbf{Atena Partenos}
-  \item \textbf{bozzetto} --- mały szkic rzeźbiarski wykonany w~tanim surowcu; 
+  \item \textbf{bozzetto} --- mały szkic rzeźbiarski wykonany w~tanim surowcu.
   \item \textbf{kontrapost}
   \item dyptyk, awers, rewers, pentaptyk
 \end{itemize}
@@ -386,13 +283,10 @@ ceratoryt & \\
   \item \textbf{emalierstwo}
 \end{itemize}
 
-\newpage 
-\section*{Starożytność i~romanizm}
-
-\subsection*{Architektura starożytna}
+\newpage
+\section{Architektura starożytna}
 \begin{itemize}
-  \item \textbf{Kariatyda}
-  \item \textbf{Atlant}
+  \item \textbf{Kariatyda}, \textbf{Atlant} \textit{(zob.~podrozdział ,,Inne formy podpór'')}
   \item \textbf{Obelisk} --- pomnik Unii Lubelskiej
   \item \textbf{Partenon} --- starożytna Grecja:
     \begin{itemize}
@@ -411,7 +305,7 @@ ceratoryt & \\
   \item \textbf{Łuk triumfalny} --- na cześć cesarzy
 \end{itemize}
 
-\section*{Kościoły i~porządki architektoniczne}
+\section{Kościoły i~porządki architektoniczne}
 
 \begin{itemize}
   \item Bazyliki --- rodzaj konstrukcji kościoła
@@ -424,10 +318,9 @@ ceratoryt & \\
 
 \subsection*{Hala}
 
-\noindent \textbf{HALA} --- budowla na planie podłużnym, 2, 3--5-nawowa. Taka, w~której wszystkie nawy mają taką samą wysokość. \\
+\noindent \textbf{Hala} --- budowla na planie podłużnym, 2, 3--5-nawowa. Taka, w~której wszystkie nawy mają taką samą wysokość.
 
-\noindent 
-Schemat kościoła dwunawowego z absydą:
+\noindent Schemat kościoła dwunawowego z absydą:
 \begin{center}
 \begin{tikzpicture}[scale=0.75]
   \draw[thick] (0,0) -- (0,2.8) -- (2.2,2.8) -- (2.2,0) -- (1.5,0)
@@ -459,7 +352,7 @@ Schemat kościoła dwunawowego z absydą:
           \item św.~Piotra na Watykanie
           \item św.~Jana na Lateranie
           \item św.~Pawła za Murami
-          \item \textbf{Santa Maria Maggiore (,,Matki Boskiej Większej'')} ---> UWAGA to jedna z nazw, którą podajemy w nazwie oryginalnej, bez tłumaczenia na polski
+          \item \textbf{Santa Maria Maggiore}
           \item św.~Franciszka w~Asyżu
         \end{itemize}
       \item kościół podniesiony do rangi bazyliki przez papieża, może być dowolnego typu i wielkości
@@ -505,7 +398,7 @@ Schemat kościoła dwunawowego z absydą:
 \end{tikzpicture}
 \end{center}
 
-\section*{Porządek architektoniczny}
+\section{Porządek architektoniczny}
 
 \noindent Konstrukcja architektoniczna złożona z~kolumny oraz leżącego na niej belkowania.
 
@@ -571,12 +464,12 @@ Schemat kościoła dwunawowego z absydą:
 \hrule
 \medskip
 
-\subsection*{DORYCKI}
+\subsection*{Dorycki}
 
 \begin{enumerate}
   \item Brak bazy
   \item (Trzon żłobkowany) kanelowany
-  \item Kapitel (głowica) złożony z~\textbf{ABAKUSA} i~\textbf{ECHINUSA}
+  \item Kapitel (głowica) złożony z~\textbf{abakusa} i~\textbf{echinusa}
   \item tryglify i~metopy na fryzie
 \end{enumerate}
 
@@ -614,8 +507,7 @@ Schemat kościoła dwunawowego z absydą:
   \end{scope}
 \end{tikzpicture}
 \end{center}
-
-\subsection*{JOŃSKI}
+\subsection*{Joński}
 
 \noindent Kapitel z~wolutami (ślimacznicami).
 
@@ -636,11 +528,11 @@ Schemat kościoła dwunawowego z absydą:
 \end{tikzpicture}
 \end{center}
 
-\subsection*{KORYNCKI}
+\subsection*{Koryncki}
 
 \noindent Kapitel z~liśćmi akantu.
 
-\noindent \textbf{AKANT} --- stepowa roślina.
+\noindent \textbf{Akant} --- stepowa roślina.
 
 \begin{center}
 \begin{tikzpicture}[scale=0.75]
@@ -659,7 +551,7 @@ Schemat kościoła dwunawowego z absydą:
 \hrule
 \medskip
 
-\subsection*{TOSKAŃSKI (ETRUSKI)}
+\subsection*{Toskański (etruski)}
 
 \noindent Jak dorycki, ale:
 \begin{itemize}
@@ -671,7 +563,7 @@ Schemat kościoła dwunawowego z absydą:
 \hrule
 \medskip
 
-\subsection*{KOMPOZYTOWY}
+\subsection*{Kompozytowy}
 
 \noindent Połączenie porządku jońskiego i~korynckiego.
 
@@ -693,7 +585,7 @@ Schemat kościoła dwunawowego z absydą:
 \hrule
 \medskip
 
-\section*{Typy porządków architektonicznych}
+\section{Typy porządków architektonicznych}
 
 \begin{itemize}
   \item Mały --- gdy mieści się w~ramach jednej kondygnacji budowli.
@@ -787,13 +679,13 @@ Schemat kościoła dwunawowego z absydą:
 \begin{itemize}
   \item \textbf{pilaster} --- spłaszczona półkolumna
   \item \textbf{lizena} --- pionowy występ w~murze (jak pilaster, ale bez ,,dekoracji'' kolumnowej)
-  \item \textbf{KARIATYDA} --- podpora architektoniczna --- wyobrażenie kobiety
-  \item \textbf{ATLANT} --- podpora --- mężczyzna
+  \item \textbf{Kariatyda} --- podpora architektoniczna --- wyobrażenie kobiety
+  \item \textbf{Atlant} --- podpora --- mężczyzna
 \end{itemize}
 
-\newpage 
+\newpage
 \section{Romanizm}
-Ideał architektoniczny to łuk pełny. Umożliwia on tworzenie silnych konstrukcji przy minimalnym zużyciu materiałów. 
+Ideał architektoniczny to łuk pełny. Umożliwia on tworzenie silnych konstrukcji przy minimalnym zużyciu materiałów.
 Rzymianie doprowadzili jego wykorzystanie do perfekcji i spopularyzowali go na niespotykaną wcześniej skalę. Jest jedną z najbardziej charakterystycznych cech stylu romańskiego.
 
 \begin{itemize}
@@ -817,7 +709,7 @@ Rzymianie doprowadzili jego wykorzystanie do perfekcji i spopularyzowali go na n
 \subsection*{Sztuka romańska (XI--XIII~w.)}
 \begin{itemize}
   \item Mało zabytków budowli świeckich przetrwało, z tego okresu mamy głównie budowle sakralne.
-  \item \textbf{Rotundy:} Rotunda św.~Mikołaja - przykład budowli świeckiej.
+  \item \textbf{Rotundy:} Rotunda św.~Mikołaja \textit{(budowla sakralna --- do weryfikacji z~notatkami)}.
   \item \textbf{Cechy romanizmu:}
     \begin{itemize}
       \item łuki półkoliste --- łuk pełny
@@ -848,7 +740,7 @@ Rzymianie doprowadzili jego wykorzystanie do perfekcji i spopularyzowali go na n
   \ilustracjalewa{ilustracje/Kosciol_sw_Idziego_w_Inowlodzu.jpg}{Kościół św.~Idziego w Inowłodzu}
 
   \item \textbf{Nawa poprzeczna} --- transept.
-  \item \textbf{Addycja} --- zasada komponowania budowli poprzez zestawianie ze sobą niezależnych, prostych brył geometrycznych..
+  \item \textbf{Addycja} --- zasada komponowania budowli poprzez zestawianie ze sobą niezależnych, prostych brył geometrycznych.
   \item \textbf{Absydia} (apsyda) --- to półkoliste, półeliptyczne lub wieloboczne pomieszczenia (wnęki) dostawione do głównej bryły budynku i otwarte do jego wnętrza.
   \ilustracjalewa{ilustracje/apsyda.jpg}{Absydium}
   \item \textbf{Kościoły} --- obowiązkowo \textit{kierowane} \textit{(termin: orientowane)} --- prezbiterium na wschód.
@@ -917,12 +809,12 @@ Po śmierci Adama na jego stanowisko przydzielono Sugera. Ten z~kolei, choć pod
 
 I~tu dochodzimy do ciekawego miejsca. Jak zauważył pan profesor, gdyby sytuacja miała miejsce gdzieś na totalnym zadupiu (przepraszam za dosłowność), piękny kościół stałby sam sobie, a~poza okolicznymi wiernymi mało kto by o~nim słyszał. Tak się jednak stało, że było to bardzo ważne miejsce ze względu na groby władców. Po ukończeniu odbudowy odbyło się uroczyste poświęcenie bazyliki, na które zjechali się możni z~całego kraju. Gdy osoby żyjące na co dzień w~realiach stylu romańskiego weszły do świątyni wybudowanej w~stylu gotyckim --- uległy natychmiastowemu zachwytowi. Po imprezie, wracając do swoich miejsc zamieszkania, rozpoczęły stawianie nowych świątyń właśnie w~tym stylu. Tak też przypał przypałem, ale gotyk szerzył się owocnie. I~myślę, że jesteśmy wszyscy zgodni co do tego, że powinien obowiązywać do dziś.
 
-W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzroście świątynii do góry. Pięcie się w górę symbolizowało pięcie się ku Bogu. Tak na palcach, jak na piętach.
+W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzroście świątyni do góry. Pięcie się w górę symbolizowało pięcie się ku Bogu. Tak na palcach, jak na piętach.
 
 
-\newpage 
+\newpage
 \subsection*{Główne elementy budowli gotyckich:}
-    Konstrukcja szkieletowa oraz łuk ostry w konstrukcji i dekoracji.\\
+    Konstrukcja szkieletowa oraz łuk ostry w~konstrukcji i~dekoracji.
     Elementy konstrukcyjne:
 \begin{itemize}
     \item Sklepienie krzyżowo-żebrowe
@@ -946,7 +838,7 @@ W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzro
     \ilustracja[1\textwidth]{ilustracje/rodzaje_pinakli.jpg}{Rodzaje pinakli}
 
     \textbf{Ubogo zdobiony pinakiel nazywamy sterczyną.}
-    
+
 
 \begin{itemize}
   \item Styl gotycki --- styl katedralny \textit{(tak się mówi ze względu na charakterystykę)}
@@ -971,10 +863,10 @@ W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzro
       \item mają wysokie mury, głębokie fosy
       \item zazwyczaj mają regularną budowę
     \end{itemize}
-    zamki kończono zębami --- \textbf{BLANKI / KRENELAŻ}
+    zamki kończono zębami --- \textbf{blanki / krenelaż}
 \end{itemize}
 
-\noindent \textbf{Przykłady}\\
+\noindent \textbf{Przykłady}
 \ilustracjalewa{ilustracje/zamek_w_malborku.jpg}{Zamek w Malborku}
 \ilustracjalewa{ilustracje/krenelaz.jpg}{Blanki / krenelaż}
 \ilustracjalewa{ilustracje/krenelaz-2.png}{Blanki / krenelaż}
@@ -983,17 +875,17 @@ W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzro
 
 \begin{itemize}
   \item Elementami zabudowy mieszczańskiej, które przetrwały były np. ratusze oraz mury obronne i~bramy w~tych murach
-  \item pozostałości murów już prawie nie ma; w~Krakowie --- trochę zostało; mury zostały w większości rozebrane później, gdy wynaleziono cięższą artylerię i okazały się już niepraktyczne --- nie mogły skutecznie bronić miasta, miasta "dusiły się" ze względu na ciągły wzrost ludności, stąd konieczność ekspansji.
+  \item pozostałości murów już prawie nie ma; w~Krakowie --- trochę zostało; mury zostały w większości rozebrane później, gdy wynaleziono cięższą artylerię i okazały się już niepraktyczne --- nie mogły skutecznie bronić miasta, miasta ,,dusiły się'' ze względu na ciągły wzrost ludności, stąd konieczność ekspansji.
   \item bramy do miasta przetrwały ze względu na inną konstrukcję --- zawsze był to priorytetowy cel przy ataku więc miały konstrukcję bardziej budowli niż muru. Miały wartość architektoniczną.
-  \item Barbakan --- element budownictwa obronnego, zazwyczaj w formie okrągłej, wysunięty przed linię murów, połączony z murami szyją (krytym przejściem) --- tylko największe miasta mogły sobie na to pozwolić.\\
+  \item Barbakan --- element budownictwa obronnego, zazwyczaj w formie okrągłej, wysunięty przed linię murów, połączony z murami szyją (krytym przejściem) --- tylko największe miasta mogły sobie na to pozwolić.
   \item Przykłady bram w~murach:
   \ilustracjalewa{ilustracje/brama_krakowska.jpeg}{Brama Krakowska}
   \ilustracjalewa{ilustracje/brama_grodzka.jpg}{Brama Grodzka}
 
-  
+
   \item w~Lublinie murem otoczone było to, co dziś jest starym miastem, otoczone głęboką fosą, fosa została zrównana z ziemią z wykorzystaniem budulca po rozebraniu murów.
   \item mury zostały rozebrane --- od XVI~w. mury przestały pełnić rolę, wprowadzono ciężką artylerię; przeniesiono ogień ponad murami
-  \item XVIII/XIX~w. \textit{[w~zeszycie: XVIII/XXIX~w.]} --- rozbierano mury, mury znikają, burzy się
+  \item XVIII/XIX~w. --- rozbierano mury, mury znikają, burzy się
   \item splantowywali teren --- równanie fos, sadzenie drzew w~Krakowie
   \item \textbf{Ratusze} --- siedziby władz miejskich:
    \ilustracjalewa{ilustracje/ratusz_w_gdansku.jpg}{Ratusz w Gdańsku}
@@ -1088,7 +980,7 @@ W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzro
 \begin{itemize}
   \item \textbf{\textit{homo universalis}}
   \item był również złotnikiem --- tym się zajmował
-  \item \textbf{KOPUŁA:} ożebrowana, ostrołukowa w~przekroju
+  \item \textbf{Kopuła:} ożebrowana, ostrołukowa w~przekroju
   \item kopuła jest kopułą --- stosowana przez antyk, ale nie [?~ma / była] w~gotyku
   \item kopuła bazyliki św.~Piotra w~Watykanie
   \item \textbf{Tempietto} --- świątynka św.~Piotra
@@ -1105,7 +997,7 @@ W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzro
 \subsection*{Plan centralny i~status artysty}
 
 \begin{itemize}
-  \item \textbf{PLAN CENTRALNY} --- [?~powiew/pomysł\ldots{} budowle]
+  \item \textbf{Plan centralny} --- [?~powiew/pomysł\ldots{} budowle]
   \item średniowiecze --- nie znamy autorów, nie przejmowali się swoimi dziełami
   \item [?~sława --- renesansowa religijna / źródła wiedzy nie znamy]
   \item w~gotyku budowano masę kościołów, więc w~renesansie głównie wnętrza --- nowe kasetonowe złoto [?~nowoczesnych\ldots]
@@ -1139,716 +1031,7 @@ W gotyku ważna jest konstrukcja szkieletowa, która stanowiła o wizualnym wzro
 \end{center}
 
 \begin{itemize}
-  \item \textbf{BONIOWANIE} --- akcentowanie krawędzi; opracowanie lica kamienia --- rustykowanie
-  \item \textbf{Palazzo dei [?~Diamanti / Donati]} --- \textbf{RUSTYKA}
+  \item \textbf{Boniowanie} --- akcentowanie krawędzi; opracowanie lica kamienia --- rustykowanie
+  \item \textbf{Palazzo dei [?~Diamanti / Donati]} --- \textbf{Rustyka}
   \item renesans zaczyna tynkować elewacje; otynkowane elewacje
 \end{itemize}
-
-
-\newpage
-\part[Technologia malarstwa]{Technologia malarstwa \\ \large \textit{na podstawie wykładu dr Mikołaja Kowalskiego }}
-
-\subsection*{Literatura}
-\begin{itemize}
-  \item \textbf{Max Doerner}, \textit{,,Materiały malarskie i~zastosowanie''}
-  \item \textbf{Bohuslav Slánský}, \textit{,,Technika malarska''}
-  \item \textit{,,Farby i~spoiwa malarskie''}~?
-  \item \textbf{Władysław Ślesiński}, \textit{,,Techniki malarskie''}
-\end{itemize}
-
-\subsection*{Płótno --- najpopularniejsze obecnie podobrazie}
-\begin{itemize}
-  \item od XV~w. rozpinane na krosnach
-  \item dlaczego najczęściej?
-    \begin{itemize}
-      \item obecnie dominują większe formaty
-      \item zalety: może być duże, lekkie, przy tym stabilność porównywalna do drewna
-      \item można je rolować
-    \end{itemize}
-  \item wady:
-    \begin{itemize}
-      \item podatne na UV (degraduje się ze światłem)
-      \item podatne na mikroorganizmy (np.~pleśnie, owady)
-      \item podatne na zniszczenia mechaniczne
-    \end{itemize}
-\end{itemize}
-
-\paragraph{Rodzaje włókien:}
-\begin{itemize}
-  \item \textbf{Len} \textit{(najlepszy)} --- bardziej wytrzymały i~odporny na mikroorganizmy i~pleśnie niż bawełna
-  \item 2.~najczęściej wykorzystywany --- \textbf{bawełna} (podatna na odkształcenia)
-  \item inne materiały też są, ale rzadko: płótna jutowe, konopne, wełna, jedwab, syntetyczne płótna, ale w~rzeczywistości nie stosuje się tego tak bardzo;
-\end{itemize}
-
-\paragraph{Idealne płótno:}
-\begin{itemize}
-  \item splot płócienny ($50:50$) --- każda nitka się ze sobą krzyżuje \textit{(można też inne sploty)}
-  \item wytrzymałość wątków i~osnowy --- taka sama, bo jeśli jest inna, płótno będzie pracować różnie w~płaszczyznach, a~to może powodować pęknięcia np.~gruntu
-  \item \textbf{pakuły} --- odpad przy wyczesywaniu lnu; tworzą się krótkie nitki = pakuły
-  \item długość maks. jednego włókna to $1{,}5$~m
-  \item skręcenie rzutuje na reakcję na wodę --- woda powoduje pęcznienie lnu (nitka zwiększa objętość, materiał się kurczy)
-  \item gramatura: powinna być dostosowana do wielkości blejtramu (najczęściej ok. $300g/m^2$)
-  \item płótno powinno być gęste
-  \item płótno typu sito --- charakterystyczne malutkie spękania
-  \item wydatność splotu --- gładkie dobre
-\end{itemize}
-
-\subsection*{Przygotowanie płótna}
-\begin{itemize}
-  \item \textbf{dekatyzacja} --- płótno poddaje się działaniu wody (najczęściej gorącej)
-    \begin{itemize}
-      \item zalety: stabilność wymiarowa, wypłukiwanie apretury z~płótna (nakrochmalowanie --- prasowanie mocne)
-    \end{itemize}
-  \item \textbf{apretura} --- żeby płótno błyszczało, było sztywniejsze, nie pyliło się $\rightarrow$ kiedyś oleje / kleje zwierzęce
-\end{itemize}
-
-\subsection*{Naciąganie płótna i~krosno}
-\begin{itemize}
-  \item na krzyż, zaczynamy od środka boków $\rightarrow$ do rogów
-  \item geometria i~równomierne napięcie w~całym obszarze płótna
-  \item wątek i~osnowa muszą być równoległe do ramy płótna
-  \item nierównomierne napięcie: pęknięcie, ale też zwichrowanie płótna
-  \item prawidłowe krosno powinno mieć kąty proste
-  \item krosno musi mieć możliwość rozklinowania (płótno $\rightarrow$ wilgotność $\rightarrow$ zmiana naprężenia $\rightarrow$ klinem naciągasz)
-  \item drewno musi być mocno wysezonowane / wysuszone
-  \item istnieją krosna \textbf{aluminiowe} z~naprężeniem automatycznym
-  \item wbijanie zszywek --- lepiej wbijać pod kątem do krawędzi, żeby nie rozszczepiło krosna
-  \item powyżej metra --- obowiązkowo poprzeczki
-\end{itemize}
-
-\subsection*{Napięcie płótna i~klej (Bogumiła Rouba)}
-\begin{itemize}
-  \item napięcie płótna: nie może być luźne, bo przy gruntowaniu płótno będzie jeszcze bardziej zwisać (wszystkie grunty od razu popękają)
-  \item nie może być przesadnie mocno napięte, bo napięcie może spowodować pęknięcie płótna
-\end{itemize}
-
-\paragraph{Bogumiła Rouba --- fazy naprężenia płótna:}
-\begin{itemize}
-  \item $\rightarrow$ przeklejenie płótna --- klejami kostnymi, zwierzęcymi, skórnymi
-  \item klej króliczy bardziej elastyczny niż kostny
-\end{itemize}
-
-\paragraph{Funkcje kleju:}
-\begin{itemize}
-  \item ściąga płótno do finalnego pożądanego napięcia
-  \item warstwa izolacyjna między płótnem a~olejem (olej niszczy płótno)
-  \item zatyka dziurki, pozwala nałożyć grunt w~sposób gładki, zakotwicza się w~płótnie
-  \item dobrze wiąże warstwy gruntu
-  \item prawidłowo nałożony klej powinien zalewać dziurki, ale \textit{cnie [$\rightarrow$ nie]} przejść na drugą stronę
-  \item klej jest komplementarny do działania płótna
-  \item nie powinien klej tworzyć dużej warstwy, bo klej też jest kruchy
-\end{itemize}
-
-\subsection*{Klej: przygotowanie}
-\begin{itemize}
-  \item klej kostny i~króliczy $\rightarrow$ dostarczany w~postaci wysuszonej
-  \item najpierw namacza się go w~wodzie zimnej, należy od razu zamieszać; najlepiej klej namaczać na noc
-  \item rozpuszczamy w~łaźni wodnej
-  \item \textbf{nie można podgrzać go powyżej $70^\circ$}, bo zacznie się rozkładać (będzie tracić na sile)
-  \item siła kleju musi być dobrana
-  \item \textbf{najlepiej 7\% kleju na len}
-  \item \textbf{7~g na 100~ml kleju $\rightarrow$ 93~ml wody}
-  \item bawełna --- 7\% lub odrobinę rzadszy
-  \item różne partie mogą mieć różną możliwość \textit{(siłę)} ściągającą
-  \item przy większych płótnach można trochę zwiększyć~\%
-  \item zazwyczaj 2~warstwy kleju
-\end{itemize}
-
-\subsection*{Przeklejenia / Fazy rozciągnięcia płótna}
-\noindent\textit{(Nie suszy się suszarkami, bo może wyschnąć nierównomiernie.)}
-\begin{itemize}
-  \item żeby przekleić 2.~raz, najlepiej przekleić] po 1~dniu, żeby dobrze wyschło
-  \item duży skurcz --- nie prane
-\end{itemize}
-
-\begin{enumerate}
-  \item \textbf{Faza pierwsza} --- dostarczenie wody do płótna
-    \begin{itemize}
-      \item woda wnika do płótna, nitki pęcznieją, płótno się kurczy i~następuje skurczenie; klej jeszcze nie działa
-    \end{itemize}
-  \item \textbf{Faza 2} --- woda zaczyna wyparowywać
-    \begin{itemize}
-      \item płótno jest nawet mniej naprężone niż w~Fazie 0-wej
-      \item woda spenetrowała splot, teraz rozluźnia się, płótno zwisa i~jest luźne
-      \item klej nie działa --- bo wilgotne
-    \end{itemize}
-  \item \textbf{Faza trzecia} --- wyschło
-    \begin{itemize}
-      \item naprężone --- rozsmarowany klej działa ściągająco ($\rightarrow$ bardziej ściągnięte niż w~Fazie~0)
-    \end{itemize}
-\end{enumerate}
-
-\noindent\textit{(One będą się zawsze pojawiać, gdy pojawi się woda.)}
-
-\newpage
-\subsection*{Deski}
-\textbf{Jan Hopliński}, \textit{Technologia malarska i techniki malarskie}
-
-\begin{itemize}
-  \item \textbf{Skład drewna:} celuloza --- 50\%, hemiceluloza --- 25\%, lignina --- 25\%
-  \item zawartość wody w~świeżym drewnie to średnio \textbf{70\%} (większość wody jest niezwiązana i~znajduje się w~komórkach przewodzących; około \textbf{30\%} wody jest mocno związane we włóknach i~ścianach komórkowych)
-  \item zawartość wody w~suszonym i~ustabilizowanym drewnie: \textbf{od 5\% do 20\%}
-  \item drewno iglaste powinno być składowane \textbf{1--2~lata}, drewno liściaste \textbf{3--4~lata}
-  \item $+$ płyta wiórowa, sklejka --- one są albo z~cienkiego drewna zlepione, albo z~rozdrobnionego drewna
-  \item klej: bardzo ważne, czym drewno jest sklejane
-  \item lepsze niż deski lite, bo w~pniu więcej niedoskonałości
-  \item przeklejone, zaimpregnowane drewno --- lepiej
-  \item \textbf{Dobre:}
-    \begin{itemize}
-      \item \textbf{sklejka} --- warstwy idą na krzyż, pomaga to, żeby warstwy się nie pękały \textit{(ew. nie paczyły)}
-      \item \textbf{płyty stolarskie} --- słoje deseczek na przemian, oklejone cienkim fornirem
-    \end{itemize}
-  \item testowanie drewnianych wyrobów pod wpływem wysuszenia
-  \begin{itemize}
-  \item deski mahoniowe są ok
-  \item płyty wiórowe i~pilśniowe są bardzo chłonne
-  \item pilśniowe narażone na zanieczyszczenia, na uszkodzenie wodą, łamaniem; bardzo ciężkie
-  \item $\rightarrow$ \textbf{Drewno:} drogie, ciężkie; ważne: czy jest dobrze wysuszone
-  \item \textbf{najlepsze deski wycinane promieniowo}
-  \end{itemize}
-\end{itemize}
-
-\begin{center}
-\begin{tikzpicture}[scale=0.85]
-  % Słoje pnia
-  \draw (0,0) circle (0.35);
-  \draw (0,0) circle (0.7);
-  \draw (0,0) circle (1.05);
-  \draw (0,0) circle (1.4);
-  \draw (0,0) circle (1.75);
-  \fill (0,0) circle (0.04);
-
-  % Deska styczna (pozioma, u góry)
-  \draw[thick] (-1.05,0.95) rectangle (1.05,1.32);
-  \draw[<-] (1.05,1.14) -- (2.3,1.14)
-    node[right, align=left, font=\small] {dużo gorsze, ale ekonomiczne,\\wygina się w~łuk};
-
-  % Deska promieniowa (czerwona, od środka)
-  \draw[thick, red] (0,-0.16) rectangle (1.65,0.16);
-  \draw[<-, red] (1.65,0) -- (2.3,-0.5)
-    node[right, align=left, font=\small, text=black] {deska promieniowa\\(najlepsza)};
-\end{tikzpicture}
-\end{center}
-
-\begin{itemize}
-  \item zmiany wilgotności najgroźniejsze --- część wody w~kapilarach, część w~strukturze
-  \item \textbf{Szpongi} --- stosuje się w~przypadku desek klejonych i~są włożone na jaskółczy ogon; powinny być luźne, bo drewno się rozszerza
-\end{itemize}
-\subsection*{Praca drewna i~klejenie deski}
-
-\noindent\textit{(Drewno pracuje przy zmianach wilgotności.)}
-\begin{itemize}
-  \item Drewno najbardziej pracuje od środka pnia na zewnątrz.
-  \item \textbf{Paczenie} --- jedna strona deski spuchnie, całość zniekształcona.
-  \item Warto obydwie strony deski pokryć warstwą izolującą od wilgoci.
-  \item Cienką sklejkę 3-warstwową przykleić do krosna.
-\end{itemize}
-
-\paragraph{Klejenie deski \textit{(,,Traktat o~malarstwie Cenniniego'')}:}
-\begin{itemize}
-  \item \textbf{!} Przeklejać suchą deskę klejem kostnym / glutynowym.
-  \item Rozrobić gorący klej 11\%
-  \item Rozprowadzić na desce klej w~temp. 50--60$^\circ$.
-  \item Nasączyć deskę tym klejem i~pozostawić do wyschnięcia.
-  \item Najlepiej, żeby się wentylowała \textit{[rysunek deski opartej skośnie o~ścianę]}.
-  \item Należy nakleić płótno --- na klej na tyle, żeby grunt się w~nie wlewał; do kleju dodać nieco wody.
-\end{itemize}
-
-\subsection*{Nakładanie płótna na deskę i~gruntowanie}
-\noindent\textit{(Dopisek z~prawej: ,,na deskach, płytach --- może dać fakturę płótna''.)}
-\begin{itemize}
-  \item Płótno w~kleju, lekko odciskamy, mocno przyciskamy do deski.
-  \item Nakładamy grunty --- unikać zamknięcia bąbelków.
-  \item Pierwszą warstwę tapując szczeciniakiem.
-  \item Przed przyklejeniem płótna można porysować deskę (lepiej się trzyma).
-  \item Wiele warstw rozprowadzającego się gruntu; 2~mm.
-\end{itemize}
-
-\newpage
-\subsection*{Przepisy na grunty malarskie}
-\noindent\textit{(Pytanie: jak mieszać, jak postępować, żeby się grunt nie zważył)}\\
-
-\paragraph{Grunt chudy --- glutynowy (z~kleju króliczego / pergaminowego):}
-\begin{itemize}
-  \item Podobne do pobiałki, inne stężenie kleju.
-  \item \textbf{!} Bardzo istotne, żeby zasypać sporo, po czym ciepły, podgrzany klej zostawić na długo, żeby osiadło i~żeby napęczniało --- nawet na całą noc.
-  \item Papierem ściernym doszlifować albo kawałek maczać w~wodzie i~wyschnięty grunt rozcierać korkiem.
-  \item Na takim podłożu: spoiwem / szelakiem / werniksem, żeby nie było takie chłonne.
-\end{itemize}
-
-\subsection*{Grunty: klasyfikacja i~składniki}
-\begin{itemize}
-  \item \textbf{grunt chudy} = kredowy --- chłonny
-  \item \textbf{grunt półtłusty} --- półchłonny
-  \item \textbf{grunt tłusty} --- niechłonny
-  \item \textbf{grunt akrylowy} --- bardzo niechłonny (a~nie ma tłuszczu)
-\end{itemize}
-
-\paragraph{Grunt składa się ze spoiwa:}
-\begin{itemize}
-  \item \textbf{wodne} (np.~klej glutynowy, rozrobione w~wodzie spoiwo akrylowe, klajster z~mąki, kazeina)
-  \item \textbf{olej schnący}
-  \item \textbf{mieszane} (grunt temperowy --- zemulgowana faza olejna w~wodnej)
-\end{itemize}
-
-\paragraph{Pozostałe składniki:}
-\begin{itemize}
-  \item \textbf{wypełniacz:} kreda, gips, mączka marmurowa
-  \item \textbf{pigment:} biel tytanowa lub cynkowa \textit{(inne kolory też)}; biel ołowiana --- dobra do olejnych, przyspiesza schnięcie
-  \item \textbf{kreda (węglan wapnia):}
-    \begin{itemize}
-      \item \textbf{pozłotnicza} (najczystsza, najbielsza) --- mniej elastyczna
-      \item \textbf{kreda szampańska} --- bardziej szarawa
-      \item \textbf{kreda bolońska} --- dobrej jakości, elastyczne grunty
-    \end{itemize}
-  \item \textbf{wypełnienie:} gips (mielony) pławiony $\rightarrow$ pozbawiony zestalenia się
-\end{itemize}
-
-\paragraph{Biele:}
-\begin{itemize}
-  \item \textbf{biel cynkowa} --- trochę szybciej farbę / grunt olejny wiąże w~porównaniu z~tytanową; jest higroskopijna i~łatwo się zbryla; ma niewielkie \textit{[właściwości]} antyseptyczne (dobre do gruntu jajkowego, ale i~ten dobrze z~konserwantem)
-  \item \textbf{biel tytanowa} --- grunty bardziej elastyczne i~bielsze; o~wiele bardziej kryjąca
-  \item \textbf{biel ołowiana} --- pomijana, obecnie się nie stosuje; znacznie przyspiesza schnięcie oleju
-\end{itemize}
-
-\paragraph{Spoiwa (ciąg dalszy):}
-\begin{itemize}
-  \item \textbf{spoiwa olejne:} olej lniany \textit{olej schnący}
-  \item \textbf{spoiwa akrylowe:} polioctan winylu (dosyć kruche)
-  \item \textbf{spoiwa kazeinowe:} ,,chudy twaróg'' $\rightarrow$ nierozp. w~wodzie, musi mieć zasadowy odczyn ($+$ amoniak / wapno gaszone)
-  \item \textbf{klajster} --- skrobiowe --- pomijane, bo chłonne
-\end{itemize}
-
-\paragraph{Dodatki (konserwanty, sykatywy, plastyfikatory, emulgatory):}
-\begin{itemize}
-  \item \textbf{konserwanty:}
-    \begin{itemize}
-      \item tymol (organiczne --- mumifikuje)
-      \item fenol
-      \item olejki (np.~lawendowy, goździkowy), ale słabsze właściwości
-    \end{itemize}
-  \item \textbf{sykatywy} --- do gruntów olejnych; zazw. sole metali działające jak katalizator; nie należy dodawać aż tak dużo, bo powierzchnia może pękać
-  \item \textbf{plastyfikatory} --- żeby uplastycznić, żeby nie pękało \textit{(zapewniają większą wilgotność, więc mniejsze pękanie)}
-    \begin{itemize}
-      \item np.~miód --- raczej nie jest to potrzebne, bo te związki mogą spowodować pleśnienie
-      \item gliceryna --- dobry plastyfikator, bo wysoce higroskopijna, ale może spowodować, że za dużo tej wilgoci
-      \item zbyt dużo gliceryny może powodować słabą przyczepność farby
-      \item żółtko jaja kurzego --- zawiera tłuszcze zwierzęce, które nie schną
-    \end{itemize}
-  \item \textbf{emulgatory} \textit{(w~przypadku gruntów półtłustych / tłustych; obniżają napięcie powierzchniowe)}:
-    \begin{itemize}
-      \item białko jaja kurzego
-      \item odrobina alkoholu, wapno, mydło
-    \end{itemize}
-\end{itemize}
-
-\subsection*{Przygotowywanie gruntów}
-
-\paragraph{Grunty glutynowe:}
-\begin{itemize}
-  \item trzeba nakładać je podgrzane, ale nie przegrzane
-  \item rozrabiać i~podgrzewać; po rozrobieniu, dodaniu kredy i~pigmentu warto poczekać, żeby się namoczyło
-  \item nakładać cienko, bo bardzo łatwo pękają na płótnie
-  \item są chłonne, nie ciemnieją (olejne mają tendencję do żółknięcia)
-  \item technika malowania: ślad bardzo szybko \textit{nie ucieka [? może: się ustala]}
-\end{itemize}
-
-\paragraph{Grunty półtłuste i~tłuste:}
-\begin{itemize}
-  \item grunt jajeczny --- za dużo białka: będzie odpadać i~będzie kruchy
-  \item należy dodawać składniki po kolei: najpierw faza wodna i~roztrzepać, i~dopiero potem \textbf{powoli} dodawać olej
-  \item fazę wodną roztworzyć tak, żeby była gęsta
-  \item lepiej najpierw gęstą i~bardziej \textit{nasyconą [?]} kredą i~bielą, poczekać, aż przestygnie lekko, i~dopiero wtedy dodawać olej
-  \item \textbf{olejne:} nie dosypywać kredy i~bieli po dodaniu oleju
-  \item przy rozrzedzaniu gr. tł. i~półtł. warto dodawać klej w~postaci lekko zżelowanej (jak przy klejeniu płótna)
-  \item grunty tłuste warto podgrzać przed nakładaniem, ale nie aż tyle, że będzie rzadkie --- lekko ogrzać
-  \item \textbf{tłuste --- sposób nakładania:} rzadkim pędzlem, można dodać kleju, terpentyny; lepiej w~kilku cieńszych warstwach
-  \item gruntów na podłożu elastycznym nie nakładać zbyt grubo (albo szpachelką w~konsystencji pasty) $\rightarrow$ dobry pędzel
-\end{itemize}
-
-
-\subsection*{Przepisy na grunty malarskie}
-
-\subsubsection*{Grunty chude}
-\begin{itemize}
-  \item \textbf{Pobiałka}
-    \begin{itemize}
-      \item woda klejowa 7\%
-      \item kreda + biel $3:1$
-    \end{itemize}
-  \item \textbf{Grunt żelatynowy}
-    \begin{itemize}
-      \item 50~g żelatyny, 1~l wody
-      \item 25~g gliceryny
-      \item kreda + biel $3:1$
-    \end{itemize}
-\end{itemize}
-
-\subsubsection*{Grunty półtłuste}
-\begin{itemize}
-  \item \textbf{Grunt półtłusty (podstawowy)}
-    \begin{itemize}
-      \item 1~cz. wody klejowej 7\%
-      \item $0{,}33$~cz. oleju lnianego
-      \item kreda + biel $2:1$
-    \end{itemize}
-  \item \textbf{Grunt jajeczny}
-    \begin{itemize}
-      \item 1~całe jajko
-      \item pół skorupki oleju lnianego \textit{(zapis: ,,oleju l.'')}
-      \item kreda + biel $2:1$
-      \item tymol
-    \end{itemize}
-\end{itemize}
-
-\subsubsection*{Grunty tłuste}
-\begin{itemize}
-  \item \textbf{Wariant 1}
-    \begin{itemize}
-      \item 1~cz. wody klejowej 7\%
-      \item 1~cz. oleju lnianego
-      \item kreda + biel $1:1$
-    \end{itemize}
-  \item \textbf{Wariant 2 (z~terpentyną wenecką)}
-    \begin{itemize}
-      \item 1~cz. wody klejowej 7\%
-      \item 1~cz. oleju
-      \item $\frac{1}{10}$~cz. terpentyny weneckiej
-      \item 4--6~kropli gliceryny
-      \item kreda + biel $1:1$
-    \end{itemize}
-\end{itemize}
-
-\newpage
-\part[Podstawy percepcji wizualnej]{Podstawy percepcji wizualnej \\ \large \textit{na podstawie wykładu prof. Marka Mazanowskiego}}
-
-\subsection*{Zmysły i~światło}
-
-\begin{tabular}{p{0.42\textwidth} p{0.52\textwidth}}
-\textbf{Zmysły Arystotelesa} \textit{(procenty inf.):} & \textbf{Zmysły przez niego nieuwzględnione:} \\
-\begin{itemize}
-  \item wzrok --- 83\%
-  \item słuch --- 11\%
-  \item dotyk --- $1{,}5\%$
-  \item smak --- 1\%
-  \item węch --- $3{,}5\%$
-\end{itemize}
-&
-\begin{itemize}
-  \item propriocepcja \textit{(wiedza o~położeniu elementów ciała względem siebie)}
-  \item równowaga, temperatura, nocycepcja
-  \item głodu, pragnienia, upływu czasu, intuicja
-\end{itemize}
-\end{tabular}
-
-\begin{center}
-\fbox{\parbox{0.8\textwidth}{\centering\textbf{Do widzenia potrzebne jest światło} (ogień, słońce, żarówki).}}
-\end{center}
-
-\paragraph{Światło --- fale elektromagnetyczne:}
-\begin{center}
-\begin{tikzpicture}[scale=0.9]
-  \draw[thick] (-4,0) -- (4,0);
-  \draw[thick] (-1.8,-0.25) -- (-1.8,0.25);
-  \draw[thick] (1.8,-0.25) -- (1.8,0.25);
-  \node[above] at (-2.9,0.05) {UV};
-  \node[below, font=\footnotesize] at (-2.9,-0.05) {ultrafiolet};
-  \node[above, align=center] at (0,0.05) {światło\\widzialne};
-  \node[below, font=\footnotesize] at (0,-0.05) {$\approx 400\text{--}700$~nm};
-  \node[above] at (2.9,0.05) {IR};
-  \node[below, font=\footnotesize] at (2.9,-0.05) {podczerwień};
-\end{tikzpicture}
-\end{center}
-
-\begin{itemize}
-  \item $(380\text{--}426$~nm$)$ --- fiolet \textit{(zapis: ,,ult fiolet'')}
-  \item $(436\text{--}495$~nm$)$ --- niebieski
-  \item $(495\text{--}566$~nm$)$ --- zielony
-  \item $(566\text{--}589$~nm$)$ --- żółty
-  \item $(589\text{--}627$~nm$)$ --- pomarańczowy
-  \item $(627\text{--}780$~nm$)$ --- czerwony
-\end{itemize}
-
-\subsection*{Dwoista natura światła i~długość fali}
-Światło jest falą elektromagnetyczną, ale ma dwoistą budowę, także \textbf{korpuskularną}. To znaczy, że zbudowane jest równocześnie z~cząstek --- fotonów. Foton to najmniejsza porcja energii świetlnej. (O~doskonałości ludzkiego oka świadczy, że jest ono w~stanie zarejestrować pojedynczy foton).
-
-\begin{itemize}
-  \item Każdą falę charakteryzuje \textbf{długość fali}.
-  \item Promieniowanie optyczne zawiera się w~przedziale od 100~nm do 1~mm.
-  \item Światło widzialne (promieniowanie widzialne) zawiera się w~tym przedziale, a~dokładnie od 380 do 780~nm.
-  \item 1~nanometr to jedna miliardowa część metra.
-  \item Każdej barwie widmowej odpowiada inna długość fali i~w~pewnym sensie na odwrót --- znając długość fali, będziemy wiedzieli, jakiej barwy to będzie światło.
-\end{itemize}
-
-\subsection*{Prędkość światła}
-Około $300\,000$~km/s:
-\begin{itemize}
-  \item w~próżni: $299\,792\,458$~m/s 
-  \item w~wodzie: $244\,000\,000$~m/s \textit{(dokładnie ok.~$225\,000\,000$~m/s)}
-  \item w~szkle: $199\,861\,666$~m/s
-\end{itemize}
-
-\begin{itemize}
-  \item Dla porównania, prędkość dźwięku: $340{,}3$~m/s ($1225$~km/h).
-  \item Światło od Słońca do Ziemi: $8{,}5$~min.
-  \item Od Księżyca do Ziemi: $1{,}28$~s.
-  \item Gdyby Ziemię owinąć światłowodem, to w~ciągu jednej sekundy światło obiegłoby Ziemię 5~razy:
-  \[
-    200\,000\text{ km/s} \times 1 = 200\,000\text{ km}, \qquad
-    200\,000\text{ km} : 40\,000 = 5.
-  \]
-\end{itemize}
-
-\subsection*{Źródła światła (Wolfram vs LED)}
-\begin{center}
-\begin{tabular}{c|c|c}
-  \textbf{WOLFRAM (waty)} & \textbf{LED (waty)} & \textbf{Strumień świetlny (LUMEN)} \\
-  \hline
-  25  & 3      & 220~lm \\
-  40  & 4--6   & 415~lm \\
-  60  & 6--8   & 710~lm \\
-  75  & 10     & 935~lm \\
-  100 & 11--15 & 1360~lm \\
-  150 & 15--25 & 2160~lm \\
-  200 & 30     & 3040~lm \\
-  500 & 45     & 8300~lm \\
-\end{tabular}
-\end{center}
-
-\subsection*{Budowa oka}
-\begin{center}
-\begin{tikzpicture}[scale=0.78]
-  % Ciało szkliste
-  \fill[gray!18] (0,0) circle (1.55);
-  % Twardówka
-  \draw[thick] (0,0) circle (1.7);
-  % Naczyniówka
-  \draw[thick, violet] (0,0) circle (1.55);
-  % Siatkówka
-  \draw[line width=2pt, yellow!85!orange] (-125:1.45) arc (-125:125:1.45);
-  % Nerw wzrokowy
-  \fill[yellow!75!orange] (1.3,-0.45) -- (2.5,-0.7) -- (2.5,-0.25) -- (1.3,-0.15) -- cycle;
-  \draw[thick] (1.55,-0.45) -- (2.5,-0.7);
-  \draw[thick] (1.55,-0.18) -- (2.5,-0.25);
-  % Tarcza nerwu wzrokowego / plamka ślepa
-  \draw[thick, violet] (1.43,-0.32) ellipse (0.09 and 0.16);
-  % Rogówka
-  \fill[cyan!10] (-1.45,0.68) .. controls (-2.15,0.35) and (-2.15,-0.35) .. (-1.45,-0.68)
-    arc (-155:-205:1.6);
-  \draw[thick, teal] (-1.45,0.68) .. controls (-2.15,0.35) and (-2.15,-0.35) .. (-1.45,-0.68);
-  % Tęczówka
-  \draw[line width=2.2pt, purple!70] (-1.38,0.68) -- (-1.35,0.22);
-  \draw[line width=2.2pt, purple!70] (-1.38,-0.68) -- (-1.35,-0.22);
-  % Ciało rzęskowe
-  \draw[line width=2pt, green!50!black] (-1.3,0.92) -- (-1.2,0.52);
-  \draw[line width=2pt, green!50!black] (-1.3,-0.92) -- (-1.2,-0.52);
-  % Soczewka
-  \fill[orange!80] (-1.05,0) ellipse (0.18 and 0.44);
-  \draw[thick, orange!60!black] (-1.05,0) ellipse (0.18 and 0.44);
-  \node[align=center, font=\footnotesize] at (0.15,0) {ciało\\szkliste};
-
-  % Etykiety lewa strona
-  \draw[thin] (-1.28,0.75) -- (-2.3,1.35) node[left, font=\footnotesize] {ciało rzęskowe};
-  \draw[thin] (-1.36,0.45) -- (-2.4,0.75) node[left, font=\footnotesize] {tęczówka};
-  \draw[thin] (-1.15,0.05) -- (-2.4,0.05) node[left, font=\footnotesize] {soczewka};
-  \draw[thin] (-1.92,-0.25) -- (-2.4,-0.55) node[left, font=\footnotesize] {rogówka};
-  \draw[thin] (-1.65,-0.45) -- (-2.3,-1.25) node[left, font=\footnotesize] {ciecz wodnista};
-
-  % Etykiety prawa strona
-  \draw[thin] (1.15,1.25) -- (2.3,1.45) node[right, font=\footnotesize] {twardówka};
-  \draw[thin] (1.35,0.65) -- (2.3,0.85) node[right, font=\footnotesize] {siatkówka};
-  \draw[thin] (1.45,0.05) -- (2.3,0.2) node[right, font=\footnotesize] {plamka żółta};
-  \draw[thin] (2.25,-0.48) -- (2.7,-0.48) node[right, font=\footnotesize] {nerw wzrokowy};
-  \draw[thin] (1.48,-0.42) -- (2.3,-1.25) node[right, align=left, font=\footnotesize] {tarcza nerwu wzrokowego\\/ plamka ślepa};
-
-  % Dół
-  \draw[thin] (0,-1.55) -- (0,-2.05) node[below, font=\footnotesize] {naczyniówka};
-\end{tikzpicture}
-\end{center}
-
-\subsection*{Absorpcja czopków i~pręcików}
-\begin{center}
-\begin{tikzpicture}[xscale=1.55, yscale=0.025, >=stealth]
-  \draw[->] (3.8,0) -- (7.4,0) node[right, font=\footnotesize] {Długość fali (nm)};
-  \draw[->] (3.8,0) -- (3.8,118);
-
-  \foreach \y in {0,50,100} {
-    \draw (3.73,\y) -- (3.87,\y) node[left=2pt, font=\scriptsize] {\y};
-  }
-  \node[left=18pt, rotate=90, anchor=south, font=\footnotesize] at (3.8,55) {absorpcja normalizowana};
-
-  \foreach \x/\lbl in {4/400, 5/500, 6/600, 7/700} {
-    \draw (\x,-3) -- (\x,3);
-    \node[below=2pt, font=\scriptsize] at (\x,0) {\lbl};
-  }
-  \node[below=14pt, font=\tiny] at (4.05,0) {fiolet.};
-  \node[below=22pt, font=\tiny] at (4.5,0) {nieb.};
-  \node[below=14pt, font=\tiny] at (4.9,0) {błęk.};
-  \node[below=22pt, font=\tiny] at (5.3,0) {ziel.};
-  \node[below=14pt, font=\tiny] at (5.8,0) {żółty};
-  \node[below=22pt, font=\tiny] at (6.6,0) {czerwony};
-
-  \draw[dashed, gray] (4.2,0) -- (4.2,108) node[above, font=\scriptsize, text=black] {420};
-  \draw[dashed, gray] (4.98,0) -- (4.98,108) node[above, font=\scriptsize, text=black] {498};
-
-  % K (krótkofalowe)
-  \draw[thick, teal] plot[smooth] coordinates {(3.85,48) (4.05,88) (4.2,100) (4.4,86) (4.65,42) (4.9,10) (5.1,0)};
-  \node[above right, font=\scriptsize, text=teal] at (4.65,20) {K};
-
-  % Pr (pręciki)
-  \draw[thick, dashed] plot[smooth] coordinates {(4.0,15) (4.3,35) (4.65,75) (4.98,100) (5.25,70) (5.55,20) (5.8,0)};
-  \node[above, font=\scriptsize] at (5.22,68) {Pr};
-
-  % Ś (średniofalowe)
-  \draw[thick, green!55!black] plot[smooth] coordinates {(4.2,12) (4.6,28) (5.0,62) (5.35,100) (5.7,72) (6.0,18) (6.25,0)};
-  \node[right, font=\scriptsize, text=green!55!black] at (5.72,46) {Ś};
-
-  % D (długofalowe)
-  \draw[thick, violet] plot[smooth] coordinates {(4.3,12) (4.8,24) (5.25,62) (5.64,100) (6.05,74) (6.45,18) (6.8,0)};
-  \node[right, font=\scriptsize, text=violet] at (6.28,38) {D};
-\end{tikzpicture}
-\end{center}
-
-\subsection*{Kolory}
-\begin{itemize}
-  \item \textbf{kolory achromatyczne} --- wszystkie odcienie szarości
-  \item \textbf{kolory chromatyczne} --- wywodzą się z~mieszania się ze sobą kolorów tęczy
-  \item \textbf{kolory podstawowe} --- minimalny zestaw barw, których nie da się osiągnąć przez mieszanie innych kolorów (CMYK --- cyan, yellow, magenta; RGB --- red, green, blue)
-\end{itemize}
-
-\begin{center}
-\begin{tabular}{p{0.46\textwidth}|p{0.46\textwidth}}
-  \textbf{Addytywne --- \textit{[CMY]:}} & \textbf{Substraktywne:} \\
-  \textbf{podst.:} magenta, cyan, żółty & \textbf{podst.:} żółty, czerwony, niebieski \\
-  \textbf{pochodne:} zielony, czerwony, błękit & \textbf{pochodne:} pomarańcz, fiolet, zielony \\
-\end{tabular}
-\end{center}
-
-\medskip
-\noindent Jeżeli płaszczyzna pochłania wszystkie kolory, będzie czarna.
-
-\subsection*{Temperatura barwowa i~fotografia otworkowa}
-
-\noindent 3~rodzaje elementów świecących w~telewizorze --- trudno jest uzyskać czerń.
-
-\begin{center}
-\begin{tabular}{l r}
-  \textbf{Źródło światła / warunki} & \textbf{Temp.} \\
-  \hline
-  świeczka & 2000~K \\
-  żarówka & 2300~K \\
-  wschód / zachód słońca & $\approx 3000$~K \\
-  lampy studyjne & 3200~K \\
-  barwa biała & 4000~K \\
-  dzienna biała & 5000~K \\
-  barwa dzienna chłodna & 6500~K \\
-  barwa czystego niebieskiego nieba & 9000--15\,000~K \\
-  cień przy słonecznym niebie & 10\,000~K \\
-\end{tabular}
-\end{center}
-
-\paragraph{Fotografia niszowa:}
-\begin{itemize}
-  \item fotografia otworkowa
-  \item \textit{pinhole camera}
-\end{itemize}
-
-\noindent 3~rodzaje czopków --- widzące barwy niebieskie, zielone i~czerwone.
-
-\newpage
-\part[Fotografia]{Fotografia \\ \large \textit{na podstawie wykładu dr Danuty Kuciak}}
-
-
-\noindent\textbf{Ekspozycja} --- wyeksponowanie na światło.
-
-\paragraph{Parametry ekspozycji:}
-\begin{enumerate}
-  \item \textbf{Przysłona} ($F$, $f$)
-  \item \textbf{Czas} ($t$)
-  \item \textbf{ISO} --- światłoczułość \textit{(International Standard Organization)}
-\end{enumerate}
-
-\begin{center}
-\begin{tikzpicture}[scale=0.95]
-  \draw[thick] (0,0) circle (0.42) (0,0) circle (0.05);
-  \node[below=13pt, font=\footnotesize] at (0,0) {F/11};
-
-  \draw[thick] (1.6,0) circle (0.42) (1.6,0) circle (0.11);
-  \node[below=13pt, font=\footnotesize] at (1.6,0) {F/8};
-
-  \draw[thick] (3.2,0) circle (0.42) (3.2,0) circle (0.18);
-  \node[below=13pt, font=\footnotesize] at (3.2,0) {F/5,6};
-
-  \draw[thick] (4.8,0) circle (0.42) (4.8,0) circle (0.26);
-  \node[below=13pt, font=\footnotesize] at (4.8,0) {F/4,0};
-
-  \draw[thick] (6.4,0) circle (0.42) (6.4,0) circle (0.34);
-  \node[below=13pt, font=\footnotesize] at (6.4,0) {F/2,8};
-\end{tikzpicture}
-\end{center}
-
-\begin{itemize}
-  \item \textbf{ISO:} 50; 100; 200; 400; 800; 1600; 3200
-  \item \textbf{DIN / ASA:} 400~ASA --- 27~DIN
-  \item 400--800 w~pracowni
-\end{itemize}
-
-\subsection*{Tryb preselekcji przysłony}
-\noindent\textbf{AV} --- \textit{Aperture Value}
-\begin{itemize}
-  \item Zależy od niej głębia ostrości (odległość hiperfokalna).
-  \item Im mniejszy otwór przysłony (czyli im większa wartość przysłony), tym głębia ostrości większa.
-  \item Im mniejsza wartość liczbowa (większy otwór), tym głębia ostrości będzie mniejsza.
-  \item \textbf{bokeh} (\textit{boke}) --- silne rozmycie.
-\end{itemize}
-
-\paragraph{Głębia ostrości zależy od odległości:}
-\begin{itemize}
-  \item im bliżej od aparatu, tym mniejsza głębia ostrości
-  \item im dalej, tym większa głębia
-\end{itemize}
-
-\subsection*{Długość ogniskowej i~obiektywy}
-\begin{itemize}
-  \item Im krótsza ogniskowa, tym głębia ostrości większa.
-  \item \textbf{Obiektywy:} stałoogniskowy, zmiennoogniskowy.
-  \item Mogą mieć różne długości:
-    \begin{itemize}
-      \item 28~mm, 35~mm, \textbf{50~mm} ($\leftarrow$ standard)
-      \item od 70~mm $\uparrow$ --- długa ogniskowa
-      \item 70--80~mm --- portretowe
-    \end{itemize}
-\end{itemize}
-
-\subsection*{Formaty i~balans bieli}
-\begin{itemize}
-  \item RAW, jpeg / jpg
-  \item \textbf{WB} --- \textit{white balance}
-\end{itemize}
-
-\begin{definicja} {Komentarz}
-  Pragnę dodać dwa słowa od siebie, bo padło parę dodatkowych informacji, które wnoszą nieporozumienia, a nie były wyjaśniane przez p. profesor na wstępie.
-
-  Dużo mówi się o przysłonie, z którą kojarzy nam się oznaczenie literą \textit{f} (małą lub dużą). Kiedy robimy zdjęcia, na obiektywie mamy przełącznik z oznaczeniem \textit{AF} --- choć symbol także zawiera literę \textit{F} nie ma nic wspólnego z przysłoną, a dotyczy funkcji \textit{autofocus}. Autofocus to ustawienie, nad którym mało się w dzisiejszych czasach zastanawiamy, bo jest traktowane jako domyślne --- dotyczy automatycznego ustawiania ostrości przez sprzęt fotograficzny. Domyślnie mniej więcej w centrum obiektywu lub w wybranych przez nas punktach. Ostrość można jednak ustalać samemu, w trybie \textit{M} --- manualnym.\\
-
-  Na zajęciach używaliśmy dwóch rodzajów obiektywów --- ze stałą oraz ze zmienną ogniskową. Te ze stałą ogniskową są dla nas obecnie mało intuicyjne, bo w zasadzie już się takich nie używa. Ich konstrukcja nie umożliwia nam przybliżania, ani oddalania widoku. Można powiedzieć, że jest to obiektyw najbardziej zbliżony konstrukcją do ludzkiego oka --- okiem także nie można przybliżać widoku. Mają one praktyczne zastosowanie w pracowniach, bo podobno (czytałam, ale nie sprawdzałam) lepiej rejestrują światło w warunkach studyjnych.\\
-
-  Obiektywy ze zmienną ogniskową umożliwiają edycję kadru bez poruszania aparatem, ale na zajęciach jest sugerowana praca z ogniskową ok. 50 mm (zatem nie poruszamy ręką obiektywu).
-\end{definicja}
-
-\end{document}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
